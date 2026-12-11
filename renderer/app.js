@@ -11,10 +11,132 @@ const state = {
   profiles: [],          // [slug]
   profile: null,         // {name, done}
   activeSlug: null,
-  profileModalMode: null // 'new' | 'edit'
+  profileModalMode: null, // 'new' | 'edit'
+  screen: 'home'         // 'home' | 'tracker'
 };
 
 const $ = (id) => document.getElementById(id);
+
+/* ---------------- screens ---------------- */
+
+function showScreen(name) {
+  state.screen = name;
+  $('homeScreen').classList.toggle('hidden', name !== 'home');
+  $('trackerScreen').classList.toggle('hidden', name !== 'tracker');
+}
+
+const AVATAR_COLORS = ['#7c5cff', '#3fb950', '#d4a72c', '#f85149', '#58a6ff',
+  '#d2a8ff', '#ff9f43', '#2ea88f'];
+
+function avatarColor(slug) {
+  let h = 0;
+  for (const c of slug) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  return AVATAR_COLORS[h % AVATAR_COLORS.length];
+}
+
+/* ---------------- home screen ---------------- */
+
+async function ensureWorldData() {
+  for (const w of state.worlds) {
+    if (!state.worldData.has(w.slug)) {
+      state.worldData.set(w.slug, await window.api.worldData(w.slug));
+    }
+  }
+}
+
+async function renderHome() {
+  showScreen('home');
+  await ensureWorldData();
+  state.profiles = await window.api.listProfiles();
+  const grid = $('wizardGrid');
+  grid.innerHTML = '';
+
+  for (const slug of state.profiles) {
+    const profile = await window.api.getProfile(slug);
+    if (!profile) continue;
+    const card = document.createElement('div');
+    card.className = 'wizard-card';
+
+    // Compute stats across all worlds for this wizard.
+    let done = 0, total = 0, started = 0, finished = 0;
+    for (const w of state.worlds) {
+      const data = state.worldData.get(w.slug);
+      const qTotal = data.quests.length;
+      const qDone = (profile.done[w.slug] || []).length;
+      done += qDone; total += qTotal;
+      if (qDone > 0) started++;
+      if (qDone === qTotal && qTotal > 0) finished++;
+    }
+    const pct = total ? Math.round((done / total) * 100) : 0;
+    const currentWorld = currentWorldName(profile);
+
+    card.innerHTML = `
+      <div class="wizard-card-top">
+        <div class="wizard-avatar"></div>
+        <div>
+          <div class="wizard-card-name"></div>
+          <div class="wizard-card-sub"></div>
+        </div>
+      </div>
+      <div class="wizard-card-bar"><div class="wizard-card-fill"></div></div>
+      <div class="wizard-card-stats">
+        <span><b>${pct}%</b> complete</span>
+        <span>${done}/${total} quests</span>
+      </div>
+      <div class="wizard-card-stats">
+        <span><b>${finished}</b>/${state.worlds.length} worlds done</span>
+        <span>${started} started</span>
+      </div>`;
+    card.querySelector('.wizard-avatar').textContent = profile.name[0].toUpperCase();
+    card.querySelector('.wizard-avatar').style.background = avatarColor(slug);
+    card.querySelector('.wizard-card-name').textContent = profile.name;
+    card.querySelector('.wizard-card-sub').textContent = currentWorld
+      ? `Currently: ${currentWorld}` : 'Not started';
+    card.querySelector('.wizard-card-fill').style.width = `${pct}%`;
+    card.addEventListener('click', () => enterTracker(slug));
+    grid.appendChild(card);
+  }
+
+  // "New wizard" placeholder card
+  const empty = document.createElement('div');
+  empty.className = 'wizard-card wizard-card-empty';
+  empty.innerHTML = `<div class="plus">＋</div><div>New Wizard</div>`;
+  empty.addEventListener('click', () => openProfileModal('new'));
+  grid.appendChild(empty);
+}
+
+function currentWorldName(profile) {
+  // First world (in story order) with some progress but not complete.
+  for (const w of state.worlds) {
+    const data = state.worldData.get(w.slug);
+    if (!data) continue;
+    const doneCount = (profile.done[w.slug] || []).length;
+    if (doneCount > 0 && doneCount < data.quests.length) return w.name;
+  }
+  return null;
+}
+
+async function enterTracker(slug) {
+  state.profile = await window.api.getProfile(slug);
+  if (!state.profile) state.profile = { name: slug, done: {} };
+  state.profile.__slug = slug;
+  showScreen('tracker');
+  $('brandWizard').textContent = state.profile.name;
+  $('profileSelect').value = slug;
+  renderSidebar();
+  // Re-open the last world if any, else welcome.
+  if (state.activeSlug) {
+    await selectWorld(state.activeSlug);
+  } else {
+    $('welcome').classList.remove('hidden');
+    $('worldView').classList.add('hidden');
+  }
+}
+
+function goHome() {
+  state.profile = null;
+  renderHome();
+}
 
 /* ---------------- profiles ---------------- */
 
@@ -91,8 +213,10 @@ async function confirmProfileModal() {
     }
     await refreshProfiles();
     $('profileSelect').value = state.profile.__slug;
+    $('brandWizard').textContent = state.profile.name;
   }
   closeProfileModal();
+  if (state.screen === 'home') { renderHome(); return; }
   renderSidebar();
   if (state.activeSlug) renderWorld(state.activeSlug);
 }
@@ -103,9 +227,9 @@ async function deleteProfile() {
   if (!confirm(`Delete profile “${name}”? This cannot be undone.`)) return;
   await window.api.deleteProfile(state.profile.__slug);
   state.profile = null;
+  state.activeSlug = null;
   await refreshProfiles();
-  renderSidebar();
-  if (state.activeSlug) renderWorld(state.activeSlug);
+  goHome();
   toast(`Profile “${name}” deleted`);
 }
 
@@ -310,7 +434,11 @@ async function init() {
   await refreshProfiles();
   renderSidebar();
 
-  $('profileSelect').addEventListener('change', (e) => loadProfile(e.target.value));
+  $('btnHome').addEventListener('click', goHome);
+  $('btnNewWizardHome').addEventListener('click', () => openProfileModal('new'));
+  $('profileSelect').addEventListener('change', (e) => {
+    if (e.target.value) enterTracker(e.target.value);
+  });
   $('btnNewProfile').addEventListener('click', () => openProfileModal('new'));
   $('btnEditProfile').addEventListener('click', () => {
     if (!state.profile) { toast('Select a profile first'); return; }
@@ -324,6 +452,9 @@ async function init() {
 
   const ver = await window.api.appVersion();
   document.title = `Spiral Tracker v${ver}`;
+
+  // Boot to the home screen.
+  await renderHome();
 }
 
 init().catch((err) => { console.error(err); toast('Failed to start: ' + err.message); });

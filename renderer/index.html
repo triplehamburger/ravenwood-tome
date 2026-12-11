@@ -9,77 +9,94 @@
 </head>
 <body>
   <div id="app">
-    <!-- Sidebar -->
-    <aside class="sidebar">
-      <div class="brand">
-        <div class="brand-spiral"></div>
-        <div>
-          <div class="brand-name">Spiral Tracker</div>
-          <div class="brand-sub">Wizard101 Quest Tracker</div>
+    <!-- Home screen: all wizard profiles -->
+    <div id="homeScreen" class="home-screen">
+      <div class="home-inner">
+        <div class="home-brand">
+          <div class="brand-spiral large"></div>
+          <h1 class="home-title">Spiral Tracker</h1>
+          <p class="home-sub">Wizard101 Quest Tracker — pick a wizard to continue</p>
         </div>
+        <div id="wizardGrid" class="wizard-grid"></div>
+        <button id="btnNewWizardHome" class="btn primary home-new-btn">＋ New Wizard</button>
+        <p class="home-foot">Unofficial fan app. Wizard101 content belongs to KingsIsle Entertainment.</p>
       </div>
+    </div>
 
-      <div class="profile-box">
-        <label class="profile-label" for="profileSelect">Wizard Profile</label>
-        <div class="profile-row">
-          <select id="profileSelect"></select>
-          <button id="btnNewProfile" class="icon-btn" title="New profile">＋</button>
-        </div>
-        <div class="profile-actions">
-          <button id="btnEditProfile" class="link-btn">Edit</button>
-          <button id="btnDeleteProfile" class="link-btn danger">Delete</button>
-        </div>
-      </div>
-
-      <nav class="worlds-nav" id="worldsNav">
-        <div class="nav-heading">Your Progress</div>
-        <div class="progress-card">
-          <div class="progress-ring-wrap">
-            <svg viewBox="0 0 120 120" class="progress-ring">
-              <circle cx="60" cy="60" r="52" class="ring-bg" />
-              <circle cx="60" cy="60" r="52" class="ring-fg" id="ringFg" />
-            </svg>
-            <div class="progress-pct" id="progressPct">0%</div>
-          </div>
-          <div class="progress-stats">
-            <div class="stat"><span id="statQuests">0 / 0</span><label>quests</label></div>
-            <div class="stat"><span id="statFinished">0 / 20</span><label>worlds finished</label></div>
-            <div class="stat"><span id="statStarted">0 / 20</span><label>worlds started</label></div>
+    <!-- Tracker (sidebar + main) -->
+    <div id="trackerScreen" class="tracker-screen hidden">
+      <aside class="sidebar">
+        <div class="brand-row">
+          <button id="btnHome" class="home-btn" title="Back to all wizards">⌂</button>
+          <div class="brand">
+            <div class="brand-spiral"></div>
+            <div>
+              <div class="brand-name">Spiral Tracker</div>
+              <div class="brand-sub" id="brandWizard"></div>
+            </div>
           </div>
         </div>
-        <div class="nav-heading" style="margin-top:18px">Worlds in order</div>
-        <div id="worldList"></div>
-      </nav>
 
-      <div class="sidebar-footer">
-        <div class="legend-note">Unofficial fan app. Wizard101 content belongs to KingsIsle Entertainment.</div>
-      </div>
-    </aside>
-
-    <!-- Main -->
-    <main class="main">
-      <div id="welcome" class="welcome">
-        <h1>Track every Wizard101 main quest, world by world.</h1>
-        <p>Pick a world on the left to open its quest tree. Tick quests off as you play — progress is saved automatically to your wizard profile.</p>
-        <p class="welcome-sub">Create a wizard profile first if you want progress saved (＋ next to the profile selector).</p>
-      </div>
-
-      <div id="worldView" class="world-view hidden">
-        <header class="world-header">
-          <div>
-            <div class="world-arc" id="worldArc"></div>
-            <h1 class="world-title" id="worldTitle"></h1>
-            <p class="world-desc" id="worldDesc"></p>
+        <div class="profile-box">
+          <label class="profile-label" for="profileSelect">Wizard Profile</label>
+          <div class="profile-row">
+            <select id="profileSelect"></select>
+            <button id="btnNewProfile" class="icon-btn" title="New profile">＋</button>
           </div>
-          <div class="world-header-right">
-            <div class="world-pct" id="worldPct">0%</div>
-            <div class="world-count" id="worldCount">0 / 0</div>
-            <div class="badge-tally" id="badgeTally"></div>
+          <div class="profile-actions">
+            <button id="btnEditProfile" class="link-btn">Edit</button>
+            <button id="btnDeleteProfile" class="link-btn danger">Delete</button>
           </div>
-        </header>
-        <div class="quest-list" id="questList"></div>
-      </div>
-    </main>
+        </div>
+
+        <nav class="worlds-nav" id="worldsNav">
+          <div class="nav-heading">Your Progress</div>
+          <div class="progress-card">
+            <div class="progress-ring-wrap">
+              <svg viewBox="0 0 120 120" class="progress-ring">
+                <circle cx="60" cy="60" r="52" class="ring-bg" />
+                <circle cx="60" cy="60" r="52" class="ring-fg" id="ringFg" />
+              </svg>
+              <div class="progress-pct" id="progressPct">0%</div>
+            </div>
+            <div class="progress-stats">
+              <div class="stat"><span id="statQuests">0 / 0</span><label>quests</label></div>
+              <div class="stat"><span id="statFinished">0 / 25</span><label>worlds finished</label></div>
+              <div class="stat"><span id="statStarted">0 / 25</span><label>worlds started</label></div>
+            </div>
+          </div>
+          <div class="nav-heading" style="margin-top:18px">Worlds in order</div>
+          <div id="worldList"></div>
+        </nav>
+
+        <div class="sidebar-footer">
+          <div class="legend-note">Unofficial fan app. Wizard101 content belongs to KingsIsle Entertainment.</div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <div id="welcome" class="welcome">
+          <h1>Track every Wizard101 main quest, world by world.</h1>
+          <p>Pick a world on the left to open its quest tree. Tick quests off as you play — progress is saved automatically to your wizard profile.</p>
+        </div>
+
+        <div id="worldView" class="world-view hidden">
+          <header class="world-header">
+            <div>
+              <div class="world-arc" id="worldArc"></div>
+              <h1 class="world-title" id="worldTitle"></h1>
+              <p class="world-desc" id="worldDesc"></p>
+            </div>
+            <div class="world-header-right">
+              <div class="world-pct" id="worldPct">0%</div>
+              <div class="world-count" id="worldCount">0 / 0</div>
+              <div class="badge-tally" id="badgeTally"></div>
+            </div>
+          </header>
+          <div class="quest-list" id="questList"></div>
+        </div>
+      </main>
+    </div>
   </div>
 
   <!-- Profile modal -->
