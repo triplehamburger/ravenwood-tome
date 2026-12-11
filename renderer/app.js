@@ -69,6 +69,7 @@ async function renderHome() {
     }
     const pct = total ? Math.round((done / total) * 100) : 0;
     const currentWorld = currentWorldName(profile);
+    const levelLine = profile.level ? `Level ${profile.level}` : '';
 
     card.innerHTML = `
       <div class="wizard-card-top">
@@ -90,8 +91,10 @@ async function renderHome() {
     card.querySelector('.wizard-avatar').textContent = profile.name[0].toUpperCase();
     card.querySelector('.wizard-avatar').style.background = avatarColor(slug);
     card.querySelector('.wizard-card-name').textContent = profile.name;
-    card.querySelector('.wizard-card-sub').textContent = currentWorld
-      ? `Currently: ${currentWorld}` : 'Not started';
+    const sub = [];
+    if (levelLine) sub.push(levelLine);
+    sub.push(currentWorld ? `Currently: ${currentWorld}` : 'Not started');
+    card.querySelector('.wizard-card-sub').textContent = sub.join(' · ');
     card.querySelector('.wizard-card-fill').style.width = `${pct}%`;
     card.addEventListener('click', () => enterTracker(slug));
     grid.appendChild(card);
@@ -106,7 +109,12 @@ async function renderHome() {
 }
 
 function currentWorldName(profile) {
-  // First world (in story order) with some progress but not complete.
+  // An explicit marker (e.g. imported from spiraltracker) wins.
+  if (profile.currentWorld) {
+    const w = state.worlds.find((x) => x.slug === profile.currentWorld);
+    if (w) return w.name;
+  }
+  // Otherwise: first world (in story order) with some progress but not complete.
   for (const w of state.worlds) {
     const data = state.worldData.get(w.slug);
     if (!data) continue;
