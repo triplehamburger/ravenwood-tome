@@ -1,0 +1,390 @@
+{
+ "worldSlug": "aquila",
+ "worldName": "Aquila",
+ "source": "https://spiraltracker.com/aquila (web.archive.org snapshot, retrieved 2026-12-11)",
+ "quests": [
+  {
+   "id": 1,
+   "name": "Garden of Evening",
+   "area": "Garden of Hesperides",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 30,
+   "xp": 330
+  },
+  {
+   "id": 2,
+   "name": "Into the Clouds",
+   "area": "Garden of Hesperides",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 95,
+   "xp": 1190
+  },
+  {
+   "id": 3,
+   "name": "Wisdom and Grace",
+   "area": "Garden of Hesperides",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 695,
+   "xp": 8670
+  },
+  {
+   "id": 4,
+   "name": "Mover of the Earth",
+   "area": "Cyclops Lane",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 1805
+  },
+  {
+   "id": 5,
+   "name": "Clash of the Immortals",
+   "area": "Garden of Hesperides",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 1805
+  },
+  {
+   "id": 6,
+   "name": "Back to the Garden",
+   "area": "Garden of Hesperides",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 100,
+   "xp": 3610
+  },
+  {
+   "id": 7,
+   "name": "Into the Sea",
+   "area": "Garden of Hesperides",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 365,
+   "xp": 13075,
+   "unlocks": [
+    {
+     "name": "Poseidon Adventure!",
+     "count": 2,
+     "location": "Garden of Hesperides"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Under the Sea",
+   "area": "Garden of Hesperides",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 2700,
+   "xp": 97375
+  },
+  {
+   "id": 9,
+   "name": "Wrath of the Immortals",
+   "area": "Cyclops Lane",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 5790
+  },
+  {
+   "id": 10,
+   "name": "Lost Pompeii",
+   "area": "Garden of Hesperides",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 5790
+  },
+  {
+   "id": 11,
+   "name": "Midnight in the Garden",
+   "area": "Garden of Hesperides",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 140,
+   "xp": 11580,
+   "unlocks": [
+    {
+     "name": "Revenge of the Immortals",
+     "count": 1,
+     "location": "Garden of Hesperides"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "name": "Into the Depths",
+   "area": "Garden of Hesperides",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 510,
+   "xp": 41980
+  },
+  {
+   "id": 13,
+   "name": "Fall of Pompeii",
+   "area": "Garden of Hesperides",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 2300,
+   "xp": 189630
+  }
+ ]
+}

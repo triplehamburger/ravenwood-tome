@@ -1,0 +1,1784 @@
+{
+ "worldSlug": "novus",
+ "worldName": null,
+ "source": "https://spiraltracker.com/novus (web.archive.org snapshot, retrieved 2026-12-11)",
+ "quests": [
+  {
+   "id": 1,
+   "name": "Something Wicked That Way Goes",
+   "area": "Arcanum",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 620,
+   "xp": 211370
+  },
+  {
+   "id": 2,
+   "name": "Executive Action",
+   "area": "Arcanum",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 160,
+   "xp": 55140
+  },
+  {
+   "id": 3,
+   "name": "The Palace of the Jaded",
+   "area": "Jade Palace",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 270,
+   "xp": 91900
+  },
+  {
+   "id": 4,
+   "name": "Golden Horde Mode",
+   "area": "Catmandu",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 220,
+   "xp": 73520
+  },
+  {
+   "id": 5,
+   "name": "The Longest Yarn",
+   "area": "Catmandu",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 270,
+   "xp": 91900
+  },
+  {
+   "id": 6,
+   "name": "Gold Meddlers",
+   "area": "Catmandu",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 510,
+   "xp": 174610
+  },
+  {
+   "id": 7,
+   "name": "Illegally Smoldering Cats",
+   "area": "Catmandu",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 400,
+   "xp": 137850
+  },
+  {
+   "id": 8,
+   "name": "A Hello to Arms (MooShu)",
+   "area": "Catmandu",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 240,
+   "xp": 82710
+  },
+  {
+   "id": 9,
+   "name": "Felinious Monk",
+   "area": "Catmandu",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 320,
+   "xp": 110280
+  },
+  {
+   "id": 10,
+   "name": "Scaredy Cats",
+   "area": "Catmandu",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 570,
+   "xp": 192990
+  },
+  {
+   "id": 11,
+   "name": "Ba-Zheng-A",
+   "area": "Catmandu",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 510,
+   "xp": 174610
+  },
+  {
+   "id": 12,
+   "name": "World Piece",
+   "area": "Conatus",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 460,
+   "xp": 156230
+  },
+  {
+   "id": 13,
+   "name": "A Whole Nuovo World",
+   "area": "Puerto Nuovo",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 270,
+   "xp": 91900
+  },
+  {
+   "id": 14,
+   "name": "Paradise Found",
+   "area": "Puerto Nuovo",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 240,
+   "xp": 82710
+  },
+  {
+   "id": 15,
+   "name": "Strange Things Indeed",
+   "area": "Puerto Nuovo",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 747,
+   "xp": 220560
+  },
+  {
+   "id": 16,
+   "name": "Hasta Banana",
+   "area": "Puerto Nuovo",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 620,
+   "xp": 211370
+  },
+  {
+   "id": 17,
+   "name": "Yours and Vines",
+   "area": "Puerto Nuovo",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 402,
+   "xp": 119470
+  },
+  {
+   "id": 18,
+   "name": "Don't Drink the Water",
+   "area": "Puerto Nuovo",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 529,
+   "xp": 156230
+  },
+  {
+   "id": 19,
+   "name": "Ponce Upon a Time",
+   "area": "Puerto Nuovo",
+   "steps": [
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 655,
+   "xp": 96495
+  },
+  {
+   "id": 20,
+   "name": "Monkeys of Doom",
+   "area": "Puerto Nuovo",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 570,
+   "xp": 192990
+  },
+  {
+   "id": 21,
+   "name": "Who Let the Monkeys Out?",
+   "area": "Puerto Nuovo",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 380,
+   "xp": 128660
+  },
+  {
+   "id": 22,
+   "name": "Brigands and Beasties",
+   "area": "Puerto Nuovo",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 655,
+   "xp": 192990
+  },
+  {
+   "id": 23,
+   "name": "Gone to the Dogs",
+   "area": "Puerto Nuovo",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 253,
+   "xp": 73520
+  },
+  {
+   "id": 24,
+   "name": "The Irk Store Called",
+   "area": "New Vicorgia",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 400,
+   "xp": 137850
+  },
+  {
+   "id": 25,
+   "name": "What Works on Irks",
+   "area": "New Vicorgia",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 402,
+   "xp": 119470
+  },
+  {
+   "id": 26,
+   "name": "A Classic Tale",
+   "area": "New Vicorgia",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 101090
+  },
+  {
+   "id": 27,
+   "name": "The Deepest Circle of Well",
+   "area": "New Vicorgia",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 380,
+   "xp": 128660
+  },
+  {
+   "id": 28,
+   "name": "War is Well",
+   "area": "New Vicorgia",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    }
+   ],
+   "instance": true
+  },
+  {
+   "id": 29,
+   "name": "All's Well that Cleanses Well",
+   "area": "New Vicorgia",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 570,
+   "xp": 192990
+  },
+  {
+   "id": 30,
+   "name": "Let Ship the Dogs of War",
+   "area": "New Vicorgia",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 494,
+   "xp": 147040
+  },
+  {
+   "id": 31,
+   "name": "The Baddest Dog",
+   "area": "New Vicorgia",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 510,
+   "xp": 174610
+  },
+  {
+   "id": 32,
+   "name": "Small World After All",
+   "area": "New Vicorgia",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "elite"
+    }
+   ],
+   "instance": true,
+   "gold": 490,
+   "xp": 165420
+  },
+  {
+   "id": 33,
+   "name": "No Bad Deed",
+   "area": "Conatus",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 460,
+   "xp": 156230
+  },
+  {
+   "id": 34,
+   "name": "Booth or Consequences",
+   "area": "Conatus",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 510,
+   "xp": 174610
+  },
+  {
+   "id": 35,
+   "name": "Heaven is a Place Disturbed",
+   "area": "Conatus",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 220,
+   "xp": 73520
+  },
+  {
+   "id": 36,
+   "name": "Throwing Stones",
+   "area": "Stone of Heaven",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 270,
+   "xp": 91900
+  },
+  {
+   "id": 37,
+   "name": "Step By Step",
+   "area": "Stone of Heaven",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 270,
+   "xp": 91900
+  },
+  {
+   "id": 38,
+   "name": "Moo Bu and You Too",
+   "area": "Stone of Heaven",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    }
+   ],
+   "instance": true,
+   "gold": 510,
+   "xp": 174610
+  },
+  {
+   "id": 39,
+   "name": "Cannon, Cann-Off",
+   "area": "Stone of Heaven",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 400,
+   "xp": 137850
+  },
+  {
+   "id": 40,
+   "name": "The Equine Climb",
+   "area": "Stone of Heaven",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 270,
+   "xp": 91900
+  },
+  {
+   "id": 41,
+   "name": "Horse Tower",
+   "area": "Stone of Heaven",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    }
+   ],
+   "instance": true,
+   "gold": 510,
+   "xp": 174610
+  },
+  {
+   "id": 42,
+   "name": "Tung-Lashing",
+   "area": "Stone of Heaven",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 490,
+   "xp": 165420
+  },
+  {
+   "id": 43,
+   "name": "The Many Faces of Dasein",
+   "area": "Stone of Heaven",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 270,
+   "xp": 91900
+  },
+  {
+   "id": 44,
+   "name": "Piece Conference",
+   "area": "Stone of Heaven",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 700,
+   "xp": 238940
+  },
+  {
+   "id": 45,
+   "name": "One Fish Shoe Fish",
+   "area": "La Ville Rose",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 220,
+   "xp": 73520
+  },
+  {
+   "id": 46,
+   "name": "Table Flip",
+   "area": "La Ville Rose",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 430,
+   "xp": 147040
+  },
+  {
+   "id": 47,
+   "name": "Caf\u00c3\u00a9 Melee",
+   "area": "La Ville Rose",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 320,
+   "xp": 110280
+  },
+  {
+   "id": 48,
+   "name": "Secrets of the Fish",
+   "area": "La Ville Rose",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 240,
+   "xp": 82710
+  },
+  {
+   "id": 49,
+   "name": "Pingouin Some, Lose Some",
+   "area": "La Ville Rose",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 570,
+   "xp": 192990
+  },
+  {
+   "id": 50,
+   "name": "The Quakespiracy",
+   "area": "La Ville Rose",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 350,
+   "xp": 119470
+  },
+  {
+   "id": 51,
+   "name": "Revenge!",
+   "area": "La Ville Rose",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 760,
+   "xp": 257320
+  },
+  {
+   "id": 52,
+   "name": "Where Is His Mind?",
+   "area": "La Ville Rose",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 490,
+   "xp": 165420
+  },
+  {
+   "id": 53,
+   "name": "Wish From La Rose",
+   "area": "La Ville Rose",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 130,
+   "xp": 45950
+  },
+  {
+   "id": 54,
+   "name": "Thanks For All The Fish",
+   "area": "La Ville Rose",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 320,
+   "xp": 110280
+  },
+  {
+   "id": 55,
+   "name": "Dupli-Qhat",
+   "area": "La Ville Rose",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 510,
+   "xp": 174610
+  },
+  {
+   "id": 56,
+   "name": "Greed Isn't Good",
+   "area": "La Ville Rose",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 64330
+  },
+  {
+   "id": 57,
+   "name": "Monkey Business",
+   "area": "Puerto Nuovo",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 700,
+   "xp": 238940
+  },
+  {
+   "id": 58,
+   "name": "Unicorn Economics",
+   "area": "Puerto Nuovo",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 130,
+   "xp": 45950
+  },
+  {
+   "id": 59,
+   "name": "Something Smells Fishy",
+   "area": "Puerto Nuovo",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 430,
+   "xp": 147040
+  },
+  {
+   "id": 60,
+   "name": "Cheeky Monkeys",
+   "area": "Puerto Nuovo",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 650,
+   "xp": 220560
+  },
+  {
+   "id": 61,
+   "name": "A Hairy Problem",
+   "area": "Puerto Nuovo",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 540,
+   "xp": 183800
+  },
+  {
+   "id": 62,
+   "name": "Mustache of the Titans",
+   "area": "Puerto Nuovo",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 570,
+   "xp": 192990
+  },
+  {
+   "id": 63,
+   "name": "Setting Things Straight",
+   "area": "Puerto Nuovo",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 320,
+   "xp": 110280
+  },
+  {
+   "id": 64,
+   "name": "Thou Shalt Not Steel",
+   "area": "Puerto Nuovo",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 700,
+   "xp": 238940
+  },
+  {
+   "id": 65,
+   "name": "On The Brink!",
+   "area": "Puerto Nuovo",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 400,
+   "xp": 137850
+  },
+  {
+   "id": 66,
+   "name": "A Challenging Challenge",
+   "area": "Puerto Nuovo",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 240,
+   "xp": 82710
+  },
+  {
+   "id": 67,
+   "name": "Duel Perspectives",
+   "area": "Nucleus Gallery",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 350,
+   "xp": 119470
+  },
+  {
+   "id": 68,
+   "name": "Wowzer",
+   "area": "Nucleus Gallery",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 570
+  },
+  {
+   "id": 69,
+   "name": "What Comes Next?",
+   "area": "Nucleus Gallery",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 80,
+   "xp": 27570
+  },
+  {
+   "id": 70,
+   "name": "Great Balls of Ire",
+   "area": "New Vicorgia",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 400,
+   "xp": 137850
+  },
+  {
+   "id": 71,
+   "name": "Bad to the Marleybone",
+   "area": "New Vicorgia",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 460,
+   "xp": 156230
+  },
+  {
+   "id": 72,
+   "name": "Our Flag Means Stress",
+   "area": "New Vicorgia",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 810,
+   "xp": 275700
+  },
+  {
+   "id": 73,
+   "name": "Naval Razing",
+   "area": "New Vicorgia",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 220,
+   "xp": 73520
+  },
+  {
+   "id": 74,
+   "name": "Mind Over Political Matters",
+   "area": "New Vicorgia",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 620,
+   "xp": 211370
+  },
+  {
+   "id": 75,
+   "name": "The Truth of Cats and Dogs",
+   "area": "New Vicorgia",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 510,
+   "xp": 174610
+  },
+  {
+   "id": 76,
+   "name": "Dasein Divided",
+   "area": "New Vicorgia",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 130,
+   "xp": 45950
+  },
+  {
+   "id": 77,
+   "name": "Vive La Several Revolutions",
+   "area": "New Vicorgia",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 270,
+   "xp": 91900
+  },
+  {
+   "id": 78,
+   "name": "Raining Attacks and Dogs",
+   "area": "New Vicorgia",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 380,
+   "xp": 128660
+  },
+  {
+   "id": 79,
+   "name": "Once More Into The Breach",
+   "area": "New Vicorgia",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 620,
+   "xp": 211370
+  },
+  {
+   "id": 80,
+   "name": "The Aberrants Go Marching",
+   "area": "Puerto Nuovo",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 270,
+   "xp": 91900
+  },
+  {
+   "id": 81,
+   "name": "Bad Manzana",
+   "area": "Puerto Nuovo",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 270,
+   "xp": 91900
+  },
+  {
+   "id": 82,
+   "name": "The Leyline and the Unicorn",
+   "area": "Puerto Nuovo",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 430,
+   "xp": 147040
+  },
+  {
+   "id": 83,
+   "name": "Battle of the Three Armies",
+   "area": "Puerto Nuovo",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    }
+   ],
+   "instance": true,
+   "gold": 760,
+   "xp": 257320
+  },
+  {
+   "id": 84,
+   "name": "Mad Maxine",
+   "area": "La Ville Rose",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 460,
+   "xp": 156230
+  },
+  {
+   "id": 85,
+   "name": "Manticore Concept",
+   "area": "Nucleus Gallery",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 320,
+   "xp": 110280
+  },
+  {
+   "id": 86,
+   "name": "The Folly of Manticore",
+   "area": "Nucleus Gallery",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 320,
+   "xp": 110280
+  },
+  {
+   "id": 87,
+   "name": "Manticore Meltdown",
+   "area": "Nucleus Gallery",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 350,
+   "xp": 119470
+  },
+  {
+   "id": 88,
+   "name": "Manticore's Madness",
+   "area": "Nucleus Gallery",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": null,
+   "xp": 1600
+  },
+  {
+   "id": 89,
+   "name": "This War of Mind",
+   "area": "Conatus / The Arcanum",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 250,
+   "xp": 82710
+  }
+ ]
+}

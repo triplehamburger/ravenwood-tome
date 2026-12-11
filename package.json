@@ -1,0 +1,37 @@
+{
+  "name": "spiral-tracker",
+  "version": "0.1.0",
+  "description": "Unofficial Wizard101 quest tracker desktop app — track every main quest line, world by world.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node tests/run.js",
+    "dist": "electron-builder --mac"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.autoburger.spiraltracker",
+    "productName": "Spiral Tracker",
+    "mac": {
+      "category": "public.app-category.role-playing-games",
+      "target": [
+        "dmg",
+        "zip"
+      ]
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer/**/*",
+      "data/**/*",
+      "package.json"
+    ]
+  },
+  "allowScripts": {
+    "electron@33.4.11": true
+  }
+}

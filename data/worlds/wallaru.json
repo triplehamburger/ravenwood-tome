@@ -1,0 +1,1720 @@
+{
+ "worldSlug": "wallaru",
+ "worldName": null,
+ "source": "https://spiraltracker.com/wallaru (web.archive.org snapshot, retrieved 2026-12-11)",
+ "quests": [
+  {
+   "id": 1,
+   "name": "Das Day Afternoon",
+   "area": "The Arcanum / Conatus",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 440,
+   "xp": 149400
+  },
+  {
+   "id": 2,
+   "name": "The Quest For Dirt!",
+   "area": "The Arcanum / Conatus",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 260,
+   "xp": 89640
+  },
+  {
+   "id": 3,
+   "name": "Walla-Me-And-You",
+   "area": "The Arcanum / Conatus",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 320,
+   "xp": 109560
+  },
+  {
+   "id": 4,
+   "name": "Gatekeepers Galore",
+   "area": "Hope Springs",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 470,
+   "xp": 159360
+  },
+  {
+   "id": 5,
+   "name": "Woop Woop Workaround",
+   "area": "Hope Springs",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 170,
+   "xp": 59760
+  },
+  {
+   "id": 6,
+   "name": "Desperate Times, Desperate Dingoes",
+   "area": "Hope Springs",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 760,
+   "xp": 258960
+  },
+  {
+   "id": 7,
+   "name": "Another Day, Another Ambush",
+   "area": "Hope Springs",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 350,
+   "xp": 119520
+  },
+  {
+   "id": 8,
+   "name": "The Only Way Out Is Under",
+   "area": "Hope Springs",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 440,
+   "xp": 149400
+  },
+  {
+   "id": 9,
+   "name": "A Tun of Tunnel Trouble",
+   "area": "Hope Springs",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 610,
+   "xp": 209160
+  },
+  {
+   "id": 10,
+   "name": "Wrong Place, Wrong Shrine",
+   "area": "Kingsland",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 290,
+   "xp": 99600
+  },
+  {
+   "id": 11,
+   "name": "Deathly Dependents",
+   "area": "Kingsland",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 260,
+   "xp": 89640
+  },
+  {
+   "id": 12,
+   "name": "The Outback Steps In",
+   "area": "Kingsland",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 440,
+   "xp": 149400
+  },
+  {
+   "id": 13,
+   "name": "Two Rivals, One Mine",
+   "area": "Kingsland",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 610,
+   "xp": 209160
+  },
+  {
+   "id": 14,
+   "name": "Out And Walkabout",
+   "area": "Outback",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 230,
+   "xp": 79680
+  },
+  {
+   "id": 15,
+   "name": "Stop And Goanna",
+   "area": "Outback",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 290,
+   "xp": 99600
+  },
+  {
+   "id": 16,
+   "name": "Ride Or Cry",
+   "area": "Outback",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 380,
+   "xp": 129480
+  },
+  {
+   "id": 17,
+   "name": "What A Crock\u00e2\u0080\u00a6 Hunter",
+   "area": "Outback",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 380,
+   "xp": 129480
+  },
+  {
+   "id": 18,
+   "name": "The Great Emu Warrior",
+   "area": "Outback",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 290,
+   "xp": 99600
+  },
+  {
+   "id": 19,
+   "name": "Little Big Man",
+   "area": "Outback",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 610,
+   "xp": 209160
+  },
+  {
+   "id": 20,
+   "name": "I Dream Of Meanie",
+   "area": "Outback",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 500,
+   "xp": 169320
+  },
+  {
+   "id": 21,
+   "name": "Up in the Sky, It's a Bird!",
+   "area": "Hope Springs",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 550,
+   "xp": 189240
+  },
+  {
+   "id": 22,
+   "name": "Bank Run",
+   "area": "Hope Springs",
+   "steps": [
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 410,
+   "xp": 139440
+  },
+  {
+   "id": 23,
+   "name": "There And Outback Again",
+   "area": "Outback",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 850,
+   "xp": 288840
+  },
+  {
+   "id": 24,
+   "name": "Hero Of The Trails",
+   "area": "Outback",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 470,
+   "xp": 159360
+  },
+  {
+   "id": 25,
+   "name": "Ridgy-Didge",
+   "area": "Outback",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 850,
+   "xp": 288840
+  },
+  {
+   "id": 26,
+   "name": "The Way Of The Wombat",
+   "area": "Outback",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 320,
+   "xp": 109560
+  },
+  {
+   "id": 27,
+   "name": "Perchance To Scream",
+   "area": "Outback",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 350,
+   "xp": 119520
+  },
+  {
+   "id": 28,
+   "name": "Wobbegong With The Wind",
+   "area": "Wobbegong Territory",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 440,
+   "xp": 149400
+  },
+  {
+   "id": 29,
+   "name": "Judicial Ranch",
+   "area": "Collie Ranch",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 290,
+   "xp": 99600
+  },
+  {
+   "id": 30,
+   "name": "Mortal Wombat!",
+   "area": "Collie Ranch",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 260,
+   "xp": 89640
+  },
+  {
+   "id": 31,
+   "name": "Good Golly, Ned Collie!",
+   "area": "Collie Ranch",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 290,
+   "xp": 99600
+  },
+  {
+   "id": 32,
+   "name": "Wild West Pasture",
+   "area": "Collie Ranch",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 610,
+   "xp": 209160
+  },
+  {
+   "id": 33,
+   "name": "Talk Of The Town",
+   "area": "Collie Ranch",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 440,
+   "xp": 149400
+  },
+  {
+   "id": 34,
+   "name": "Drove Me Crazy",
+   "area": "Wobbegong Territory",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 290,
+   "xp": 99600
+  },
+  {
+   "id": 35,
+   "name": "Funyips With Bunyips",
+   "area": "Wobbegong Territory",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 520,
+   "xp": 179280
+  },
+  {
+   "id": 36,
+   "name": "Smoothie Operator",
+   "area": "Wobbegong Territory",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 410,
+   "xp": 139440
+  },
+  {
+   "id": 37,
+   "name": "What Dreams May Bun",
+   "area": "Wobbegong Territory",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 410,
+   "xp": 139440
+  },
+  {
+   "id": 38,
+   "name": "Collie Collared",
+   "area": "Wobbegong Territory",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 290,
+   "xp": 99600
+  },
+  {
+   "id": 39,
+   "name": "Despairing Is Caring",
+   "area": "Wobbegong Territory",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 440,
+   "xp": 149400
+  },
+  {
+   "id": 40,
+   "name": "Judging Judges",
+   "area": "Collie Ranch",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 580,
+   "xp": 199200
+  },
+  {
+   "id": 41,
+   "name": "Bombshell Report",
+   "area": "Collie Ranch",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 290,
+   "xp": 99600
+  },
+  {
+   "id": 42,
+   "name": "Dirty Judges",
+   "area": "Collie Ranch",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    }
+   ],
+   "instance": true,
+   "gold": 610,
+   "xp": 209160
+  },
+  {
+   "id": 43,
+   "name": "Next At Wombat",
+   "area": "Collie Ranch",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 260,
+   "xp": 89640
+  },
+  {
+   "id": 44,
+   "name": "Hems For All He's Worth",
+   "area": "Collie Ranch",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 350,
+   "xp": 119520
+  },
+  {
+   "id": 45,
+   "name": "War, What Is He Good For?",
+   "area": "Collie Ranch",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    }
+   ],
+   "instance": true,
+   "gold": 260,
+   "xp": 89640
+  },
+  {
+   "id": 46,
+   "name": "Red Ned Redemption",
+   "area": "Collie Ranch",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 640,
+   "xp": 219120
+  },
+  {
+   "id": 47,
+   "name": "You Can Go Home Again",
+   "area": "Collie Ranch",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 610,
+   "xp": 209160
+  },
+  {
+   "id": 48,
+   "name": "The Little Prince",
+   "area": "Wobbegong Territory",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 440,
+   "xp": 149400
+  },
+  {
+   "id": 49,
+   "name": "Drop Bear Gorgeous",
+   "area": "Eucalyptus Forest",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 290,
+   "xp": 99600
+  },
+  {
+   "id": 50,
+   "name": "Mighty Drover Kanga-Rangers",
+   "area": "Eucalyptus Forest",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 930,
+   "xp": 318720
+  },
+  {
+   "id": 51,
+   "name": "Dreamwalking, Dreamtalking",
+   "area": "Eucalyptus Forest",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 410,
+   "xp": 139440
+  },
+  {
+   "id": 52,
+   "name": "Thrills and Bills",
+   "area": "Billabong Resort",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 700,
+   "xp": 239040
+  },
+  {
+   "id": 53,
+   "name": "Not-So-Jolly Rozzer",
+   "area": "Billabong Resort",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1110,
+   "xp": 378480
+  },
+  {
+   "id": 54,
+   "name": "Paranoia Activity",
+   "area": "Billabong Resort",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 350,
+   "xp": 119520
+  },
+  {
+   "id": 55,
+   "name": "The Great Explo-Dition",
+   "area": "Billabong Resort",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 500,
+   "xp": 169320
+  },
+  {
+   "id": 56,
+   "name": "Creatures From Billabong Lagoons",
+   "area": "Billabong Resort",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 670,
+   "xp": 229080
+  },
+  {
+   "id": 57,
+   "name": "The Key To Locke",
+   "area": "Billabong Resort",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 230,
+   "xp": 79680
+  },
+  {
+   "id": 58,
+   "name": "Lake Of Ire",
+   "area": "Eucalyptus Forest",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 290,
+   "xp": 99600
+  },
+  {
+   "id": 59,
+   "name": "Dreampunk",
+   "area": "Eucalyptus Forest",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 610,
+   "xp": 209160
+  },
+  {
+   "id": 60,
+   "name": "Morp And Memories",
+   "area": "Eucalyptus Forest",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 520,
+   "xp": 179280
+  },
+  {
+   "id": 61,
+   "name": "Cane-Do Attitude",
+   "area": "Billabong Resort",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 380,
+   "xp": 129480
+  },
+  {
+   "id": 62,
+   "name": "The Woe Warrior",
+   "area": "Wobbegong Territory",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 350,
+   "xp": 119520
+  },
+  {
+   "id": 63,
+   "name": "Furryosa Woe",
+   "area": "Wobbegong Territory",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 440,
+   "xp": 149400
+  },
+  {
+   "id": 64,
+   "name": "The Great Dreamscape",
+   "area": "Eucalyptus Forest",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 440,
+   "xp": 149400
+  },
+  {
+   "id": 65,
+   "name": "The Dream Master",
+   "area": "The Dreaming",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 350,
+   "xp": 119520
+  },
+  {
+   "id": 66,
+   "name": "Nightmare On Memory Lane",
+   "area": "The Dreaming",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 350,
+   "xp": 119520
+  },
+  {
+   "id": 67,
+   "name": "A New Nightmare",
+   "area": "The Dreaming",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 410,
+   "xp": 139440
+  },
+  {
+   "id": 68,
+   "name": "Veggie's Revenge",
+   "area": "The Dreaming",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 350,
+   "xp": 119520
+  },
+  {
+   "id": 69,
+   "name": "The Dream Child",
+   "area": "The Dreaming",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 350,
+   "xp": 119520
+  },
+  {
+   "id": 70,
+   "name": "The Dream Warriors",
+   "area": "The Dreaming",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 610,
+   "xp": 209160
+  },
+  {
+   "id": 71,
+   "name": "Freddie's Dread",
+   "area": "The Dreaming",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 350,
+   "xp": 119520
+  },
+  {
+   "id": 72,
+   "name": "The Final Nightmare",
+   "area": "The Dreaming",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 200,
+   "xp": 69720
+  },
+  {
+   "id": 73,
+   "name": "Dreams of Nothing",
+   "area": "The Dreaming",
+   "steps": [
+    {
+     "type": "interact"
+    }
+   ],
+   "gold": 200,
+   "xp": 69720
+  },
+  {
+   "id": 74,
+   "name": "Yes, To Novus!",
+   "area": "The Dreaming",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 49800
+  },
+  {
+   "id": 75,
+   "name": "Novus, No More",
+   "area": "Conatus / La Ville Rose",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 580,
+   "xp": 199200
+  },
+  {
+   "id": 76,
+   "name": "Heroes Of Old",
+   "area": "Telos / Wildlands",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 410,
+   "xp": 139440
+  },
+  {
+   "id": 77,
+   "name": "Bam, Zoom, To The Doom",
+   "area": "Conatus / Doom Moon",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 550,
+   "xp": 189240
+  },
+  {
+   "id": 78,
+   "name": "The Man On The Moon Is The Engineer",
+   "area": "Conatus / Doom Moon",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 610,
+   "xp": 209160
+  },
+  {
+   "id": 79,
+   "name": "Moon Magic!",
+   "area": "Conatus / Doom Moon",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 290,
+   "xp": 99600
+  },
+  {
+   "id": 80,
+   "name": "Wailers On The Moon",
+   "area": "Conatus / Doom Moon",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    }
+   ],
+   "instance": true,
+   "gold": 610,
+   "xp": 209160
+  },
+  {
+   "id": 81,
+   "name": "Wizard Vs. Spiral",
+   "area": "Conatus / Doom Moon",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 640,
+   "xp": 219120
+  },
+  {
+   "id": 82,
+   "name": "Doom Moon 101",
+   "area": "Conatus / Doom Moon",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 260,
+   "xp": 89640
+  },
+  {
+   "id": 83,
+   "name": "Pax Arcana",
+   "area": "The Arcanum / Conatus",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 440,
+   "xp": 149600
+  }
+ ]
+}

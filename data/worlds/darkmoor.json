@@ -1,0 +1,1734 @@
+{
+ "worldSlug": "darkmoor",
+ "worldName": null,
+ "source": "https://spiraltracker.com/darkmoor (web.archive.org snapshot, retrieved 2026-12-11)",
+ "quests": [
+  {
+   "id": 1,
+   "name": "A Rough Start",
+   "area": "Arcanum",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1320,
+   "xp": 179300
+  },
+  {
+   "id": 2,
+   "name": "Broken Things",
+   "area": "Arcanum",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 1390,
+   "xp": 188265
+  },
+  {
+   "id": 3,
+   "name": "Life & Lumies",
+   "area": "Lower Decks",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2050,
+   "xp": 277915
+  },
+  {
+   "id": 4,
+   "name": "Panopt-Outicon",
+   "area": "Arcanum",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 930,
+   "xp": 125510
+  },
+  {
+   "id": 5,
+   "name": "Bomb with the Wind",
+   "area": "Lower Decks",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false
+  },
+  {
+   "id": 6,
+   "name": "The Downer King",
+   "area": "Lower Decks",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true
+  },
+  {
+   "id": 7,
+   "name": "Plan B",
+   "area": "Arcanum",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1320,
+   "xp": 179300
+  },
+  {
+   "id": 8,
+   "name": "Sticks and Stone",
+   "area": "Lower Decks",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1390,
+   "xp": 188265
+  },
+  {
+   "id": 9,
+   "name": "Into Darkness",
+   "area": "Arcanum",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 930,
+   "xp": 125510
+  },
+  {
+   "id": 10,
+   "name": "The More You Tarot",
+   "area": "Outsiders Camp",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2120,
+   "xp": 286880
+  },
+  {
+   "id": 11,
+   "name": "The You You Are",
+   "area": "Outsiders Camp",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1790,
+   "xp": 242055
+  },
+  {
+   "id": 12,
+   "name": "Inn and Out",
+   "area": "Graveholm",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 790,
+   "xp": 107580
+  },
+  {
+   "id": 13,
+   "name": "Dog Days",
+   "area": "Graveholm",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1450,
+   "xp": 197230
+  },
+  {
+   "id": 14,
+   "name": "Catching Strays",
+   "area": "Graveholm",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 660,
+   "xp": 89650
+  },
+  {
+   "id": 15,
+   "name": "The Sword and the Stone",
+   "area": "Graveholm",
+   "steps": [
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 660,
+   "xp": 89650
+  },
+  {
+   "id": 16,
+   "name": "Cantrip Attitude",
+   "area": "Graveholm",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "cantrip"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cantrip"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1650,
+   "xp": 224125
+  },
+  {
+   "id": 17,
+   "name": "Creatures of the Day",
+   "area": "Graveholm",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 790,
+   "xp": 107580
+  },
+  {
+   "id": 18,
+   "name": "Diurnal Visitations",
+   "area": "Graveholm",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "photomancy"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 1320,
+   "xp": 179300
+  },
+  {
+   "id": 19,
+   "name": "Scholomari Parley",
+   "area": "Graveholm",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1850,
+   "xp": 251020
+  },
+  {
+   "id": 20,
+   "name": "Stakes and Stones",
+   "area": "Graveholm",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2580,
+   "xp": 349635
+  },
+  {
+   "id": 21,
+   "name": "I Loathe Lucy",
+   "area": "Graveholm",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 790,
+   "xp": 107580
+  },
+  {
+   "id": 22,
+   "name": "Glam Rock",
+   "area": "Graveholm",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1190,
+   "xp": 161370
+  },
+  {
+   "id": 23,
+   "name": "Breaking Branch",
+   "area": "Graveholm",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "gold": 1390,
+   "xp": 188265
+  },
+  {
+   "id": 24,
+   "name": "To the Mortal Plain!",
+   "area": "Outsiders Camp",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 790,
+   "xp": 107580
+  },
+  {
+   "id": 25,
+   "name": "Angry Mobs",
+   "area": "Mortal Plain",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 530,
+   "xp": 71720
+  },
+  {
+   "id": 26,
+   "name": "Village Sheeple",
+   "area": "Mortal Plain",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1720,
+   "xp": 233090
+  },
+  {
+   "id": 27,
+   "name": "My Enemy's Enemy",
+   "area": "Mortal Plain",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    }
+   ],
+   "gold": 930,
+   "xp": 125510
+  },
+  {
+   "id": 28,
+   "name": "Missing List of Missing",
+   "area": "Mortal Plain",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 990,
+   "xp": 134475
+  },
+  {
+   "id": 29,
+   "name": "The Recent Victim",
+   "area": "Mortal Plain",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "shadow_photomancy"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "photomancy"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "photomancy"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 3170,
+   "xp": 430320
+  },
+  {
+   "id": 30,
+   "name": "The Future Victim?",
+   "area": "Mortal Plain",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "photomancy"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "shadow_photomancy"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1650,
+   "xp": 224125
+  },
+  {
+   "id": 31,
+   "name": "The Survivors",
+   "area": "Mortal Plain",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "photomancy"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1120,
+   "xp": 152405
+  },
+  {
+   "id": 32,
+   "name": "Truth and Fights",
+   "area": "Mortal Plain",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 790,
+   "xp": 107580
+  },
+  {
+   "id": 33,
+   "name": "These Mobs Are Revolting",
+   "area": "Mortal Plain",
+   "steps": [
+    {
+     "type": "interact"
+    }
+   ],
+   "gold": 1590,
+   "xp": 215160
+  },
+  {
+   "id": 34,
+   "name": "Mayoral Dejection",
+   "area": "Mortal Plain",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 930,
+   "xp": 125510
+  },
+  {
+   "id": 35,
+   "name": "Seeds of Revolution",
+   "area": "Mortal Plain",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1650,
+   "xp": 224125
+  },
+  {
+   "id": 36,
+   "name": "Interlude With a Vampire",
+   "area": "Mortal Plain",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1450,
+   "xp": 197230
+  },
+  {
+   "id": 37,
+   "name": "Descent",
+   "area": "Mortal Plain",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1390,
+   "xp": 188265
+  },
+  {
+   "id": 38,
+   "name": "The Quarrel Plain",
+   "area": "Mortal Plain",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1260,
+   "xp": 170335
+  },
+  {
+   "id": 39,
+   "name": "Task of the Red Death",
+   "area": "Mortal Plain",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1980,
+   "xp": 268950
+  },
+  {
+   "id": 40,
+   "name": "Night of the Wolves",
+   "area": "Outsiders Camp",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 460,
+   "xp": 62755
+  },
+  {
+   "id": 41,
+   "name": "Blades of Gray",
+   "area": "Graveholm",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 860,
+   "xp": 116545
+  },
+  {
+   "id": 42,
+   "name": "Into the Howling Lands",
+   "area": "Outsiders Camp",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 600,
+   "xp": 80685
+  },
+  {
+   "id": 43,
+   "name": "Talking About Bruno",
+   "area": "Howling Lands",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 790,
+   "xp": 107580
+  },
+  {
+   "id": 44,
+   "name": "Were-Bear Picnic",
+   "area": "Howling Lands",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 1390,
+   "xp": 188265
+  },
+  {
+   "id": 45,
+   "name": "There Won't Be Blood",
+   "area": "Howling Lands",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 660,
+   "xp": 89650
+  },
+  {
+   "id": 46,
+   "name": "Seeking Glory",
+   "area": "Howling Lands",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 460,
+   "xp": 62755
+  },
+  {
+   "id": 47,
+   "name": "Dog Fighting",
+   "area": "Howling Lands",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 930,
+   "xp": 125510
+  },
+  {
+   "id": 48,
+   "name": "The Beasts Within",
+   "area": "Howling Lands",
+   "steps": [
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 660,
+   "xp": 89650
+  },
+  {
+   "id": 49,
+   "name": "Branching Dialogue",
+   "area": "Howling Lands",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1120,
+   "xp": 152405
+  },
+  {
+   "id": 50,
+   "name": "The Fourth Man",
+   "area": "Howling Lands",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 660,
+   "xp": 89650
+  },
+  {
+   "id": 51,
+   "name": "Wolfman Has Cards",
+   "area": "Howling Lands",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 990,
+   "xp": 134475
+  },
+  {
+   "id": 52,
+   "name": "Were-Dunnit",
+   "area": "Howling Lands",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "gold": 1260,
+   "xp": 170335
+  },
+  {
+   "id": 53,
+   "name": "To the Black Lagoon!",
+   "area": "Outsiders Camp",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 600,
+   "xp": 80685
+  },
+  {
+   "id": 54,
+   "name": "We Don't Need No Inculcation",
+   "area": "Black Lagoon",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 860,
+   "xp": 116545
+  },
+  {
+   "id": 55,
+   "name": "Scho No Mo'",
+   "area": "Black Lagoon",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 730,
+   "xp": 98615
+  },
+  {
+   "id": 56,
+   "name": "Substance of Shadow",
+   "area": "Black Lagoon",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 990,
+   "xp": 134475
+  },
+  {
+   "id": 57,
+   "name": "First, It Knocks",
+   "area": "Black Lagoon",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1190,
+   "xp": 161370
+  },
+  {
+   "id": 58,
+   "name": "Second, It Lies",
+   "area": "Black Lagoon",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cantrip"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1060,
+   "xp": 143440
+  },
+  {
+   "id": 59,
+   "name": "Third, It Devours",
+   "area": "Black Lagoon",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1450,
+   "xp": 197230
+  },
+  {
+   "id": 60,
+   "name": "The Sound of Malice",
+   "area": "Black Lagoon",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1060,
+   "xp": 143440
+  },
+  {
+   "id": 61,
+   "name": "Icks From the Pit",
+   "area": "Black Lagoon",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 660,
+   "xp": 89650
+  },
+  {
+   "id": 62,
+   "name": "Dreadtime Story",
+   "area": "Black Lagoon",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 1920,
+   "xp": 259985
+  },
+  {
+   "id": 63,
+   "name": "Pay It Swordward",
+   "area": "Black Lagoon",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1320,
+   "xp": 179300
+  },
+  {
+   "id": 64,
+   "name": "The Vile Cup",
+   "area": "Black Lagoon",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1190,
+   "xp": 161370
+  },
+  {
+   "id": 65,
+   "name": "Student Protest",
+   "area": "Black Lagoon",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1138,
+   "xp": 134475
+  },
+  {
+   "id": 66,
+   "name": "Velma's Vengeance",
+   "area": "Black Lagoon",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 660,
+   "xp": 89650
+  },
+  {
+   "id": 67,
+   "name": "What We Did in the Shadows",
+   "area": "Black Lagoon",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1980,
+   "xp": 268950
+  },
+  {
+   "id": 68,
+   "name": "To the Grave!",
+   "area": "Outsiders Camp",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 530,
+   "xp": 71720
+  },
+  {
+   "id": 69,
+   "name": "Parliament Parler",
+   "area": "Graveholm",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1190,
+   "xp": 161370
+  },
+  {
+   "id": 70,
+   "name": "Gray Robber",
+   "area": "Graveholm",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1920,
+   "xp": 259985
+  },
+  {
+   "id": 71,
+   "name": "One Last Trip...",
+   "area": "Outsiders Camp",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 460,
+   "xp": 62755
+  },
+  {
+   "id": 72,
+   "name": "Paved with Good Intentions",
+   "area": "Black Lagoon",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 790,
+   "xp": 107580
+  },
+  {
+   "id": 73,
+   "name": "Scholduggery",
+   "area": "Scholomance",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 930,
+   "xp": 125510
+  },
+  {
+   "id": 74,
+   "name": "The Way Things Weren't",
+   "area": "Scholomance",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 1390,
+   "xp": 188265
+  },
+  {
+   "id": 75,
+   "name": "The Delusion of Choice",
+   "area": "Scholomance",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 790,
+   "xp": 107580
+  },
+  {
+   "id": 76,
+   "name": "The Databrain That Wouldn't Die",
+   "area": "Scholomance",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 860,
+   "xp": 116545
+  },
+  {
+   "id": 77,
+   "name": "Scholhouse Rock",
+   "area": "Scholomance",
+   "steps": [
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1980,
+   "xp": 268950
+  },
+  {
+   "id": 78,
+   "name": "The Wrong of Creation",
+   "area": "Scholomance",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 400,
+   "xp": 53790
+  }
+ ]
+}

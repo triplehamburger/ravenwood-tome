@@ -1,0 +1,1843 @@
+{
+ "worldSlug": "karamelle",
+ "worldName": null,
+ "source": "https://spiraltracker.com/karamelle (web.archive.org snapshot, retrieved 2026-12-11)",
+ "quests": [
+  {
+   "id": 1,
+   "name": "Better Recognize",
+   "area": "Arcanum / Bastion",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 565,
+   "xp": 70621
+  },
+  {
+   "id": 2,
+   "name": "The Cabal Strikes Back",
+   "area": "Arcanum / Bastion",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 385,
+   "xp": 44138
+  },
+  {
+   "id": 3,
+   "name": "Prawn To King's Fourth",
+   "area": "Arcanum / Bastion",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 945,
+   "xp": 114759
+  },
+  {
+   "id": 4,
+   "name": "How Shellfish",
+   "area": "Arcanum / Bastion",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 1170,
+   "xp": 105931
+  },
+  {
+   "id": 5,
+   "name": "Mole Problems",
+   "area": "Arcanum / Bastion",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 970,
+   "xp": 105931
+  },
+  {
+   "id": 6,
+   "name": "Willkommen!",
+   "area": "Karamelle City",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "gold": 1175,
+   "xp": 150070
+  },
+  {
+   "id": 7,
+   "name": "GlockenSpoiled",
+   "area": "Karamelle City",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    }
+   ],
+   "instance": true,
+   "gold": 1755,
+   "xp": 185379
+  },
+  {
+   "id": 8,
+   "name": "Monsters Cabal",
+   "area": "Karamelle City",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1385,
+   "xp": 167725
+  },
+  {
+   "id": 9,
+   "name": "Candy Crushing",
+   "area": "Von Trap Estate / Rock Candy Mountains",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1325,
+   "xp": 158897
+  },
+  {
+   "id": 10,
+   "name": "Nana Nana Nana Nana Pet Man!",
+   "area": "Karamelle City",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "pet"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1205,
+   "xp": 141242
+  },
+  {
+   "id": 11,
+   "name": "Sweets-N-Stuff",
+   "area": "Gumdrop Forest",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 945,
+   "xp": 114759
+  },
+  {
+   "id": 12,
+   "name": "A Job from the Gnome Ranger",
+   "area": "Gumdrop Forest",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 765,
+   "xp": 88276
+  },
+  {
+   "id": 13,
+   "name": "The Gobbler Job",
+   "area": "Gumdrop Forest",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 1755,
+   "xp": 185379
+  },
+  {
+   "id": 14,
+   "name": "Sweetzburg Right Ahead!",
+   "area": "Sweetzburg Gummy Plant",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 970,
+   "xp": 105931
+  },
+  {
+   "id": 15,
+   "name": "Fizzling, Right?",
+   "area": "Sweetzburg Gummy Plant",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 995,
+   "xp": 123587
+  },
+  {
+   "id": 16,
+   "name": "Pow-Pow-Power Room",
+   "area": "Sweetzburg Gummy Plant",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    }
+   ],
+   "instance": true,
+   "gold": 1755,
+   "xp": 185379
+  },
+  {
+   "id": 17,
+   "name": "The Witching Scour",
+   "area": "Sweetzburg Gummy Plant",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1510,
+   "xp": 185380
+  },
+  {
+   "id": 18,
+   "name": "Quaky-Quaky",
+   "area": "Sweetzburg Gummy Plant",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 970,
+   "xp": 105931
+  },
+  {
+   "id": 19,
+   "name": "Sweet Words",
+   "area": "Sweetzburg Gummy Plant",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1755,
+   "xp": 185379
+  },
+  {
+   "id": 20,
+   "name": "Holey Factory Floor!",
+   "area": "Sweetzburg Gummy Plant",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "photomancy"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "photomancy"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1405,
+   "xp": 185381
+  },
+  {
+   "id": 21,
+   "name": "The Face Eaters",
+   "area": "Gumdrop Forest",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1220,
+   "xp": 141243
+  },
+  {
+   "id": 22,
+   "name": "Time To Nibbleheim",
+   "area": "Gumdrop Forest",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 765,
+   "xp": 88276
+  },
+  {
+   "id": 23,
+   "name": "Candy Critter Party Bag",
+   "area": "Gumdrop Forest",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 1755,
+   "xp": 185379
+  },
+  {
+   "id": 24,
+   "name": "Nibbleheim Stinks!",
+   "area": "Nibbleheim",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 560,
+   "xp": 70621
+  },
+  {
+   "id": 25,
+   "name": "Trouble with Nibbles",
+   "area": "Nibbleheim",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1355,
+   "xp": 150069
+  },
+  {
+   "id": 26,
+   "name": "A Foundry Most Foul",
+   "area": "Nibbleheim",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 970,
+   "xp": 105931
+  },
+  {
+   "id": 27,
+   "name": "Forever Mines",
+   "area": "Nibbleheim Mine",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1695,
+   "xp": 211863
+  },
+  {
+   "id": 28,
+   "name": "Shaking Hans",
+   "area": "Nibbleheim",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 1785,
+   "xp": 185379
+  },
+  {
+   "id": 29,
+   "name": "There's a Hole In Your Mine",
+   "area": "Nibbleheim Mine",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1620,
+   "xp": 185380
+  },
+  {
+   "id": 30,
+   "name": "Rigamatroll",
+   "area": "Nibbleheim Mine",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 1785,
+   "xp": 185379
+  },
+  {
+   "id": 31,
+   "name": "Better Choco-Late Than Never",
+   "area": "Nibbleheim Mine",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 740,
+   "xp": 105932
+  },
+  {
+   "id": 32,
+   "name": "Overtasking",
+   "area": "Nibbleheim Mine",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "d_and_c"
+    }
+   ],
+   "gold": 1425,
+   "xp": 141242
+  },
+  {
+   "id": 33,
+   "name": "Cursed-Case Scenario",
+   "area": "Nibbleheim Mine",
+   "steps": [
+    {
+     "type": "pet"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1200,
+   "xp": 123586
+  },
+  {
+   "id": 34,
+   "name": "The Proofing is in the Pudding",
+   "area": "Nibbleheim Mine",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1015,
+   "xp": 123587
+  },
+  {
+   "id": 35,
+   "name": "The Truth is in the Treacle",
+   "area": "Nibbleheim Mine",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "photomancy"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 1425,
+   "xp": 158897
+  },
+  {
+   "id": 36,
+   "name": "Oh Me, Oh Mine",
+   "area": "Nibbleheim Mine",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 815,
+   "xp": 105932
+  },
+  {
+   "id": 37,
+   "name": "Under The Candy Coating",
+   "area": "Nibbleheim Mine",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 965,
+   "xp": 114759
+  },
+  {
+   "id": 38,
+   "name": "Copy Waste-Ya!",
+   "area": "Gutenstadt",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 990,
+   "xp": 105931
+  },
+  {
+   "id": 39,
+   "name": "Can Haz Qhats!",
+   "area": "Gutenstadt",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1995,
+   "xp": 203034
+  },
+  {
+   "id": 40,
+   "name": "Candy Barred",
+   "area": "Gutenstadt",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 990,
+   "xp": 105931
+  },
+  {
+   "id": 41,
+   "name": "High-Fructose Action",
+   "area": "Gutenstadt",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1200,
+   "xp": 123586
+  },
+  {
+   "id": 42,
+   "name": "The Guten Escape",
+   "area": "Gutenstadt",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1125,
+   "xp": 150070
+  },
+  {
+   "id": 43,
+   "name": "Mage Against The Machine",
+   "area": "Gutenstadt",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1410,
+   "xp": 167725
+  },
+  {
+   "id": 44,
+   "name": "Nana Goes Nanners",
+   "area": "Gutenstadt",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 1785,
+   "xp": 185379
+  },
+  {
+   "id": 45,
+   "name": "Forest Stumps",
+   "area": "Black Licorice Forest",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1400,
+   "xp": 150070
+  },
+  {
+   "id": 46,
+   "name": "Witch Way",
+   "area": "Black Licorice Forest",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1385,
+   "xp": 176553
+  },
+  {
+   "id": 47,
+   "name": "Sugar Plum Rotten",
+   "area": "Black Licorice Forest",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1225,
+   "xp": 141242
+  },
+  {
+   "id": 48,
+   "name": "Gum Runner",
+   "area": "Black Licorice Forest",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 805,
+   "xp": 79448
+  },
+  {
+   "id": 49,
+   "name": "The Power of Sour",
+   "area": "Black Licorice Forest",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1005,
+   "xp": 105932
+  },
+  {
+   "id": 50,
+   "name": "What's The Farm?",
+   "area": "Candy Corn Farm",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1410,
+   "xp": 167725
+  },
+  {
+   "id": 51,
+   "name": "Brudel Legend",
+   "area": "Candy Corn Farm",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 1785,
+   "xp": 185379
+  },
+  {
+   "id": 52,
+   "name": "Moose Spit",
+   "area": "Candy Corn Farm",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2265,
+   "xp": 211862
+  },
+  {
+   "id": 53,
+   "name": "Corporate Espiomancy",
+   "area": "Candy Corn Farm",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 965,
+   "xp": 114759
+  },
+  {
+   "id": 54,
+   "name": "Secret Dross",
+   "area": "Candy Corn Farm",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "photomancy"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "elite"
+    }
+   ],
+   "instance": true,
+   "gold": 2675,
+   "xp": 291311
+  },
+  {
+   "id": 55,
+   "name": "Words of Power",
+   "area": "Candy Corn Farm",
+   "steps": [
+    {
+     "type": "photomancy"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1460,
+   "xp": 176553
+  },
+  {
+   "id": 56,
+   "name": "You Don't Know Gumberjack",
+   "area": "Candy Corn Farm",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "photomancy"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    }
+   ],
+   "instance": true,
+   "gold": 2020,
+   "xp": 220690
+  },
+  {
+   "id": 57,
+   "name": "Something Wonky This Way Comes",
+   "area": "Candy Corn Farm",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "photomancy"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1015,
+   "xp": 123587
+  },
+  {
+   "id": 58,
+   "name": "The Witch in The Woods",
+   "area": "Black Licorice Forest",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "pet"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 975,
+   "xp": 114759
+  },
+  {
+   "id": 59,
+   "name": "Screams In the Witch-House",
+   "area": "Black Licorice Forest",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1225,
+   "xp": 141242
+  },
+  {
+   "id": 60,
+   "name": "Kangaroo's Court",
+   "area": "Black Licorice Forest",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 2465,
+   "xp": 273656
+  },
+  {
+   "id": 61,
+   "name": "Down, Down To Gobbler Town",
+   "area": "Black Licorice Forest",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1200,
+   "xp": 123586
+  },
+  {
+   "id": 62,
+   "name": "Get To Gobblering",
+   "area": "Gobblerton",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 570,
+   "xp": 70621
+  },
+  {
+   "id": 63,
+   "name": "You Are What You Gobble",
+   "area": "Gobblerton",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 925,
+   "xp": 132415
+  },
+  {
+   "id": 64,
+   "name": "King Sized Conundrum",
+   "area": "Gobblerton",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1200,
+   "xp": 123586
+  },
+  {
+   "id": 65,
+   "name": "Hit The Gym",
+   "area": "Gobblerton",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1200,
+   "xp": 123586
+  },
+  {
+   "id": 66,
+   "name": "One Snotty Gym",
+   "area": "Gobblerton",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 1790,
+   "xp": 185379
+  },
+  {
+   "id": 67,
+   "name": "Work Witch",
+   "area": "Gobblerton",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 570,
+   "xp": 70621
+  },
+  {
+   "id": 68,
+   "name": "Mmmmm, Knowledge",
+   "area": "Gobblerton",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1015,
+   "xp": 123587
+  },
+  {
+   "id": 69,
+   "name": "GobbSmacked!",
+   "area": "Gobblerton",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1200,
+   "xp": 123586
+  },
+  {
+   "id": 70,
+   "name": "The King is in the Building",
+   "area": "Gobblerton",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 385,
+   "xp": 44138
+  },
+  {
+   "id": 71,
+   "name": "Nothingburger Extra cheese",
+   "area": "Gobblerton",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1160,
+   "xp": 167726
+  },
+  {
+   "id": 72,
+   "name": "The Good Kind of Crop Dusting",
+   "area": "Gobblerton",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1645,
+   "xp": 203036
+  },
+  {
+   "id": 73,
+   "name": "Please Pass the Jelly",
+   "area": "Gobblerton",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 1920,
+   "xp": 158898
+  },
+  {
+   "id": 74,
+   "name": "Just What They Kneaded",
+   "area": "Gobblerton",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "gold": 1415,
+   "xp": 176553
+  },
+  {
+   "id": 75,
+   "name": "Gobb-U-Ler Mechanics",
+   "area": "Gobblerton",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1430,
+   "xp": 176553
+  },
+  {
+   "id": 76,
+   "name": "World of Spycraft",
+   "area": "Karamelle City",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 810,
+   "xp": 88276
+  },
+  {
+   "id": 77,
+   "name": "What is Your Function?",
+   "area": "Karamelle City",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 795,
+   "xp": 88276
+  },
+  {
+   "id": 78,
+   "name": "Sweetened With Splendorphins",
+   "area": "Karamelle City",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 2295,
+   "xp": 265001
+  },
+  {
+   "id": 79,
+   "name": "Familiar Ground",
+   "area": "Karamelle City",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1010,
+   "xp": 105931
+  },
+  {
+   "id": 80,
+   "name": "Ninja-Bread House",
+   "area": "Karamelle City",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 1815,
+   "xp": 185379
+  },
+  {
+   "id": 81,
+   "name": "Worm Notice",
+   "area": "Karamelle City",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 795,
+   "xp": 88276
+  },
+  {
+   "id": 82,
+   "name": "Lair of The Spirit Eater",
+   "area": "Karamelle City",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    }
+   ],
+   "instance": true,
+   "gold": 2460,
+   "xp": 264828
+  },
+  {
+   "id": 83,
+   "name": "Supervillain Team-Up",
+   "area": "Karamelle City",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 645,
+   "xp": 79448
+  },
+  {
+   "id": 84,
+   "name": "Into The Unknown",
+   "area": "Karamelle City",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 795,
+   "xp": 88276
+  },
+  {
+   "id": 85,
+   "name": "We Have Met The Enemy",
+   "area": "Karamelle City",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 1815,
+   "xp": 185379
+  },
+  {
+   "id": 86,
+   "name": "The Ultimate Mystery",
+   "area": "Karamelle City",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1225,
+   "xp": 123586
+  },
+  {
+   "id": 87,
+   "name": "...And They is Us!",
+   "area": "Karamelle City",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 605,
+   "xp": 61793
+  },
+  {
+   "id": 88,
+   "name": "Everything And Nothing",
+   "area": "Karamelle City",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 380,
+   "xp": 52966
+  }
+ ]
+}

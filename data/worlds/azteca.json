@@ -1,0 +1,3300 @@
+{
+ "worldSlug": "azteca",
+ "worldName": null,
+ "source": "https://spiraltracker.com/azteca (web.archive.org snapshot, retrieved 2026-12-11)",
+ "quests": [
+  {
+   "id": 1,
+   "name": "First Star I See Tonight",
+   "area": "Ravenwood / Regent's Square",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 410,
+   "xp": 22620
+  },
+  {
+   "id": 2,
+   "name": "A Little Knowledge",
+   "area": "Ravenwood / Regent's Square",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 170,
+   "xp": 9695
+  },
+  {
+   "id": 3,
+   "name": "Way of the Dodo",
+   "area": "Ravenwood / Regent's Square",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 170,
+   "xp": 9695
+  },
+  {
+   "id": 4,
+   "name": "Land Before Time",
+   "area": "Ravenwood / Regent's Square",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 3230
+  },
+  {
+   "id": 5,
+   "name": "Life Finds a Way",
+   "area": "The Commons",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 3230
+  },
+  {
+   "id": 6,
+   "name": "Million Years in the Making",
+   "area": "The Zocalo",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 3230
+  },
+  {
+   "id": 7,
+   "name": "The Savage Land",
+   "area": "The Zocalo",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 350,
+   "xp": 19390
+  },
+  {
+   "id": 8,
+   "name": "Walk the Aztecosaur",
+   "area": "The Zocalo",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 60,
+   "xp": 3230
+  },
+  {
+   "id": 9,
+   "name": "Toward Shadowed Places",
+   "area": "Three Points",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 110,
+   "xp": 6460
+  },
+  {
+   "id": 10,
+   "name": "A Stranger in Paradise",
+   "area": "Three Points",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 3230
+  },
+  {
+   "id": 11,
+   "name": "Brief Encounters",
+   "area": "Three Points",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 650,
+   "xp": 35545
+  },
+  {
+   "id": 12,
+   "name": "Break Stuff",
+   "area": "Cenote",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 170,
+   "xp": 9695
+  },
+  {
+   "id": 13,
+   "name": "Into the Maw!",
+   "area": "Cenote",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 350,
+   "xp": 19390
+  },
+  {
+   "id": 14,
+   "name": "The Everbroken Axe",
+   "area": "Cenote",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 350,
+   "xp": 13390
+  },
+  {
+   "id": 15,
+   "name": "Back from the Brink",
+   "area": "The Zocalo",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 3230
+  },
+  {
+   "id": 16,
+   "name": "Here There Be Dinos",
+   "area": "The Zocalo",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 3230
+  },
+  {
+   "id": 17,
+   "name": "Trouble in Paradise",
+   "area": "Three Points",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 110,
+   "xp": 6460
+  },
+  {
+   "id": 18,
+   "name": "The Black Sun's Wake",
+   "area": "Three Points",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "instance": true,
+   "gold": 1145,
+   "xp": 66215
+  },
+  {
+   "id": 19,
+   "name": "Tides of Dreads",
+   "area": "Three Points",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 3230
+  },
+  {
+   "id": 20,
+   "name": "The Highway",
+   "area": "Three Points",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 110,
+   "xp": 6460
+  },
+  {
+   "id": 21,
+   "name": "Outsider",
+   "area": "Three Points",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 390,
+   "xp": 16150
+  },
+  {
+   "id": 22,
+   "name": "King of Fang and Claw",
+   "area": "Cenote",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 110,
+   "xp": 6655
+  },
+  {
+   "id": 23,
+   "name": "Black Orchid",
+   "area": "Cenote",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 660,
+   "xp": 37685
+  },
+  {
+   "id": 24,
+   "name": "Healing Light",
+   "area": "Cenote",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 110,
+   "xp": 10275
+  },
+  {
+   "id": 25,
+   "name": "The Lightless Depths",
+   "area": "Cenote",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 3425
+  },
+  {
+   "id": 26,
+   "name": "Cold Dead Hands",
+   "area": "Cenote",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "instance": true,
+   "gold": 50,
+   "xp": 69375
+  },
+  {
+   "id": 27,
+   "name": "Broken Idols",
+   "area": "Cenote",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 595,
+   "xp": 34255
+  },
+  {
+   "id": 28,
+   "name": "Living Dead Girl",
+   "area": "Cenote",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 730,
+   "xp": 41965
+  },
+  {
+   "id": 29,
+   "name": "Day Watch",
+   "area": "Three Points",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 3425
+  },
+  {
+   "id": 30,
+   "name": "Center of the Sun",
+   "area": "Three Points",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 50,
+   "xp": 3425
+  },
+  {
+   "id": 31,
+   "name": "The Clamor and the Chaos",
+   "area": "Three Points",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "instance": true,
+   "gold": 1100,
+   "xp": 62525
+  },
+  {
+   "id": 32,
+   "name": "Geometry of Shadows",
+   "area": "Three Points",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 110,
+   "xp": 6850
+  },
+  {
+   "id": 33,
+   "name": "Little Talks",
+   "area": "Three Points",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 3425
+  },
+  {
+   "id": 34,
+   "name": "The Truth May Vary",
+   "area": "Mangrove Marsh",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 3425
+  },
+  {
+   "id": 35,
+   "name": "Screams All Sound the Same",
+   "area": "Mangrove Marsh",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 915,
+   "xp": 52245
+  },
+  {
+   "id": 36,
+   "name": "Don't Know If I Am Wrong",
+   "area": "Mangrove Marsh",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 355,
+   "xp": 20555
+  },
+  {
+   "id": 37,
+   "name": "War, What Is It Good for?",
+   "area": "Mangrove Marsh",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 610,
+   "xp": 35115
+  },
+  {
+   "id": 38,
+   "name": "They Say We Must Fight",
+   "area": "Mangrove Marsh",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 415,
+   "xp": 23980
+  },
+  {
+   "id": 39,
+   "name": "War Means Tears",
+   "area": "Mangrove Marsh",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 110,
+   "xp": 6850
+  },
+  {
+   "id": 40,
+   "name": "Induction Then Destruction",
+   "area": "Mangrove Marsh",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 475,
+   "xp": 27405
+  },
+  {
+   "id": 41,
+   "name": "Nothing But a Heartbreaker",
+   "area": "Mangrove Marsh",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 110,
+   "xp": 7620
+  },
+  {
+   "id": 42,
+   "name": "Enemy to All Azteca Kind",
+   "area": "Mangrove Marsh",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 940,
+   "xp": 18160
+  },
+  {
+   "id": 43,
+   "name": "There's Got to Be a Better Way",
+   "area": "Mangrove Marsh",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 110,
+   "xp": 7620
+  },
+  {
+   "id": 44,
+   "name": "Thorn in My Pride",
+   "area": "Mangrove Marsh",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 175,
+   "xp": 10895
+  },
+  {
+   "id": 45,
+   "name": "My Only Hope",
+   "area": "Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 485,
+   "xp": 29055
+  },
+  {
+   "id": 46,
+   "name": "Rattle and Horn",
+   "area": "Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 50,
+   "xp": 3630
+  },
+  {
+   "id": 47,
+   "name": "Funky Monkey",
+   "area": "Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 360,
+   "xp": 21790
+  },
+  {
+   "id": 48,
+   "name": "Monkey Men",
+   "area": "Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 485,
+   "xp": 29055
+  },
+  {
+   "id": 49,
+   "name": "Monkey Business",
+   "area": "Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 360,
+   "xp": 21790
+  },
+  {
+   "id": 50,
+   "name": "Brass Monkey",
+   "area": "Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 360,
+   "xp": 21790
+  },
+  {
+   "id": 51,
+   "name": "Monkey Racket",
+   "area": "Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 360,
+   "xp": 21790
+  },
+  {
+   "id": 52,
+   "name": "Monkey Shine",
+   "area": "Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 440,
+   "xp": 26330
+  },
+  {
+   "id": 53,
+   "name": "Monkey Wrench",
+   "area": "Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 3630
+  },
+  {
+   "id": 54,
+   "name": "Art of Song",
+   "area": "Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 3630
+  },
+  {
+   "id": 55,
+   "name": "No Time to Cry",
+   "area": "Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 625,
+   "xp": 37225
+  },
+  {
+   "id": 56,
+   "name": "Dino Days Are Over",
+   "area": "Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 485,
+   "xp": 29055
+  },
+  {
+   "id": 57,
+   "name": "Raise It Up",
+   "area": "Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 235,
+   "xp": 14525
+  },
+  {
+   "id": 58,
+   "name": "Snake Song",
+   "area": "Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 175,
+   "xp": 10895
+  },
+  {
+   "id": 59,
+   "name": "Floodland",
+   "area": "Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 485,
+   "xp": 29055
+  },
+  {
+   "id": 60,
+   "name": "The Damage Done",
+   "area": "Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 175,
+   "xp": 10895
+  },
+  {
+   "id": 61,
+   "name": "Vision Things",
+   "area": "Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 175,
+   "xp": 10895
+  },
+  {
+   "id": 62,
+   "name": "This Corrosion",
+   "area": "Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 1510,
+   "xp": 88980
+  },
+  {
+   "id": 63,
+   "name": "Under the Spear",
+   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 3630
+  },
+  {
+   "id": 64,
+   "name": "Shadow of the Past",
+   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 3850
+  },
+  {
+   "id": 65,
+   "name": "Hungry Like the Lizard",
+   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 765,
+   "xp": 47165
+  },
+  {
+   "id": 66,
+   "name": "Into the Marsh",
+   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 765,
+   "xp": 47165
+  },
+  {
+   "id": 67,
+   "name": "King and Stoneheart",
+   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 245,
+   "xp": 15400
+  },
+  {
+   "id": 68,
+   "name": "Slow and Steady",
+   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 3850
+  },
+  {
+   "id": 69,
+   "name": "Carnosaur",
+   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 3850
+  },
+  {
+   "id": 70,
+   "name": "Journey to the Cenote of the Earth",
+   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 950,
+   "xp": 58715
+  },
+  {
+   "id": 71,
+   "name": "Grave Concerns",
+   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 3850
+  },
+  {
+   "id": 72,
+   "name": "13 Death",
+   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 385,
+   "xp": 58715
+  },
+  {
+   "id": 73,
+   "name": "The Hour of Dark Dawn",
+   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 3850
+  },
+  {
+   "id": 74,
+   "name": "Apocalypto Now",
+   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 515,
+   "xp": 31765
+  },
+  {
+   "id": 75,
+   "name": "Hollow at the Core",
+   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 940,
+   "xp": 57750
+  },
+  {
+   "id": 76,
+   "name": "King of the Lost",
+   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 3850
+  },
+  {
+   "id": 77,
+   "name": "How Do Dinosaurs Fly?",
+   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 825,
+   "xp": 47165
+  },
+  {
+   "id": 78,
+   "name": "Flying Boats Need Rudders",
+   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 3850
+  },
+  {
+   "id": 79,
+   "name": "Welcome to the Monkey House",
+   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 370,
+   "xp": 23100
+  },
+  {
+   "id": 80,
+   "name": "The Monkey and the Serpent",
+   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 640,
+   "xp": 39465
+  },
+  {
+   "id": 81,
+   "name": "Tail Rudder",
+   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 4080
+  },
+  {
+   "id": 82,
+   "name": "Secret of the Winds",
+   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 935,
+   "xp": 61215
+  },
+  {
+   "id": 83,
+   "name": "How Do Dinosaurs Build a Raft",
+   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 315,
+   "xp": 20400
+  },
+  {
+   "id": 84,
+   "name": "Mystics of a Feather",
+   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 4080
+  },
+  {
+   "id": 85,
+   "name": "Fine Furry Friend",
+   "area": "Zultun Dock",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 185,
+   "xp": 12240
+  },
+  {
+   "id": 86,
+   "name": "Sideways",
+   "area": "Zultun Dock",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 375,
+   "xp": 24485
+  },
+  {
+   "id": 87,
+   "name": "Feel the Pain",
+   "area": "Zultun Dock",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 520,
+   "xp": 33665
+  },
+  {
+   "id": 88,
+   "name": "Getting Rough",
+   "area": "Zultun Dock",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 375,
+   "xp": 24485
+  },
+  {
+   "id": 89,
+   "name": "Start Choppin",
+   "area": "Zultun Dock",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 175,
+   "xp": 12240
+  },
+  {
+   "id": 90,
+   "name": "Back to Your Heart",
+   "area": "Zultun Dock",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 4080
+  },
+  {
+   "id": 91,
+   "name": "Pieces",
+   "area": "Zultun Dock",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 505,
+   "xp": 32645
+  },
+  {
+   "id": 92,
+   "name": "Imagination Blind",
+   "area": "Zultun Dock",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 505,
+   "xp": 32645
+  },
+  {
+   "id": 93,
+   "name": "Lemon Scented",
+   "area": "Zultun Dock",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1040,
+   "xp": 66305
+  },
+  {
+   "id": 94,
+   "name": "I Live for that Look",
+   "area": "Zultun Dock",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 4080
+  },
+  {
+   "id": 95,
+   "name": "Out There",
+   "area": "Zultun Dock",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 175,
+   "xp": 12240
+  },
+  {
+   "id": 96,
+   "name": "Blue Bird Rockies",
+   "area": "Cloudburst Forest",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 375,
+   "xp": 24485
+  },
+  {
+   "id": 97,
+   "name": "Ain't Goin' Nowhere",
+   "area": "Cloudburst Forest",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 715,
+   "xp": 45905
+  },
+  {
+   "id": 98,
+   "name": "Don't Be Long",
+   "area": "Cloudburst Forest",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 4080
+  },
+  {
+   "id": 99,
+   "name": "Wind Driving In My Face",
+   "area": "Cloudburst Forest",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 825,
+   "xp": 53050
+  },
+  {
+   "id": 100,
+   "name": "The Smell of Prickly Pear",
+   "area": "Cloudburst Forest",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 970,
+   "xp": 62230
+  },
+  {
+   "id": 101,
+   "name": "Touch the Sky",
+   "area": "Cloudburst Forest",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 175,
+   "xp": 12975
+  },
+  {
+   "id": 102,
+   "name": "Last Known Surroundings",
+   "area": "Alto Alto",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 380,
+   "xp": 25955
+  },
+  {
+   "id": 103,
+   "name": "Look into the Air",
+   "area": "Alto Alto",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 120,
+   "xp": 7750
+  },
+  {
+   "id": 104,
+   "name": "Give Me a Sign",
+   "area": "Alto Alto",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 4325
+  },
+  {
+   "id": 105,
+   "name": "Keep Us Together",
+   "area": "Alto Alto",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 185,
+   "xp": 12975
+  },
+  {
+   "id": 106,
+   "name": "Need for Seed",
+   "area": "Alto Alto",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 380,
+   "xp": 25955
+  },
+  {
+   "id": 107,
+   "name": "Cloud Sign",
+   "area": "Alto Alto",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 4325
+  },
+  {
+   "id": 108,
+   "name": "Painting Clouds",
+   "area": "Alto Alto",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 4325
+  },
+  {
+   "id": 109,
+   "name": "Idlewild Blue",
+   "area": "Alto Alto",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 510,
+   "xp": 34605
+  },
+  {
+   "id": 110,
+   "name": "Bookpeople",
+   "area": "Alto Alto",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 655,
+   "xp": 44340
+  },
+  {
+   "id": 111,
+   "name": "Paint the Past",
+   "area": "Alto Alto",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 120,
+   "xp": 8650
+  },
+  {
+   "id": 112,
+   "name": "Red Paint",
+   "area": "Alto Alto",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 515,
+   "xp": 34605
+  },
+  {
+   "id": 113,
+   "name": "Brush with the Blues",
+   "area": "Alto Alto",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 380,
+   "xp": 25955
+  },
+  {
+   "id": 114,
+   "name": "Painting the Invisible",
+   "area": "Alto Alto",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 185,
+   "xp": 12975
+  },
+  {
+   "id": 115,
+   "name": "Shadow of the Day",
+   "area": "Alto Alto",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 525,
+   "xp": 35690
+  },
+  {
+   "id": 116,
+   "name": "Chasing the Sun",
+   "area": "Cloudburst Forest",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 4325
+  },
+  {
+   "id": 117,
+   "name": "Broken Sun",
+   "area": "Cloudburst Forest",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 315,
+   "xp": 21630
+  },
+  {
+   "id": 118,
+   "name": "Yellow of Sun",
+   "area": "Cloudburst Forest",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 120,
+   "xp": 8650
+  },
+  {
+   "id": 119,
+   "name": "The World Drags Me Down",
+   "area": "Cloudburst Forest",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 380,
+   "xp": 25955
+  },
+  {
+   "id": 120,
+   "name": "Element of Boldness",
+   "area": "Cloudburst Forest",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 640,
+   "xp": 43255
+  },
+  {
+   "id": 121,
+   "name": "Universal Language",
+   "area": "Cloudburst Forest",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 380,
+   "xp": 25955
+  },
+  {
+   "id": 122,
+   "name": "Attractive Force",
+   "area": "Cloudburst Forest",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 515,
+   "xp": 36685
+  },
+  {
+   "id": 123,
+   "name": "With Teeth",
+   "area": "Cloudburst Forest",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 4585
+  },
+  {
+   "id": 124,
+   "name": "The Hand that Feeds",
+   "area": "Cloudburst Forest",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 385,
+   "xp": 27515
+  },
+  {
+   "id": 125,
+   "name": "Underneath It All",
+   "area": "Cloudburst Forest",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 4585
+  },
+  {
+   "id": 126,
+   "name": "Wilting Flowers",
+   "area": "Cloudburst Forest",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 665,
+   "xp": 47005
+  },
+  {
+   "id": 127,
+   "name": "Head Down",
+   "area": "Cloudburst Forest",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 185,
+   "xp": 13755
+  },
+  {
+   "id": 128,
+   "name": "Lost Key",
+   "area": "Tierra de Brea",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 385,
+   "xp": 27515
+  },
+  {
+   "id": 129,
+   "name": "Tarnished Gold",
+   "area": "Tierra de Brea",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 665,
+   "xp": 47005
+  },
+  {
+   "id": 130,
+   "name": "Children's Lament",
+   "area": "Tierra de Brea",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 32100
+  },
+  {
+   "id": 131,
+   "name": "Dead Man's Will",
+   "area": "Tierra de Brea",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 995,
+   "xp": 69935
+  },
+  {
+   "id": 132,
+   "name": "Reforging the Bond",
+   "area": "Tierra de Brea",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 120,
+   "xp": 9170
+  },
+  {
+   "id": 133,
+   "name": "Major Key",
+   "area": "Tierra de Brea",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 185,
+   "xp": 13755
+  },
+  {
+   "id": 134,
+   "name": "Sign of Cipactli",
+   "area": "Tierra de Brea",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 185,
+   "xp": 13755
+  },
+  {
+   "id": 135,
+   "name": "Lying in Bait",
+   "area": "Tierra de Brea",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 185,
+   "xp": 13755
+  },
+  {
+   "id": 136,
+   "name": "Sign of Hunger",
+   "area": "Tierra de Brea",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 120,
+   "xp": 9170
+  },
+  {
+   "id": 137,
+   "name": "Proper Challenge",
+   "area": "Tierra de Brea",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 4585
+  },
+  {
+   "id": 138,
+   "name": "Showing Teeth",
+   "area": "Tierra de Brea",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 185,
+   "xp": 13755
+  },
+  {
+   "id": 139,
+   "name": "Safe Guard",
+   "area": "Tierra de Brea",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 4585
+  },
+  {
+   "id": 140,
+   "name": "Properly Petrified",
+   "area": "Tierra de Brea",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 4585
+  },
+  {
+   "id": 141,
+   "name": "Old Wounds",
+   "area": "Tierra de Brea",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 380,
+   "xp": 41270
+  },
+  {
+   "id": 142,
+   "name": "Fan Service",
+   "area": "Tierra de Brea",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 120,
+   "xp": 9720
+  },
+  {
+   "id": 143,
+   "name": "Snake Bite",
+   "area": "Tierra de Brea",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 390,
+   "xp": 29165
+  },
+  {
+   "id": 144,
+   "name": "The Jaws of Defeat",
+   "area": "Tierra de Brea",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 675,
+   "xp": 49820
+  },
+  {
+   "id": 145,
+   "name": "Black Hole Moon",
+   "area": "Tierra de Brea",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 525,
+   "xp": 38885
+  },
+  {
+   "id": 146,
+   "name": "In My Eyes",
+   "area": "Tierra de Brea",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 120,
+   "xp": 9720
+  },
+  {
+   "id": 147,
+   "name": "Straight and Narrow Track",
+   "area": "Pitch Black Lake",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 390,
+   "xp": 29165
+  },
+  {
+   "id": 148,
+   "name": "Six Days at the Bottom",
+   "area": "Pitch Black Lake",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 675,
+   "xp": 49820
+  },
+  {
+   "id": 149,
+   "name": "When the Thunder Rolls",
+   "area": "Pitch Black Lake",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 525,
+   "xp": 38885
+  },
+  {
+   "id": 150,
+   "name": "Don't Have to Worry",
+   "area": "Pitch Black Lake",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 185,
+   "xp": 14580
+  },
+  {
+   "id": 151,
+   "name": "Walk Through the Garden",
+   "area": "Pitch Black Lake",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 525,
+   "xp": 38885
+  },
+  {
+   "id": 152,
+   "name": "Pretty Teeth Dear",
+   "area": "Pitch Black Lake",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 540,
+   "xp": 40100
+  },
+  {
+   "id": 153,
+   "name": "Scarlet Billows",
+   "area": "Pitch Black Lake",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 14580
+  },
+  {
+   "id": 154,
+   "name": "A Fish Called Vonda",
+   "area": "Pitch Black Lake",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 390,
+   "xp": 29160
+  },
+  {
+   "id": 155,
+   "name": "Schooling Fish",
+   "area": "Pitch Black Lake",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1545,
+   "xp": 113015
+  },
+  {
+   "id": 156,
+   "name": "Friend Not Food",
+   "area": "Pitch Black Lake",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 15460
+  },
+  {
+   "id": 157,
+   "name": "Go With the Flow",
+   "area": "Pitch Black Lake",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 675,
+   "xp": 52820
+  },
+  {
+   "id": 158,
+   "name": "Hum a Few Bars",
+   "area": "Pitch Black Lake",
+   "steps": [
+    {
+     "type": "interact"
+    }
+   ],
+   "gold": 190,
+   "xp": 15460
+  },
+  {
+   "id": 159,
+   "name": "The Moon is Down",
+   "area": "Pitch Black Lake",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 1325,
+   "xp": 92760
+  },
+  {
+   "id": 160,
+   "name": "Let the Only Sound Be the Overflow",
+   "area": "Cloudburst Forest",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 5155
+  },
+  {
+   "id": 161,
+   "name": "World's a Beast of Burden",
+   "area": "Cloudburst Forest",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 60,
+   "xp": 5155
+  },
+  {
+   "id": 162,
+   "name": "Smart Food",
+   "area": "Cloudburst Forest",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 400,
+   "xp": 30920
+  },
+  {
+   "id": 163,
+   "name": "Land that Time Forgot",
+   "area": "Cloudburst Forest",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 60,
+   "xp": 5155
+  },
+  {
+   "id": 164,
+   "name": "Wasn't Born to Follow",
+   "area": "Alto Alto",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 60,
+   "xp": 5155
+  },
+  {
+   "id": 165,
+   "name": "Catastrophe and the Cure",
+   "area": "Alto Alto",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 400,
+   "xp": 30920
+  },
+  {
+   "id": 166,
+   "name": "Chimes of Freedom",
+   "area": "Alto Alto",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": null
+  },
+  {
+   "id": 167,
+   "name": "Hickory Wind",
+   "area": "Alto Alto",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": null
+  },
+  {
+   "id": 168,
+   "name": "Your Hand in Mine",
+   "area": "Alto Alto",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": null
+  },
+  {
+   "id": 169,
+   "name": "Lost Land of the Jaguars",
+   "area": "Floating Mountains",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 810,
+   "xp": 69260
+  },
+  {
+   "id": 170,
+   "name": "Place of the Cactus Stone",
+   "area": "Floating Mountains",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 185,
+   "xp": 14580
+  },
+  {
+   "id": 171,
+   "name": "The Fire and the Fury",
+   "area": "Floating Mountains",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 390,
+   "xp": 29160
+  },
+  {
+   "id": 172,
+   "name": "The Wrong Hands",
+   "area": "Floating Mountains",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 675,
+   "xp": 49820
+  },
+  {
+   "id": 173,
+   "name": "Sky Walker",
+   "area": "Floating Mountains",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 475,
+   "xp": 35240
+  },
+  {
+   "id": 174,
+   "name": "The Sun is Down",
+   "area": "Floating Mountains",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 5460
+  },
+  {
+   "id": 175,
+   "name": "Wait Wait Don't Tell Me",
+   "area": "Floating Mountains",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 5460
+  },
+  {
+   "id": 176,
+   "name": "Snow and Lights",
+   "area": "Floating Mountains",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 5460
+  },
+  {
+   "id": 177,
+   "name": "Eagle of Fire",
+   "area": "Floating Mountains",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 5790
+  },
+  {
+   "id": 178,
+   "name": "The Walking Dead",
+   "area": "Twin Giants",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 410,
+   "xp": 34740
+  },
+  {
+   "id": 179,
+   "name": "Glittering Blackness",
+   "area": "Twin Giants",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 570,
+   "xp": 47770
+  },
+  {
+   "id": 180,
+   "name": "Behind Closed Doors",
+   "area": "Twin Giants",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 130,
+   "xp": 11580
+  },
+  {
+   "id": 181,
+   "name": "Explosions in the Sky",
+   "area": "Twin Giants",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 410,
+   "xp": 34740
+  },
+  {
+   "id": 182,
+   "name": "Strong Smooth Words",
+   "area": "Twin Giants",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1060,
+   "xp": 88300
+  },
+  {
+   "id": 183,
+   "name": "The Sun Will Light the Way",
+   "area": "Twin Giants",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 780,
+   "xp": 65140
+  },
+  {
+   "id": 184,
+   "name": "Have You Seen Her Face",
+   "area": "Twin Giants",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1200,
+   "xp": 99880
+  },
+  {
+   "id": 185,
+   "name": "One Voice Above the Din",
+   "area": "Twin Giants",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 920,
+   "xp": 76720
+  },
+  {
+   "id": 186,
+   "name": "The Long March",
+   "area": "Twin Giants",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 410,
+   "xp": 34740
+  },
+  {
+   "id": 187,
+   "name": "Not a Cold Dead Place",
+   "area": "Twin Giants",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 60,
+   "xp": 5790
+  },
+  {
+   "id": 188,
+   "name": "Birth and Death of the Day",
+   "area": "Twin Giants",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 1200,
+   "xp": 99880
+  },
+  {
+   "id": 189,
+   "name": "Remember Me As a Time of Day",
+   "area": "Twin Giants",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 60,
+   "xp": 5790
+  },
+  {
+   "id": 190,
+   "name": "Sky Above, Fields Below",
+   "area": "Twin Giants",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 89,
+   "xp": 5790
+  },
+  {
+   "id": 191,
+   "name": "Jaguar Pounces on a Wizard",
+   "area": "Twin Giants",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 570,
+   "xp": 47770
+  },
+  {
+   "id": 192,
+   "name": "It's the End of the World As We Know It",
+   "area": "Twin Giants",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 200,
+   "xp": 17370
+  },
+  {
+   "id": 193,
+   "name": "The Lost World",
+   "area": "Twin Giants",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 60,
+   "xp": 5790
+  },
+  {
+   "id": 194,
+   "name": "Song of the Swamp",
+   "area": "Twin Giants",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 850,
+   "xp": 70930
+  },
+  {
+   "id": 195,
+   "name": "Tall Enough to Meet the Sun",
+   "area": "Twin Giants",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 200,
+   "xp": 17370
+  },
+  {
+   "id": 196,
+   "name": "This Is the Way the World Ends",
+   "area": "Twin Giants",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 3570,
+   "xp": 272140
+  },
+  {
+   "id": 197,
+   "name": "Speaker for the Dead",
+   "area": "Wizard City",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 130,
+   "xp": 11580
+  }
+ ]
+}

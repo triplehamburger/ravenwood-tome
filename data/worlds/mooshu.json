@@ -1,0 +1,1386 @@
+{
+ "worldSlug": "mooshu",
+ "worldName": null,
+ "source": "https://spiraltracker.com/mooshu (web.archive.org snapshot, retrieved 2026-12-11)",
+ "quests": [
+  {
+   "id": 1,
+   "name": "Bad News...",
+   "area": "Jade Palace",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 176,
+   "xp": 265
+  },
+  {
+   "id": 2,
+   "name": "MooShu",
+   "area": "Jade Palace",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 375
+  },
+  {
+   "id": 3,
+   "name": "Welcome to MooShu?",
+   "area": "Jade Palace",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 325
+  },
+  {
+   "id": 4,
+   "name": "Mind Games",
+   "area": "Jade Palace",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 335
+  },
+  {
+   "id": 5,
+   "name": "Do You Mind?",
+   "area": "Jade Palace",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 665
+  },
+  {
+   "id": 6,
+   "name": "A Test of Strength",
+   "area": "Jade Palace",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 1655
+  },
+  {
+   "id": 7,
+   "name": "The Great Moodha",
+   "area": "Jade Palace",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 2075
+  },
+  {
+   "id": 8,
+   "name": "An Ailing Emperor",
+   "area": "Jade Palace",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 335
+  },
+  {
+   "id": 9,
+   "name": "War Pigs",
+   "area": "Hametsu Village",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 335
+  },
+  {
+   "id": 10,
+   "name": "Counting Sheep",
+   "area": "Hametsu Village",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 83,
+   "xp": 645
+  },
+  {
+   "id": 11,
+   "name": "Armed and Dangerous",
+   "area": "Hametsu Village",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 83,
+   "xp": 645
+  },
+  {
+   "id": 12,
+   "name": "Sneak Attack",
+   "area": "Hametsu Village",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 83,
+   "xp": 1600
+  },
+  {
+   "id": 13,
+   "name": "Never Again",
+   "area": "Hametsu Village",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 83,
+   "xp": 1600
+  },
+  {
+   "id": 14,
+   "name": "Following Orders",
+   "area": "Hametsu Village",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 176,
+   "xp": 2075
+  },
+  {
+   "id": 15,
+   "name": "Spies Like Us",
+   "area": "Tatakai Outpost",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 335
+  },
+  {
+   "id": 16,
+   "name": "Inside Scoop",
+   "area": "Tatakai Outpost",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 88,
+   "xp": 665
+  },
+  {
+   "id": 17,
+   "name": "Cold Cut",
+   "area": "Tatakai Outpost",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 335
+  },
+  {
+   "id": 18,
+   "name": "Appetite for Destruction",
+   "area": "Tatakai Outpost",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 88,
+   "xp": 665
+  },
+  {
+   "id": 19,
+   "name": "Run Away, Run Away!",
+   "area": "Tatakai Outpost",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 88,
+   "xp": 1655
+  },
+  {
+   "id": 20,
+   "name": "No Quarter",
+   "area": "Tatakai Outpost",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 88,
+   "xp": 2085
+  },
+  {
+   "id": 21,
+   "name": "A Fighting Chance",
+   "area": "Tatakai Outpost",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 176,
+   "xp": 2085
+  },
+  {
+   "id": 22,
+   "name": "You're Fired!",
+   "area": "Tatakai Outpost",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 88,
+   "xp": 665
+  },
+  {
+   "id": 23,
+   "name": "Key to Success",
+   "area": "Tatakai Outpost",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 88,
+   "xp": 1665
+  },
+  {
+   "id": 24,
+   "name": "Let Me Shek",
+   "area": "Tatakai Outpost",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 88,
+   "xp": 2085
+  },
+  {
+   "id": 25,
+   "name": "A Tale of Two Brothers",
+   "area": "Tatakai Outpost",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 176,
+   "xp": 2085
+  },
+  {
+   "id": 26,
+   "name": "To the Front!",
+   "area": "Crimson Fields",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 335
+  },
+  {
+   "id": 27,
+   "name": "The General",
+   "area": "Crimson Fields",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 0,
+   "xp": 335
+  },
+  {
+   "id": 28,
+   "name": "A Strong Defense\u00e2\u0080\u00a6",
+   "area": "Crimson Fields",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 88,
+   "xp": 665
+  },
+  {
+   "id": 29,
+   "name": "Is a Good Defense",
+   "area": "Crimson Fields",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 88,
+   "xp": 665
+  },
+  {
+   "id": 30,
+   "name": "Scouring for Scouts",
+   "area": "Crimson Fields",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 176,
+   "xp": 2085
+  },
+  {
+   "id": 31,
+   "name": "A Soldier's Duty",
+   "area": "Crimson Fields",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 0,
+   "xp": 335
+  },
+  {
+   "id": 32,
+   "name": "Stone Cold",
+   "area": "Crimson Fields",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 88,
+   "xp": 2085
+  },
+  {
+   "id": 33,
+   "name": "Passing Stones",
+   "area": "Crimson Fields",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 180,
+   "xp": 2095
+  },
+  {
+   "id": 34,
+   "name": "Battle of Evermore",
+   "area": "Crimson Fields",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 90,
+   "xp": 1675
+  },
+  {
+   "id": 35,
+   "name": "Warlord Katsumori",
+   "area": "Crimson Fields",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 180,
+   "xp": 2095
+  },
+  {
+   "id": 36,
+   "name": "Sword of Omens",
+   "area": "Shoshun Village / Cave of Solitude",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 176,
+   "xp": 2075
+  },
+  {
+   "id": 37,
+   "name": "Clear Waters",
+   "area": "Shoshun Village / Cave of Solitude",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 335
+  },
+  {
+   "id": 38,
+   "name": "Patience",
+   "area": "Shoshun Village / Cave of Solitude",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 335
+  },
+  {
+   "id": 39,
+   "name": "No Disassemble",
+   "area": "Shoshun Village / Cave of Solitude",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 1675
+  },
+  {
+   "id": 40,
+   "name": "Second Serving",
+   "area": "Shoshun Village / Cave of Solitude",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 1675
+  },
+  {
+   "id": 41,
+   "name": "Hut Hut Hut!",
+   "area": "Shoshun Village / Cave of Solitude",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 1675
+  },
+  {
+   "id": 42,
+   "name": "Pagoda Puzzle",
+   "area": "Cave of Solitude",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 2095
+  },
+  {
+   "id": 43,
+   "name": "The Final Peace",
+   "area": "Shoshun Village / Cave of Solitude",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 93,
+   "xp": 2215
+  },
+  {
+   "id": 44,
+   "name": "Forest Flowers",
+   "area": "Cave of Solitude",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 710
+  },
+  {
+   "id": 45,
+   "name": "Spiritual Offering",
+   "area": "Shoshun Village / Cave of Solitude",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 355
+  },
+  {
+   "id": 46,
+   "name": "Jade Scepter",
+   "area": "Shoshun Village / Cave of Solitude",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 186,
+   "xp": 2215
+  },
+  {
+   "id": 47,
+   "name": "Due Diligence",
+   "area": "Kishibe Village",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 355
+  },
+  {
+   "id": 48,
+   "name": "Earth Day",
+   "area": "Kishibe Village",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 355
+  },
+  {
+   "id": 49,
+   "name": "Crazy for You",
+   "area": "Kishibe Village",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 93,
+   "xp": 710
+  },
+  {
+   "id": 50,
+   "name": "Shrining Example",
+   "area": "Kishibe Village",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 710
+  },
+  {
+   "id": 51,
+   "name": "Happy Earth Spirits",
+   "area": "Kishibe Village",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 95,
+   "xp": 2355
+  },
+  {
+   "id": 52,
+   "name": "Water Everywhere\u00e2\u0080\u00a6",
+   "area": "Kishibe Village",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 1175
+  },
+  {
+   "id": 53,
+   "name": "Monknapping!",
+   "area": "Kishibe Village",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 93,
+   "xp": 2215
+  },
+  {
+   "id": 54,
+   "name": "Did You Miss Me?",
+   "area": "Kishibe Village",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 710
+  },
+  {
+   "id": 55,
+   "name": "Beauty Is Shrine Deep",
+   "area": "Kishibe Village",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 2355
+  },
+  {
+   "id": 56,
+   "name": "A Good Guardian",
+   "area": "Kishibe Village",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 375
+  },
+  {
+   "id": 57,
+   "name": "\u00e2\u0080\u00a6Is Hard to Find",
+   "area": "Kishibe Village",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 375
+  },
+  {
+   "id": 58,
+   "name": "For the Emperor!",
+   "area": "Kishibe Village",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 93,
+   "xp": 1775
+  },
+  {
+   "id": 59,
+   "name": "Stolen Food",
+   "area": "Kishibe Village",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 1775
+  },
+  {
+   "id": 60,
+   "name": "Monk Follies",
+   "area": "Kishibe Village",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 375
+  },
+  {
+   "id": 61,
+   "name": "Worthy Acts",
+   "area": "Kishibe Village",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 2355
+  },
+  {
+   "id": 62,
+   "name": "Air Apparent",
+   "area": "Kishibe Village",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 95,
+   "xp": 2355
+  },
+  {
+   "id": 63,
+   "name": "The Stuff of Epics",
+   "area": "Kishibe Village",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 2355
+  },
+  {
+   "id": 64,
+   "name": "Release",
+   "area": "Shirataki Temple",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 95,
+   "xp": 2355
+  },
+  {
+   "id": 65,
+   "name": "River Temple",
+   "area": "Shirataki Temple",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 0,
+   "xp": 1370
+  },
+  {
+   "id": 66,
+   "name": "Summoning the Spirit",
+   "area": "Shirataki Temple",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 196,
+   "xp": 2410
+  },
+  {
+   "id": 67,
+   "name": "Contemplation",
+   "area": "Ancient Burial Grounds",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 196,
+   "xp": 2410
+  },
+  {
+   "id": 68,
+   "name": "Oni of Death",
+   "area": "Ancient Burial Grounds",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 410
+  },
+  {
+   "id": 69,
+   "name": "The Only Way",
+   "area": "Ancient Burial Grounds",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 410
+  },
+  {
+   "id": 70,
+   "name": "A Hand from Beyond",
+   "area": "Ancient Burial Grounds",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 98,
+   "xp": 775
+  },
+  {
+   "id": 71,
+   "name": "Shadowy Secrets",
+   "area": "Ancient Burial Grounds",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 775
+  },
+  {
+   "id": 72,
+   "name": "Third Time's the Charm",
+   "area": "Ancient Burial Grounds",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 98,
+   "xp": 2410
+  },
+  {
+   "id": 73,
+   "name": "Torchure",
+   "area": "Ancient Burial Grounds",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 2410
+  },
+  {
+   "id": 74,
+   "name": "A Dirty Job",
+   "area": "Ancient Burial Grounds",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 100,
+   "xp": 815
+  },
+  {
+   "id": 75,
+   "name": "To the Great Beyond",
+   "area": "Ancient Burial Grounds",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 2030
+  },
+  {
+   "id": 76,
+   "name": "Grandpa Says Hi!",
+   "area": "Ancient Burial Grounds",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 200,
+   "xp": 2535
+  },
+  {
+   "id": 77,
+   "name": "Desperate Measures",
+   "area": "Village of Sorrow",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 410
+  },
+  {
+   "id": 78,
+   "name": "Be Very, Very Quiet",
+   "area": "Village of Sorrow",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 100,
+   "xp": 2030
+  },
+  {
+   "id": 79,
+   "name": "Or Call a Locksmith",
+   "area": "Village of Sorrow",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 100,
+   "xp": 2030
+  },
+  {
+   "id": 80,
+   "name": "Spiritual Awakening",
+   "area": "Village of Sorrow",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 2535
+  },
+  {
+   "id": 81,
+   "name": "Chain Request",
+   "area": "Village of Sorrow",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 450
+  },
+  {
+   "id": 82,
+   "name": "Soooooul Chain",
+   "area": "Village of Sorrow",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 2030
+  },
+  {
+   "id": 83,
+   "name": "A Good Forgery",
+   "area": "Village of Sorrow",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 206,
+   "xp": 2840
+  },
+  {
+   "id": 84,
+   "name": "Smells Like Spirit",
+   "area": "Village of Sorrow",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 103,
+   "xp": 2270
+  },
+  {
+   "id": 85,
+   "name": "Carried Away",
+   "area": "Yoshihito Temple",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 206,
+   "xp": 2840
+  },
+  {
+   "id": 86,
+   "name": "Oni No Death",
+   "area": "Yoshihito Temple",
+   "steps": [
+    {
+     "type": "interact"
+    }
+   ],
+   "gold": 206,
+   "xp": 2840
+  },
+  {
+   "id": 87,
+   "name": "Left Behind",
+   "area": "Yoshihito Temple",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "instance": true,
+   "gold": 0,
+   "xp": 327
+  },
+  {
+   "id": 88,
+   "name": "Question of Faith",
+   "area": "Yoshihito Temple",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 103,
+   "xp": 2840
+  },
+  {
+   "id": 89,
+   "name": "Tree of Life",
+   "area": "Yoshihito Temple",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 206,
+   "xp": 2840
+  },
+  {
+   "id": 90,
+   "name": "An Imperial Cure",
+   "area": "Emperor's Throne Room",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 103,
+   "xp": 2840
+  },
+  {
+   "id": 91,
+   "name": "The Key At Last",
+   "area": "Emperor's Throne Room",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 206,
+   "xp": 3000
+  }
+ ]
+}

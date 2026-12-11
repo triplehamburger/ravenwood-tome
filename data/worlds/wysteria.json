@@ -1,0 +1,619 @@
+{
+ "worldSlug": "wysteria",
+ "worldName": "Wysteria",
+ "source": "https://spiraltracker.com/wysteria (web.archive.org snapshot, retrieved 2026-12-11)",
+ "quests": [
+  {
+   "id": 1,
+   "name": "To the Registrar",
+   "area": "Wizard City",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 10,
+   "xp": 115
+  },
+  {
+   "id": 2,
+   "name": "Exchange Student",
+   "area": "Wizard City",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 10,
+   "xp": 115
+  },
+  {
+   "id": 3,
+   "name": "The Spiral Cup",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 105,
+   "xp": 1190
+  },
+  {
+   "id": 4,
+   "name": "Bunking With the Enemy",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 60,
+   "xp": 690
+  },
+  {
+   "id": 5,
+   "name": "Meet the New Boss",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 10,
+   "xp": 115
+  },
+  {
+   "id": 6,
+   "name": "Teacher Teacher",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 80,
+   "xp": 920
+  },
+  {
+   "id": 7,
+   "name": "Seek Out the Source",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 20,
+   "xp": 250
+  },
+  {
+   "id": 8,
+   "name": "O'Hare-y Situation",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 10,
+   "xp": 125
+  },
+  {
+   "id": 9,
+   "name": "Goblin Up",
+   "area": "Pegasus Place",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 920
+  },
+  {
+   "id": 10,
+   "name": "Hey Verne!",
+   "area": "Pegasus Place",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 10,
+   "xp": 155
+  },
+  {
+   "id": 11,
+   "name": "Of Unknown Origin",
+   "area": "Pegasus Place",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 25,
+   "xp": 305
+  },
+  {
+   "id": 12,
+   "name": "Lapin It Up",
+   "area": "Pegasus Place",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 10,
+   "xp": 155
+  },
+  {
+   "id": 13,
+   "name": "In-Flight Meals",
+   "area": "Pegasus Place",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 920
+  },
+  {
+   "id": 14,
+   "name": "Hobble Gobble",
+   "area": "Pegasus Place",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 920
+  },
+  {
+   "id": 15,
+   "name": "Peg-A-Portal",
+   "area": "Pegasus Place",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 30,
+   "xp": 465
+  },
+  {
+   "id": 16,
+   "name": "Shopping List",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 60,
+   "xp": 750
+  },
+  {
+   "id": 17,
+   "name": "Check This Out",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 40,
+   "xp": 500
+  },
+  {
+   "id": 18,
+   "name": "Return To Verne",
+   "area": "Pegasus Place",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 10,
+   "xp": 125
+  },
+  {
+   "id": 19,
+   "name": "Portal Remains",
+   "area": "Pegasus Place",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 140,
+   "xp": 1685
+  },
+  {
+   "id": 20,
+   "name": "The Starting Bell",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 10,
+   "xp": 125
+  },
+  {
+   "id": 21,
+   "name": "One Good Tournament",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 625
+  },
+  {
+   "id": 22,
+   "name": "It Was Just Here\u00e2\u0080\u00a6",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 30,
+   "xp": 405
+  },
+  {
+   "id": 23,
+   "name": "Show Must Go On",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1515,
+   "xp": 120
+  },
+  {
+   "id": 24,
+   "name": "The Principal's Office",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 10,
+   "xp": 135
+  },
+  {
+   "id": 25,
+   "name": "Housing Bureau",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 20,
+   "xp": 270
+  },
+  {
+   "id": 26,
+   "name": "All Signs Point To\u00e2\u0080\u00a6",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 120,
+   "xp": 1515
+  },
+  {
+   "id": 27,
+   "name": "Get a Clue",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 20,
+   "xp": 270
+  },
+  {
+   "id": 28,
+   "name": "Tree and Leaf",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 405,
+   "xp": 30
+  },
+  {
+   "id": 29,
+   "name": "Second Chants",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 40,
+   "xp": 540
+  },
+  {
+   "id": 30,
+   "name": "For Want of a Wand",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 725
+  },
+  {
+   "id": 31,
+   "name": "Let's Dance",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 725
+  },
+  {
+   "id": 32,
+   "name": "Take Your Leave",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 10,
+   "xp": 145
+  },
+  {
+   "id": 33,
+   "name": "Green Thumb",
+   "area": "Tanglewood Way",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 80,
+   "xp": 1185
+  },
+  {
+   "id": 34,
+   "name": "Tree Top",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 20,
+   "xp": 290
+  },
+  {
+   "id": 35,
+   "name": "Step Into My Parlor",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 95,
+   "xp": 1185
+  },
+  {
+   "id": 36,
+   "name": "Bramble On",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 130,
+   "xp": 1615
+  },
+  {
+   "id": 37,
+   "name": "Last Round",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 135,
+   "xp": 1765
+  },
+  {
+   "id": 38,
+   "name": "We Are the Champions",
+   "area": "Pigswick Academy",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 10,
+   "xp": 155
+  }
+ ]
+}

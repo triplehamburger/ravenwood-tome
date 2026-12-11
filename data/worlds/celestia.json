@@ -1,0 +1,1817 @@
+{
+ "worldSlug": "celestia",
+ "worldName": null,
+ "source": "https://spiraltracker.com/celestia (web.archive.org snapshot, retrieved 2026-12-11)",
+ "quests": [
+  {
+   "id": 1,
+   "name": "Magic: The Archmastering",
+   "area": "Wizard City",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "tutorial"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 15,
+   "xp": 500
+  },
+  {
+   "id": 2,
+   "name": "Balestrom's Burden",
+   "area": "Wizard City",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 15,
+   "xp": 500
+  },
+  {
+   "id": 3,
+   "name": "Whodda Plunkett?",
+   "area": "Regent's Square",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 30,
+   "xp": 1230
+  },
+  {
+   "id": 4,
+   "name": "The Dark Has Risen",
+   "area": "Regent's Square",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 30,
+   "xp": 1230
+  },
+  {
+   "id": 5,
+   "name": "A Learn of the Wheel",
+   "area": "Selenopolis",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "tutorial"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 30,
+   "xp": 920
+  },
+  {
+   "id": 6,
+   "name": "Door to the Stars",
+   "area": "Survey Camp",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 30,
+   "xp": 505
+  },
+  {
+   "id": 7,
+   "name": "Deeper and Deeper",
+   "area": "Survey Camp",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 30,
+   "xp": 560
+  },
+  {
+   "id": 8,
+   "name": "Survivors",
+   "area": "Survey Camp",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 1785
+  },
+  {
+   "id": 9,
+   "name": "Taking Notes",
+   "area": "Survey Camp",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 60,
+   "xp": 1190
+  },
+  {
+   "id": 10,
+   "name": "Fixing a Hole",
+   "area": "Survey Camp",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 245,
+   "xp": 3760
+  },
+  {
+   "id": 11,
+   "name": "Off the Map",
+   "area": "Survey Camp",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 500,
+   "xp": 3670
+  },
+  {
+   "id": 12,
+   "name": "Rub-A-Dub",
+   "area": "Survey Camp",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 65,
+   "xp": 1260
+  },
+  {
+   "id": 13,
+   "name": "Breathing Room",
+   "area": "Survey Camp",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 65,
+   "xp": 4260
+  },
+  {
+   "id": 14,
+   "name": "Whole Lotta Grotto",
+   "area": "The Grotto",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 30,
+   "xp": 595
+  },
+  {
+   "id": 15,
+   "name": "Crustacean Nation",
+   "area": "The Grotto",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 155,
+   "xp": 1975
+  },
+  {
+   "id": 16,
+   "name": "Coral of the Story",
+   "area": "The Grotto",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 60,
+   "xp": 1190
+  },
+  {
+   "id": 17,
+   "name": "Shocking News",
+   "area": "The Grotto",
+   "steps": [
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 60,
+   "xp": 1190
+  },
+  {
+   "id": 18,
+   "name": "Pack Crabs",
+   "area": "The Grotto",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 185,
+   "xp": 2570
+  },
+  {
+   "id": 19,
+   "name": "The Starfish Chamber",
+   "area": "The Grotto",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 200,
+   "xp": 2945
+  },
+  {
+   "id": 20,
+   "name": "My Dinner with Algae",
+   "area": "The Grotto",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 500,
+   "xp": 13205
+  },
+  {
+   "id": 21,
+   "name": "Johnny-on-the-Spot",
+   "area": "The Grotto",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 30,
+   "xp": 7595
+  },
+  {
+   "id": 22,
+   "name": "Just Popping In",
+   "area": "District of the Stars",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 30,
+   "xp": 560
+  },
+  {
+   "id": 23,
+   "name": "Explorer101",
+   "area": "District of the Stars",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 240,
+   "xp": 2965
+  },
+  {
+   "id": 24,
+   "name": "Star Cores",
+   "area": "District of the Stars",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 1420
+  },
+  {
+   "id": 25,
+   "name": "Forging Ahead",
+   "area": "District of the Stars",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 1420
+  },
+  {
+   "id": 26,
+   "name": "Reference Materials",
+   "area": "District of the Stars",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 245,
+   "xp": 4970
+  },
+  {
+   "id": 27,
+   "name": "Putting Pieces Together",
+   "area": "District of the Stars",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 1420
+  },
+  {
+   "id": 28,
+   "name": "Tide and Tile",
+   "area": "District of the Stars",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 240,
+   "xp": 2965
+  },
+  {
+   "id": 29,
+   "name": "Turning Tiles",
+   "area": "District of the Stars",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 1420
+  },
+  {
+   "id": 30,
+   "name": "Archivist, Revisited",
+   "area": "District of the Stars",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 35,
+   "xp": 710
+  },
+  {
+   "id": 31,
+   "name": "Con Job",
+   "area": "District of the Stars",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 280,
+   "xp": 4020
+  },
+  {
+   "id": 32,
+   "name": "Teeth of the Shark",
+   "area": "District of the Stars",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 360,
+   "xp": 9705
+  },
+  {
+   "id": 33,
+   "name": "Into the Stellarium",
+   "area": "District of the Stars",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 175,
+   "xp": 7550
+  },
+  {
+   "id": 34,
+   "name": "A Star is Born",
+   "area": "District of the Stars",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 70,
+   "xp": 1595
+  },
+  {
+   "id": 35,
+   "name": "On the Waterfront",
+   "area": "The Floating Land",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 30,
+   "xp": 1120
+  },
+  {
+   "id": 36,
+   "name": "Spirit of the Sea",
+   "area": "The Floating Land",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 180,
+   "xp": 2985
+  },
+  {
+   "id": 37,
+   "name": "A Stormy Offering",
+   "area": "The Floating Land",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 140,
+   "xp": 3190
+  },
+  {
+   "id": 38,
+   "name": "Claw of the Jungle",
+   "area": "The Floating Land",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 3960
+  },
+  {
+   "id": 39,
+   "name": "Distress Call",
+   "area": "The Floating Land",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 35,
+   "xp": 7795
+  },
+  {
+   "id": 40,
+   "name": "Gahlwok This Way",
+   "area": "The Floating Land",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 2980
+  },
+  {
+   "id": 41,
+   "name": "Celestian Idol",
+   "area": "The Floating Land",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 1595
+  },
+  {
+   "id": 42,
+   "name": "Almost Friends",
+   "area": "The Floating Land",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 440,
+   "xp": 3760
+  },
+  {
+   "id": 43,
+   "name": "Crash of the Sky-Fish",
+   "area": "The Floating Land",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 35,
+   "xp": 8795
+  },
+  {
+   "id": 44,
+   "name": "As the Water Falls",
+   "area": "The Floating Land",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 180,
+   "xp": 1985
+  },
+  {
+   "id": 45,
+   "name": "Barking up the Tree",
+   "area": "The Floating Land",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 35,
+   "xp": 795
+  },
+  {
+   "id": 46,
+   "name": "Let's Go Bowling",
+   "area": "The Floating Land",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 35,
+   "xp": 795
+  },
+  {
+   "id": 47,
+   "name": "Cutting Crew",
+   "area": "The Floating Land",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 210,
+   "xp": 6785
+  },
+  {
+   "id": 48,
+   "name": "To Stormriven!",
+   "area": "Stormriven",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 30,
+   "xp": 630
+  },
+  {
+   "id": 49,
+   "name": "It's the Plumber",
+   "area": "Stormriven",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 3380
+  },
+  {
+   "id": 50,
+   "name": "Ghosts of Celestia",
+   "area": "Stormriven",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 565,
+   "xp": 3885
+  },
+  {
+   "id": 51,
+   "name": "The Moon Below",
+   "area": "Stormriven",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 1690
+  },
+  {
+   "id": 52,
+   "name": "Celestian Leftovers",
+   "area": "Stormriven",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 35,
+   "xp": 845
+  },
+  {
+   "id": 53,
+   "name": "Stars and Shadow",
+   "area": "Stormriven",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 295,
+   "xp": 3760
+  },
+  {
+   "id": 54,
+   "name": "Inevitable Betrayal",
+   "area": "Stormriven",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 230,
+   "xp": 8280
+  },
+  {
+   "id": 55,
+   "name": "A Sunny Disposition",
+   "area": "Stormriven",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 35,
+   "xp": 845
+  },
+  {
+   "id": 56,
+   "name": "Storm Shards",
+   "area": "Stormriven Hall",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 445,
+   "xp": 6140
+  },
+  {
+   "id": 57,
+   "name": "Kraken Up",
+   "area": "Stormriven Hall",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 380,
+   "xp": 12660
+  },
+  {
+   "id": 58,
+   "name": "An Old Sea Chantry",
+   "area": "District of the Stars",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 35,
+   "xp": 9845
+  },
+  {
+   "id": 59,
+   "name": "In For Repairs",
+   "area": "District of the Stars",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 1070
+  },
+  {
+   "id": 60,
+   "name": "Lunarium Tunes",
+   "area": "District of the Stars",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 5690
+  },
+  {
+   "id": 61,
+   "name": "Dark Side of the Moon",
+   "area": "The Portico",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "instance": true,
+   "gold": 1200,
+   "xp": 21125
+  },
+  {
+   "id": 62,
+   "name": "Pylon Raiders",
+   "area": "The Portico",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "instance": true,
+   "gold": 675,
+   "xp": 17420
+  },
+  {
+   "id": 63,
+   "name": "Destination: Moon",
+   "area": "Celestia Base Camp",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 285,
+   "xp": 5850
+  },
+  {
+   "id": 64,
+   "name": "Scientific Method",
+   "area": "Science Center",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 35,
+   "xp": 795
+  },
+  {
+   "id": 65,
+   "name": "Steamed Up",
+   "area": "Science Center",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 2480
+  },
+  {
+   "id": 66,
+   "name": "Spare Parts",
+   "area": "Science Center",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 265,
+   "xp": 3270
+  },
+  {
+   "id": 67,
+   "name": "Lightning in a Bottle",
+   "area": "Science Center",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 1580
+  },
+  {
+   "id": 68,
+   "name": "Follow the Leader",
+   "area": "Science Center",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 40,
+   "xp": 7895
+  },
+  {
+   "id": 69,
+   "name": "Steam-Bot Attack",
+   "area": "Science Center",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 380,
+   "xp": 4960
+  },
+  {
+   "id": 70,
+   "name": "Galvanic Company",
+   "area": "Science Center",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 3580
+  },
+  {
+   "id": 71,
+   "name": "Tower of Power",
+   "area": "Science Center",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 1790
+  },
+  {
+   "id": 72,
+   "name": "Cogitator Investigator",
+   "area": "Science Center",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 230,
+   "xp": 3375
+  },
+  {
+   "id": 73,
+   "name": "Powering Up",
+   "area": "Science Center",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 265,
+   "xp": 4270
+  },
+  {
+   "id": 74,
+   "name": "Parts Is Parts",
+   "area": "Science Center",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 1790
+  },
+  {
+   "id": 75,
+   "name": "Cracking the Books",
+   "area": "Science Center",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 1790
+  },
+  {
+   "id": 76,
+   "name": "Crystal Fight",
+   "area": "Science Center",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 655,
+   "xp": 6450
+  },
+  {
+   "id": 77,
+   "name": "Pieces of the Sun",
+   "area": "Science Center",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 18790
+  },
+  {
+   "id": 78,
+   "name": "To the Solarium!",
+   "area": "Crustacean Empire",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 35,
+   "xp": 795
+  },
+  {
+   "id": 79,
+   "name": "Something's Fishy",
+   "area": "Crustacean Empire",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 390,
+   "xp": 4500
+  },
+  {
+   "id": 80,
+   "name": "Forewarned Is\u00e2\u0080\u00a6",
+   "area": "Crustacean Empire",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 80,
+   "xp": 1900
+  },
+  {
+   "id": 81,
+   "name": "Ring of Authority",
+   "area": "Crustacean Empire",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 195,
+   "xp": 2750
+  },
+  {
+   "id": 82,
+   "name": "Fire in the Sea",
+   "area": "Crustacean Empire",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 285,
+   "xp": 3890
+  },
+  {
+   "id": 83,
+   "name": "Plunkett, I Presume?",
+   "area": "Crustacean Empire",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 80,
+   "xp": 11900
+  },
+  {
+   "id": 84,
+   "name": "Breaking the Mold",
+   "area": "Crustacean Empire",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 80,
+   "xp": 1900
+  },
+  {
+   "id": 85,
+   "name": "Stir of Echoes",
+   "area": "Crustacean Empire",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 195,
+   "xp": 2750
+  },
+  {
+   "id": 86,
+   "name": "Armed to the Gills",
+   "area": "Crustacean Empire",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 285,
+   "xp": 8890
+  },
+  {
+   "id": 87,
+   "name": "The Back Door",
+   "area": "Crustacean Empire",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 430,
+   "xp": 4450
+  },
+  {
+   "id": 88,
+   "name": "Shot in the Dark",
+   "area": "Crustacean Empire",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 80,
+   "xp": 1900
+  },
+  {
+   "id": 89,
+   "name": "X Marks the Spot",
+   "area": "Crustacean Empire",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 235,
+   "xp": 3700
+  },
+  {
+   "id": 90,
+   "name": "Finding the Way",
+   "area": "Crustacean Empire",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 315,
+   "xp": 4600
+  },
+  {
+   "id": 91,
+   "name": "Calypso Queen",
+   "area": "Crustacean Empire",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 285,
+   "xp": 11890
+  },
+  {
+   "id": 92,
+   "name": "Treasure This",
+   "area": "Crustacean Empire",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 120,
+   "xp": 2850
+  },
+  {
+   "id": 93,
+   "name": "Let's Mako Deal",
+   "area": "Crustacean Empire",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 285,
+   "xp": 6890
+  },
+  {
+   "id": 94,
+   "name": "The Final Frontier",
+   "area": "Crustacean Empire",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 80,
+   "xp": 7900
+  },
+  {
+   "id": 95,
+   "name": "The Sun of All Fears",
+   "area": "Celestia Base Camp",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "instance": false,
+   "gold": 315,
+   "xp": 7390
+  },
+  {
+   "id": 96,
+   "name": "Tears of the Sun",
+   "area": "The Chancel",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "d_and_c"
+    }
+   ],
+   "instance": true,
+   "gold": 240,
+   "xp": 3040
+  },
+  {
+   "id": 97,
+   "name": "The Sun Also Rises",
+   "area": "The Chancel",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 530,
+   "xp": 10345
+  },
+  {
+   "id": 98,
+   "name": "The Big Guy",
+   "area": "The Chancel",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 690,
+   "xp": 23375
+  },
+  {
+   "id": 99,
+   "name": "The Sun of All Fears",
+   "area": "The Chancel",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 315,
+   "xp": 7390
+  },
+  {
+   "id": 100,
+   "name": "Through This Door...",
+   "area": "Celestia Base Camp",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "instance": false
+  },
+  {
+   "id": 101,
+   "name": "Trial of the Spheres",
+   "area": "Trial of the Spheres",
+   "steps": [
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 900,
+   "xp": 25000
+  },
+  {
+   "id": 102,
+   "name": "Through This Door\u00e2\u0080\u00a6",
+   "area": "Sanctum of the Sun",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 80,
+   "xp": 2010
+  }
+ ]
+}

@@ -1,0 +1,1665 @@
+{
+ "worldSlug": "polaris",
+ "worldName": null,
+ "source": "https://spiraltracker.com/polaris (web.archive.org snapshot, retrieved 2026-12-11)",
+ "quests": [
+  {
+   "id": 1,
+   "name": "Head of the Class",
+   "area": "Wizard City",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 160,
+   "xp": 20930
+  },
+  {
+   "id": 2,
+   "name": "Pomp and Circumstance",
+   "area": "Wizard City",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 800,
+   "xp": 104660
+  },
+  {
+   "id": 3,
+   "name": "Tree Talk",
+   "area": "Wizard City",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 320,
+   "xp": 41860
+  },
+  {
+   "id": 4,
+   "name": "Where Land Meets the Sky",
+   "area": "Wizard City",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 160,
+   "xp": 20930
+  },
+  {
+   "id": 5,
+   "name": "Polaris Bound",
+   "area": "Walruskberg",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 320,
+   "xp": 42860
+  },
+  {
+   "id": 6,
+   "name": "Scene of the Crime",
+   "area": "Walruskberg",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1450,
+   "xp": 201600
+  },
+  {
+   "id": 7,
+   "name": "Red Rosa",
+   "area": "Walruskberg",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 160,
+   "xp": 22400
+  },
+  {
+   "id": 8,
+   "name": "Down to the Harbor",
+   "area": "Walruskberg",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 160,
+   "xp": 22400
+  },
+  {
+   "id": 9,
+   "name": "Fishy Business",
+   "area": "Walruskberg",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2420,
+   "xp": 336000
+  },
+  {
+   "id": 10,
+   "name": "Poisson Party",
+   "area": "Walruskberg",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 480,
+   "xp": 67200
+  },
+  {
+   "id": 11,
+   "name": "Sea Chicken",
+   "area": "Walruskberg",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "instance": true,
+   "gold": 3710,
+   "xp": 515200
+  },
+  {
+   "id": 12,
+   "name": "Revolution Without a Leader",
+   "area": "Walruskberg",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 160,
+   "xp": 22400
+  },
+  {
+   "id": 13,
+   "name": "Private Dancer",
+   "area": "Walruskberg",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 160,
+   "xp": 22400
+  },
+  {
+   "id": 14,
+   "name": "Papers, Please",
+   "area": "Walruskberg",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2580,
+   "xp": 358400
+  },
+  {
+   "id": 15,
+   "name": "Dance Revolution",
+   "area": "Walruskberg",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1600,
+   "xp": 268800
+  },
+  {
+   "id": 16,
+   "name": "Storming the Basstille",
+   "area": "Walruskberg",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1930,
+   "xp": 268800
+  },
+  {
+   "id": 17,
+   "name": "The Basstille",
+   "area": "Walruskberg",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 3430,
+   "xp": 476000
+  },
+  {
+   "id": 18,
+   "name": "The Flag Tower",
+   "area": "Walruskberg",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 1610,
+   "xp": 224000
+  },
+  {
+   "id": 19,
+   "name": "Vive la Penguinonia",
+   "area": "Walruskberg",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 480,
+   "xp": 62700
+  },
+  {
+   "id": 20,
+   "name": "The Imperial Palace",
+   "area": "Walruskberg",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 2910,
+   "xp": 403200
+  },
+  {
+   "id": 21,
+   "name": "Into the Bleaks",
+   "area": "Forlorn Tayg",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 320,
+   "xp": 403200
+  },
+  {
+   "id": 22,
+   "name": "Hazards of the Road",
+   "area": "Forlorn Tayg",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 170,
+   "xp": 23970
+  },
+  {
+   "id": 23,
+   "name": "Highway Bullies",
+   "area": "Forlorn Tayg",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 830,
+   "xp": 119840
+  },
+  {
+   "id": 24,
+   "name": "A Hand for a Handmaiden",
+   "area": "Forlorn Tayg",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1510,
+   "xp": 215720
+  },
+  {
+   "id": 25,
+   "name": "Flapjack Dreams",
+   "area": "Forlorn Tayg",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1170,
+   "xp": 167780
+  },
+  {
+   "id": 26,
+   "name": "New Blago Bridge",
+   "area": "Forlorn Tayg",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1500,
+   "xp": 215720
+  },
+  {
+   "id": 27,
+   "name": "Snowbeard",
+   "area": "Forlorn Tayg",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2340,
+   "xp": 335560
+  },
+  {
+   "id": 28,
+   "name": "Scorched Earth",
+   "area": "Forlorn Tayg",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1000,
+   "xp": 143810
+  },
+  {
+   "id": 29,
+   "name": "The Sunken Tower",
+   "area": "Forlorn Tayg",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 2000,
+   "xp": 287620
+  },
+  {
+   "id": 30,
+   "name": "The Veiled Vale",
+   "area": "Forlorn Tayg",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 340,
+   "xp": 47940
+  },
+  {
+   "id": 31,
+   "name": "The Witch's Garden",
+   "area": "Forlorn Tayg",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1000,
+   "xp": 143810
+  },
+  {
+   "id": 32,
+   "name": "The Statue Garden",
+   "area": "Forlorn Tayg",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1230,
+   "xp": 195480
+  },
+  {
+   "id": 33,
+   "name": "The Witch's Daughter",
+   "area": "River of Frozen Tears",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 170,
+   "xp": 23970
+  },
+  {
+   "id": 34,
+   "name": "River of Frozen Tears",
+   "area": "River of Frozen Tears",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 510,
+   "xp": 76950
+  },
+  {
+   "id": 35,
+   "name": "Don't Tease the Yeti",
+   "area": "River of Frozen Tears",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1010,
+   "xp": 153880
+  },
+  {
+   "id": 36,
+   "name": "The Other Yeti",
+   "area": "River of Frozen Tears",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2190,
+   "xp": 333410
+  },
+  {
+   "id": 37,
+   "name": "Icefall",
+   "area": "River of Frozen Tears",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 680,
+   "xp": 102590
+  },
+  {
+   "id": 38,
+   "name": "Sunless Shrine",
+   "area": "River of Frozen Tears",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "gold": 1681,
+   "xp": 256470
+  },
+  {
+   "id": 39,
+   "name": "Trial of Courage",
+   "area": "River of Frozen Tears",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 1180,
+   "xp": 179530
+  },
+  {
+   "id": 40,
+   "name": "Trial of Wisdom",
+   "area": "River of Frozen Tears",
+   "steps": [
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 1180,
+   "xp": 179530
+  },
+  {
+   "id": 41,
+   "name": "Trial of Valor",
+   "area": "River of Frozen Tears",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 1180,
+   "xp": 179530
+  },
+  {
+   "id": 42,
+   "name": "The Auroracle",
+   "area": "River of Frozen Tears",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 510,
+   "xp": 76950
+  },
+  {
+   "id": 43,
+   "name": "The Witch's Wisdom",
+   "area": "River of Frozen Tears",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 340,
+   "xp": 51300
+  },
+  {
+   "id": 44,
+   "name": "Infiltrating Urville",
+   "area": "Urville Station",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 170,
+   "xp": 27440
+  },
+  {
+   "id": 45,
+   "name": "The One Who Sees",
+   "area": "Urville Station",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 170,
+   "xp": 27440
+  },
+  {
+   "id": 46,
+   "name": "Nostradonimus",
+   "area": "Urville Station",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1020,
+   "xp": 164650
+  },
+  {
+   "id": 47,
+   "name": "A New Vision",
+   "area": "Urville Station",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 164,
+   "xp": 27440
+  },
+  {
+   "id": 48,
+   "name": "Darling Clementine",
+   "area": "Urville Station",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1190,
+   "xp": 192090
+  },
+  {
+   "id": 49,
+   "name": "Divide and Conquer",
+   "area": "Urville Station",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 160,
+   "xp": 22400
+  },
+  {
+   "id": 50,
+   "name": "Master of Beasts",
+   "area": "Urville Station",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1020,
+   "xp": 164650
+  },
+  {
+   "id": 51,
+   "name": "The Kennels",
+   "area": "Urville Station",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 2590,
+   "xp": 418480
+  },
+  {
+   "id": 52,
+   "name": "The Commandant",
+   "area": "Urville Station",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 510,
+   "xp": 82320
+  },
+  {
+   "id": 53,
+   "name": "The Commandant's Quarters",
+   "area": "Urville Station",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 1870,
+   "xp": 301860
+  },
+  {
+   "id": 54,
+   "name": "Cage-Free",
+   "area": "Urville Station",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 340,
+   "xp": 54880
+  },
+  {
+   "id": 55,
+   "name": "Ivan's Charge",
+   "area": "Frigid Maw",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1540,
+   "xp": 264250
+  },
+  {
+   "id": 56,
+   "name": "Into the Maw",
+   "area": "Frigid Maw",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 340,
+   "xp": 58720
+  },
+  {
+   "id": 57,
+   "name": "The Pebble Trough",
+   "area": "Frigid Maw",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1540,
+   "xp": 264250
+  },
+  {
+   "id": 58,
+   "name": "Secrets of the Mine",
+   "area": "Frigid Maw",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 510,
+   "xp": 88080
+  },
+  {
+   "id": 59,
+   "name": "Charm of the Mine",
+   "area": "Frigid Maw",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1370,
+   "xp": 234890
+  },
+  {
+   "id": 60,
+   "name": "Lair of the Pit Boss",
+   "area": "Frigid Maw",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 2920,
+   "xp": 499150
+  },
+  {
+   "id": 61,
+   "name": "Borealis Majoris",
+   "area": "Frigid Maw",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1030,
+   "xp": 176170
+  },
+  {
+   "id": 62,
+   "name": "The Secret Dock",
+   "area": "Frigid Maw",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "gold": 1250,
+   "xp": 212870
+  },
+  {
+   "id": 63,
+   "name": "Pebble and the Penguin",
+   "area": "Frigid Maw",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1930,
+   "xp": 268800
+  },
+  {
+   "id": 64,
+   "name": "Back to the Witch's House",
+   "area": "The Arcanum",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 170,
+   "xp": 31420
+  },
+  {
+   "id": 65,
+   "name": "The Arcanum",
+   "area": "The Arcanum",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 690,
+   "xp": 125680
+  },
+  {
+   "id": 66,
+   "name": "Polaris in Perspective",
+   "area": "The Arcanum",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 170,
+   "xp": 31420
+  },
+  {
+   "id": 67,
+   "name": "Arcanum Initiation",
+   "area": "The Arcanum",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1800,
+   "xp": 336200
+  },
+  {
+   "id": 68,
+   "name": "Chasing a Shadow",
+   "area": "Avalon",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 360,
+   "xp": 67240
+  },
+  {
+   "id": 69,
+   "name": "Morganthe's Legacy",
+   "area": "Avalon",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1260,
+   "xp": 251800
+  },
+  {
+   "id": 70,
+   "name": "The Truth About Old Cob",
+   "area": "The Arcanum",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 180,
+   "xp": 35970
+  },
+  {
+   "id": 71,
+   "name": "The Myth Scholar",
+   "area": "The Arcanum",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 180,
+   "xp": 35970
+  },
+  {
+   "id": 72,
+   "name": "Spider's Spawn",
+   "area": "The Arcanum",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 180,
+   "xp": 35970
+  },
+  {
+   "id": 73,
+   "name": "Knowledge and Information",
+   "area": "The Arcanum",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 180,
+   "xp": 35970
+  },
+  {
+   "id": 74,
+   "name": "Ancient Insights",
+   "area": "Zafaria",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 360,
+   "xp": 71940
+  },
+  {
+   "id": 75,
+   "name": "Cave of Bad Seeds",
+   "area": "Zafaria",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1490,
+   "xp": 296770
+  },
+  {
+   "id": 76,
+   "name": "Rasputin the Rat",
+   "area": "The Arcanum",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 180,
+   "xp": 35970
+  },
+  {
+   "id": 77,
+   "name": "Gemstone Secrets",
+   "area": "The Arcanum",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 360,
+   "xp": 71940
+  },
+  {
+   "id": 78,
+   "name": "The Desert Star",
+   "area": "Celestia",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2210,
+   "xp": 440650
+  },
+  {
+   "id": 79,
+   "name": "The Auroracle's Riddle",
+   "area": "The Arcanum",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 180,
+   "xp": 35970
+  },
+  {
+   "id": 80,
+   "name": "Sundering of Land and Sky",
+   "area": "Polaris",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 4530,
+   "xp": 962250
+  },
+  {
+   "id": 81,
+   "name": "Story of the Sky Anchor",
+   "area": "The Arcanum",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 180,
+   "xp": 38490
+  },
+  {
+   "id": 82,
+   "name": "Hunting a Rat",
+   "area": "Fornlorn Tayg",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 180,
+   "xp": 38490
+  },
+  {
+   "id": 83,
+   "name": "Back to Walruskberg",
+   "area": "Walruskberg",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 180,
+   "xp": 38490
+  },
+  {
+   "id": 84,
+   "name": "The Empress and the Rat",
+   "area": "Walruskberg",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 360,
+   "xp": 76980
+  },
+  {
+   "id": 85,
+   "name": "The Kataba Iceblock",
+   "area": "Kataba Iceblock",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 180,
+   "xp": 38490
+  },
+  {
+   "id": 86,
+   "name": "Yummy Sushi",
+   "area": "Kataba Iceblock",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 550,
+   "xp": 123550
+  },
+  {
+   "id": 87,
+   "name": "Operation Icebath",
+   "area": "Kataba Iceblock",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 360,
+   "xp": 82360
+  },
+  {
+   "id": 88,
+   "name": "Iceblock Infiltration",
+   "area": "Kataba Iceblock",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    }
+   ],
+   "instance": true,
+   "gold": 4760,
+   "xp": 1070760
+  },
+  {
+   "id": 89,
+   "name": "Rasputin's Surprises",
+   "area": "Kataba Iceblock",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2560,
+   "xp": 576560
+  },
+  {
+   "id": 90,
+   "name": "Rise of the Titan",
+   "area": "Kataba Iceblock",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1280,
+   "xp": 288280
+  },
+  {
+   "id": 91,
+   "name": "The Titan Forge",
+   "area": "Kataba IceBlock",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 2250,
+   "xp": 504500
+  },
+  {
+   "id": 92,
+   "name": "Chasing the Rat",
+   "area": "Kataba Iceblock",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 910,
+   "xp": 205910
+  },
+  {
+   "id": 93,
+   "name": "Voyage of the Kalypso",
+   "area": "Kataba Iceblock",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "instance": true,
+   "gold": 3320,
+   "xp": 741320
+  },
+  {
+   "id": 94,
+   "name": "Climbing the Peaks",
+   "area": "Borealis Peaks",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1100,
+   "xp": 247100
+  },
+  {
+   "id": 95,
+   "name": "The Jeweled Slopes",
+   "area": "Borealis Peaks",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "instance": true,
+   "gold": 3300,
+   "xp": 741300
+  },
+  {
+   "id": 96,
+   "name": "Saving the Sky Anchor",
+   "area": "Borealis Peaks",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1330,
+   "xp": 298580
+  },
+  {
+   "id": 97,
+   "name": "Horizon Hold",
+   "area": "Sky Anchor Peak",
+   "steps": [
+    {
+     "type": "cheat"
+    }
+   ],
+   "gold": 360,
+   "xp": 82360
+  },
+  {
+   "id": 98,
+   "name": "Back to the Arcanum",
+   "area": "Borealis Peaks",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 180,
+   "xp": 41180
+  }
+ ]
+}

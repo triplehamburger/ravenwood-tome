@@ -1,0 +1,2149 @@
+{
+ "worldSlug": "mirage",
+ "worldName": null,
+ "source": "https://spiraltracker.com/mirage (web.archive.org snapshot, retrieved 2026-12-11)",
+ "quests": [
+  {
+   "id": 1,
+   "name": "Post-Polaris Prognosis",
+   "area": "The Arcanum",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 700,
+   "xp": 96500
+  },
+  {
+   "id": 2,
+   "name": "The Eye of History",
+   "area": "The Commons",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 3300,
+   "xp": 436500
+  },
+  {
+   "id": 3,
+   "name": "Return from Ravenwood",
+   "area": "The Arcanum",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 700,
+   "xp": 96500
+  },
+  {
+   "id": 4,
+   "name": "The Sand Sea",
+   "area": "Panopticon",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 3500,
+   "xp": 460500
+  },
+  {
+   "id": 5,
+   "name": "Shifting Sands",
+   "area": "The Arcanum",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 48000
+  },
+  {
+   "id": 6,
+   "name": "The Tired Nomad",
+   "area": "Caravan",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 200,
+   "xp": 24000
+  },
+  {
+   "id": 7,
+   "name": "The West Road",
+   "area": "Caravan",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 400,
+   "xp": 48000
+  },
+  {
+   "id": 8,
+   "name": "Ghulture Bones",
+   "area": "Caravan",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1100,
+   "xp": 145000
+  },
+  {
+   "id": 9,
+   "name": "Mother Ghulture",
+   "area": "Caravan",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1300,
+   "xp": 169500
+  },
+  {
+   "id": 10,
+   "name": "To Caravan!",
+   "area": "Caravan",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 600,
+   "xp": 72500
+  },
+  {
+   "id": 11,
+   "name": "The South Road",
+   "area": "Caravan",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 400,
+   "xp": 48000
+  },
+  {
+   "id": 12,
+   "name": "Rolling Thunder",
+   "area": "Caravan",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1100,
+   "xp": 145000
+  },
+  {
+   "id": 13,
+   "name": "The Jeweled Box",
+   "area": "Caravan",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1800,
+   "xp": 218000
+  },
+  {
+   "id": 14,
+   "name": "The Salibs' Set Up",
+   "area": "Caravan",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 600,
+   "xp": 72500
+  },
+  {
+   "id": 15,
+   "name": "The North Road",
+   "area": "Caravan",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 400,
+   "xp": 48000
+  },
+  {
+   "id": 16,
+   "name": "Prickly Predicament",
+   "area": "Caravan",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1100,
+   "xp": 145000
+  },
+  {
+   "id": 17,
+   "name": "Tent City",
+   "area": "Caravan",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 500,
+   "xp": 72500
+  },
+  {
+   "id": 18,
+   "name": "The Pale Djinni",
+   "area": "Caravan",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false
+  },
+  {
+   "id": 19,
+   "name": "Tent Immaculate",
+   "area": "Caravan",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true
+  },
+  {
+   "id": 20,
+   "name": "Darkness in the Desert",
+   "area": "Alkali Barrows",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 100,
+   "xp": 24000
+  },
+  {
+   "id": 21,
+   "name": "Alkali Barrows",
+   "area": "Alkali Barrows",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 48000
+  },
+  {
+   "id": 22,
+   "name": "The Renegade Durvish",
+   "area": "Alkali Barrows",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1200,
+   "xp": 145000
+  },
+  {
+   "id": 23,
+   "name": "The Barracks Barrow",
+   "area": "Alkali Barrows",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1400,
+   "xp": 169500
+  },
+  {
+   "id": 24,
+   "name": "Threat to the Overlord",
+   "area": "Alkali Barrows",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1000,
+   "xp": 121000
+  },
+  {
+   "id": 25,
+   "name": "A Helping Hand",
+   "area": "Alkali Barrows",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 1300,
+   "xp": 169500
+  },
+  {
+   "id": 26,
+   "name": "Talking Head",
+   "area": "Alkali Barrows",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 500,
+   "xp": 72500
+  },
+  {
+   "id": 27,
+   "name": "Hassan's Price",
+   "area": "Alkali Barrows",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1100,
+   "xp": 145000
+  },
+  {
+   "id": 28,
+   "name": "Most Valued Treasure",
+   "area": "Alkali Barrows",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 3800,
+   "xp": 484500
+  },
+  {
+   "id": 29,
+   "name": "Xerxes' Wrath",
+   "area": "Alkali Barrows",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 1200,
+   "xp": 145000
+  },
+  {
+   "id": 30,
+   "name": "Return of the Overlord",
+   "area": "Alkali Barrows",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 48000
+  },
+  {
+   "id": 31,
+   "name": "Assistance from Aggrobah",
+   "area": "Aggrobah",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 48000
+  },
+  {
+   "id": 32,
+   "name": "City of Thieves",
+   "area": "Aggrobah",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 48000
+  },
+  {
+   "id": 33,
+   "name": "Sultana Sharzad",
+   "area": "Aggrobah",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 48000
+  },
+  {
+   "id": 34,
+   "name": "The King's Vizier",
+   "area": "Aggrobah",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1600,
+   "xp": 193500
+  },
+  {
+   "id": 35,
+   "name": "Fooling the Ferals",
+   "area": "Aggrobah",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2800,
+   "xp": 363500
+  },
+  {
+   "id": 36,
+   "name": "The Thuggies' Stash",
+   "area": "Aggrobah",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 3000,
+   "xp": 363500
+  },
+  {
+   "id": 37,
+   "name": "Stolen Goods, Stolen Vault",
+   "area": "Aggrobah",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 4300,
+   "xp": 533000
+  },
+  {
+   "id": 38,
+   "name": "Fangs Reprisal",
+   "area": "Aggrobah",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2400,
+   "xp": 315000
+  },
+  {
+   "id": 39,
+   "name": "Feral's Alleyway",
+   "area": "Aggrobah",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 2000,
+   "xp": 266500
+  },
+  {
+   "id": 40,
+   "name": "The Silent Sabers",
+   "area": "Aggrobah",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1400,
+   "xp": 169500
+  },
+  {
+   "id": 41,
+   "name": "Quiet Bungalow",
+   "area": "Aggrobah",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 2000,
+   "xp": 266500
+  },
+  {
+   "id": 42,
+   "name": "Shock the Monkey",
+   "area": "Aggrobah",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 2900,
+   "xp": 363500
+  },
+  {
+   "id": 43,
+   "name": "Snakes in a Palace",
+   "area": "Aggrobah",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1300,
+   "xp": 169500
+  },
+  {
+   "id": 44,
+   "name": "Kasra Palace",
+   "area": "Aggrobah",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 3200,
+   "xp": 412000
+  },
+  {
+   "id": 45,
+   "name": "Truce Talks",
+   "area": "Aggrobah",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1200,
+   "xp": 145000
+  },
+  {
+   "id": 46,
+   "name": "Four Points",
+   "area": "Aggrobah",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "gold": 1100,
+   "xp": 145000
+  },
+  {
+   "id": 47,
+   "name": "House Qhats",
+   "area": "Caterwaul Canyons",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 48000
+  },
+  {
+   "id": 48,
+   "name": "House Under Siege",
+   "area": "Caterwaul Canyons",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1300,
+   "xp": 169500
+  },
+  {
+   "id": 49,
+   "name": "The Count's Claim",
+   "area": "Caterwaul Canyons",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 600,
+   "xp": 72500
+  },
+  {
+   "id": 50,
+   "name": "The Chosen One",
+   "area": "Caterwaul Canyons",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 400,
+   "xp": 48000
+  },
+  {
+   "id": 51,
+   "name": "Trial of the Sand Wurms",
+   "area": "Caterwaul Canyons",
+   "steps": [
+    {
+     "type": "d_and_c"
+    }
+   ],
+   "gold": 1200,
+   "xp": 145000
+  },
+  {
+   "id": 52,
+   "name": "Cavern of the Wurm",
+   "area": "Caterwaul Canyons",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 3900,
+   "xp": 515000
+  },
+  {
+   "id": 53,
+   "name": "The Purrzian Vassals",
+   "area": "Caterwaul Canyons",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 3800,
+   "xp": 460500
+  },
+  {
+   "id": 54,
+   "name": "The Agouti Chronoshard",
+   "area": "Caterwaul Canyons",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 4800,
+   "xp": 581500
+  },
+  {
+   "id": 55,
+   "name": "Chronomancer Consultation",
+   "area": "Caterwaul Canyons",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 700,
+   "xp": 96500
+  },
+  {
+   "id": 56,
+   "name": "Reading the Chronoshard",
+   "area": "Caterwaul Canyons",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 48000
+  },
+  {
+   "id": 57,
+   "name": "The Claim and the Fury",
+   "area": "Caterwaul Canyons",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1400,
+   "xp": 169500
+  },
+  {
+   "id": 58,
+   "name": "Irreverence",
+   "area": "Caterwaul Canyons",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 3600,
+   "xp": 460500
+  },
+  {
+   "id": 59,
+   "name": "A Growing Alliance",
+   "area": "Rubal Wastes",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 48000
+  },
+  {
+   "id": 60,
+   "name": "House Calixco",
+   "area": "Rubal Wastes",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1300,
+   "xp": 169500
+  },
+  {
+   "id": 61,
+   "name": "The Mad Baron",
+   "area": "Rubal Wastes",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1600,
+   "xp": 193500
+  },
+  {
+   "id": 62,
+   "name": "Mission Impossible",
+   "area": "Rubal Wastes",
+   "steps": [
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 4000,
+   "xp": 509000
+  },
+  {
+   "id": 63,
+   "name": "Secret of the Snakes",
+   "area": "Rubal Wastes",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1500,
+   "xp": 193500
+  },
+  {
+   "id": 64,
+   "name": "Into Istanboa",
+   "area": "Istanboa",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2900,
+   "xp": 363500
+  },
+  {
+   "id": 65,
+   "name": "Renegade Reptile",
+   "area": "Istanboa",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1300,
+   "xp": 169500
+  },
+  {
+   "id": 66,
+   "name": "Atrocious Architect",
+   "area": "Istanboa",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1300,
+   "xp": 169500
+  },
+  {
+   "id": 67,
+   "name": "Construction Junction",
+   "area": "Istanboa",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2600,
+   "xp": 339000
+  },
+  {
+   "id": 68,
+   "name": "Istanboa Was Catstantinople",
+   "area": "Istanboa",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 4000,
+   "xp": 509000
+  },
+  {
+   "id": 69,
+   "name": "Hairkonnen Heiress",
+   "area": "Istanboa",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2800,
+   "xp": 363500
+  },
+  {
+   "id": 70,
+   "name": "The Aridian Chronoshard",
+   "area": "Istanboa",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 4400,
+   "xp": 533000
+  },
+  {
+   "id": 71,
+   "name": "Plizkin's Promise",
+   "area": "Istanboa",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 48000
+  },
+  {
+   "id": 72,
+   "name": "Return to Calixco Manor",
+   "area": "Istanboa",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 100,
+   "xp": 24000
+  },
+  {
+   "id": 73,
+   "name": "The Baron's Last Stand",
+   "area": "Rubal Wastes",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 3800,
+   "xp": 460500
+  },
+  {
+   "id": 74,
+   "name": "Journey to Yakhal Mountain",
+   "area": "Yakhal Mountain",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 48000
+  },
+  {
+   "id": 75,
+   "name": "Sayameez, If You Please",
+   "area": "Yakhal Mountain",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 700,
+   "xp": 96500
+  },
+  {
+   "id": 76,
+   "name": "Rebels with a Cause",
+   "area": "Yakhal Mountain",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 3500,
+   "xp": 436000
+  },
+  {
+   "id": 77,
+   "name": "The Ice Kennels",
+   "area": "Yakhal Mountain",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1400,
+   "xp": 169500
+  },
+  {
+   "id": 78,
+   "name": "The Rebel Rouser",
+   "area": "Yakhal Mountain",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 3800,
+   "xp": 460500
+  },
+  {
+   "id": 79,
+   "name": "The Legend of Babble",
+   "area": "Yakhal Mountain",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 600,
+   "xp": 72500
+  },
+  {
+   "id": 80,
+   "name": "Rules of Babble",
+   "area": "Yakhal Mountain",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1100,
+   "xp": 145000
+  },
+  {
+   "id": 81,
+   "name": "Nabopolassar",
+   "area": "Yakhal Mountain",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 48000
+  },
+  {
+   "id": 82,
+   "name": "Halls of Confusion",
+   "area": "Rubal Wastes",
+   "steps": [
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 4000,
+   "xp": 509000
+  },
+  {
+   "id": 83,
+   "name": "Returner of the Lost Ark",
+   "area": "Yakhal Mountain",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 500,
+   "xp": 72500
+  },
+  {
+   "id": 84,
+   "name": "Breaking the Hardline",
+   "area": "Yakhal Mountain",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 3500,
+   "xp": 460500
+  },
+  {
+   "id": 85,
+   "name": "The Aggrobah Alliance",
+   "area": "Aggrobah",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 100,
+   "xp": 24000
+  },
+  {
+   "id": 86,
+   "name": "Enemy at the Gate",
+   "area": "Aggrobah",
+   "steps": [
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1100,
+   "xp": 145000
+  },
+  {
+   "id": 87,
+   "name": "Thuggie Surprise",
+   "area": "Aggrobah",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1400,
+   "xp": 169500
+  },
+  {
+   "id": 88,
+   "name": "Monkey Business",
+   "area": "Aggrobah",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 900,
+   "xp": 121000
+  },
+  {
+   "id": 89,
+   "name": "Devinn the Drifter",
+   "area": "Caterwaul Canyons",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1100,
+   "xp": 145000
+  },
+  {
+   "id": 90,
+   "name": "Devinn's Dance Squad",
+   "area": "Caterwaul Canyons",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 900,
+   "xp": 121000
+  },
+  {
+   "id": 91,
+   "name": "Just Dance",
+   "area": "Thieves Den",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 900,
+   "xp": 121000
+  },
+  {
+   "id": 92,
+   "name": "The Underden",
+   "area": "Thieves' Den",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 3700,
+   "xp": 484500
+  },
+  {
+   "id": 93,
+   "name": "The Fortee Thieves",
+   "area": "Thieves Den",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1100,
+   "xp": 145000
+  },
+  {
+   "id": 94,
+   "name": "Ali Baboon's Last Stand",
+   "area": "Thieves' Den",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 2300,
+   "xp": 315000
+  },
+  {
+   "id": 95,
+   "name": "Rescuing Istar",
+   "area": "Thieves Den",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 700,
+   "xp": 96500
+  },
+  {
+   "id": 96,
+   "name": "The Djinn Conspiracy",
+   "area": "Caravan",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 400,
+   "xp": 48000
+  },
+  {
+   "id": 97,
+   "name": "The Eerem Tablet",
+   "area": "Istanboa",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 4200,
+   "xp": 509000
+  },
+  {
+   "id": 98,
+   "name": "Home Within a Home",
+   "area": "Caravan",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "gold": 700,
+   "xp": 96500
+  },
+  {
+   "id": 99,
+   "name": "Eerkala's Secret",
+   "area": "Eerem Palace",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 5600,
+   "xp": 727000
+  },
+  {
+   "id": 100,
+   "name": "Seeking Hope",
+   "area": "Caravan",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 100,
+   "xp": 24000
+  },
+  {
+   "id": 101,
+   "name": "Dispatch from Wizard City",
+   "area": "Wizard City",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 100,
+   "xp": 24000
+  },
+  {
+   "id": 102,
+   "name": "The Cabal's Code",
+   "area": "Wizard City",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 600,
+   "xp": 72500
+  },
+  {
+   "id": 103,
+   "name": "Darkkettle's Dark Business",
+   "area": "The Commons",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2000,
+   "xp": 266500
+  },
+  {
+   "id": 104,
+   "name": "Trial of the Understudy",
+   "area": "Arcanum",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1600,
+   "xp": 193500
+  },
+  {
+   "id": 105,
+   "name": "History of the Cabal",
+   "area": "Arcanum",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 700,
+   "xp": 96500
+  },
+  {
+   "id": 106,
+   "name": "Return to Mirage",
+   "area": "Caravan",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 48000
+  },
+  {
+   "id": 107,
+   "name": "Against Time",
+   "area": "Caterwaul Canyons",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 7000,
+   "xp": 472500
+  },
+  {
+   "id": 108,
+   "name": "Zruvan Grotto",
+   "area": "Caravan",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "instance": true,
+   "gold": 2500,
+   "xp": 400000
+  },
+  {
+   "id": 109,
+   "name": "Slipping Time",
+   "area": "Caravan",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 100,
+   "xp": 24000
+  },
+  {
+   "id": 110,
+   "name": "Just Like Old Times",
+   "area": "Chronoverge",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 500,
+   "xp": 72500
+  },
+  {
+   "id": 111,
+   "name": "Confronting the Cabal",
+   "area": "Chronoverge",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 2800,
+   "xp": 363500
+  },
+  {
+   "id": 112,
+   "name": "The Sands of Time",
+   "area": "Chronoverge",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 5300,
+   "xp": 630000
+  },
+  {
+   "id": 113,
+   "name": "Showdown with Spider",
+   "area": "Chronoverge",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1500,
+   "xp": 193500
+  },
+  {
+   "id": 114,
+   "name": "Grandfather Spider",
+   "area": "Chronoverge",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 1300,
+   "xp": 169500
+  },
+  {
+   "id": 115,
+   "name": "The Sands Restored",
+   "area": "Chronoverge",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 600,
+   "xp": 72500
+  },
+  {
+   "id": 116,
+   "name": "Lost and Found",
+   "area": "Ravenwood",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 100,
+   "xp": 24000
+  }
+ ]
+}

@@ -1,0 +1,1163 @@
+{
+ "worldSlug": "grizzleheim",
+ "worldName": "Grizzleheim",
+ "source": "https://spiraltracker.com/grizzleheim (web.archive.org snapshot, retrieved 2026-12-11)",
+ "quests": [
+  {
+   "id": 1,
+   "name": "Bear Market",
+   "area": "Northguard",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 13,
+   "xp": 15
+  },
+  {
+   "id": 2,
+   "name": "Trade Voyage",
+   "area": "Northguard",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 13,
+   "xp": 15
+  },
+  {
+   "id": 3,
+   "name": "Grizzleheim",
+   "area": "Northguard",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 40
+  },
+  {
+   "id": 4,
+   "name": "I'm with the Band",
+   "area": "Savarstaad Pass",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 40
+  },
+  {
+   "id": 5,
+   "name": "Face Your Fate",
+   "area": "Savarstaad Pass",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 195
+  },
+  {
+   "id": 6,
+   "name": "Spiritual Father",
+   "area": "Savarstaad Pass",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 195
+  },
+  {
+   "id": 7,
+   "name": "A Lesson in Manners",
+   "area": "Savarstaad Pass",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 195
+  },
+  {
+   "id": 8,
+   "name": "Bear Behind Bars",
+   "area": "Savarstaad Pass",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 240
+  },
+  {
+   "id": 9,
+   "name": "My Brother's Enemy",
+   "area": "Savarstaad Pass",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 40
+  },
+  {
+   "id": 10,
+   "name": "Making the Blade",
+   "area": "Savarstaad Pass",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 40
+  },
+  {
+   "id": 11,
+   "name": "Hammer and Tongs",
+   "area": "Savarstaad Pass",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 240
+  },
+  {
+   "id": 12,
+   "name": "Metal Health",
+   "area": "Savarstaad Pass",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 195
+  },
+  {
+   "id": 13,
+   "name": "The Spider Queen",
+   "area": "Savarstaad Pass",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 240
+  },
+  {
+   "id": 14,
+   "name": "Thrice-Blessed Blade",
+   "area": "Savarstaad Pass",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 240
+  },
+  {
+   "id": 15,
+   "name": "The Sword is Forged",
+   "area": "Savarstaad Pass",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 40
+  },
+  {
+   "id": 16,
+   "name": "Watch Your Back",
+   "area": "Savarstaad Pass",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 195
+  },
+  {
+   "id": 17,
+   "name": "The Gates of Draugarth",
+   "area": "Savarstaad Pass",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 240
+  },
+  {
+   "id": 18,
+   "name": "Fate Awaits",
+   "area": "Savarstaad Pass",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 240
+  },
+  {
+   "id": 19,
+   "name": "Immigrant Song",
+   "area": "Savarstaad Pass",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 40
+  },
+  {
+   "id": 20,
+   "name": "Lending a Paw",
+   "area": "Vigrid Roughland",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 110,
+   "xp": 50
+  },
+  {
+   "id": 21,
+   "name": "Hunter-Gatherer",
+   "area": "Vigrid Roughland",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 110,
+   "xp": 255
+  },
+  {
+   "id": 22,
+   "name": "Bears in the Woods",
+   "area": "Vigrid Roughland",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 110,
+   "xp": 105
+  },
+  {
+   "id": 23,
+   "name": "Wolf Scouts",
+   "area": "Vigrid Roughland",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 110,
+   "xp": 255
+  },
+  {
+   "id": 24,
+   "name": "Grimnir and Bear It",
+   "area": "Vigrid Roughland",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 110,
+   "xp": 50
+  },
+  {
+   "id": 25,
+   "name": "That Old Ice Magic",
+   "area": "Vigrid Roughland",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 110,
+   "xp": 50
+  },
+  {
+   "id": 26,
+   "name": "Nine is Enough",
+   "area": "Vigrid Roughland",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 110,
+   "xp": 50
+  },
+  {
+   "id": 27,
+   "name": "Grendel's List",
+   "area": "Vigrid Roughland",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 110,
+   "xp": 320
+  },
+  {
+   "id": 28,
+   "name": "The Eye of Truth",
+   "area": "Vigrid Roughland",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 110,
+   "xp": 320
+  },
+  {
+   "id": 29,
+   "name": "Finding Ivar",
+   "area": "Vigrid Roughland",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 110,
+   "xp": 50
+  },
+  {
+   "id": 30,
+   "name": "Holm Sweet Holm",
+   "area": "Vigrid Roughland",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 110,
+   "xp": 320
+  },
+  {
+   "id": 31,
+   "name": "The Traitor Within",
+   "area": "Vigrid Roughland",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 110,
+   "xp": 320
+  },
+  {
+   "id": 32,
+   "name": "Acting Boarish",
+   "area": "Vigrid Roughland",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 110,
+   "xp": 320
+  },
+  {
+   "id": 33,
+   "name": "The Eye Has It",
+   "area": "Vigrid Roughland",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 110,
+   "xp": 320
+  },
+  {
+   "id": 34,
+   "name": "Full Grizzle Jacket",
+   "area": "Mirkholm Keep",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 135,
+   "xp": 70
+  },
+  {
+   "id": 35,
+   "name": "One in the Snout",
+   "area": "Mirkholm Keep",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 135,
+   "xp": 335
+  },
+  {
+   "id": 36,
+   "name": "Throwing Stones",
+   "area": "Mirkholm Keep",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 135,
+   "xp": 335
+  },
+  {
+   "id": 37,
+   "name": "Wolves at the Gate",
+   "area": "Mirkholm Keep",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 135,
+   "xp": 335
+  },
+  {
+   "id": 38,
+   "name": "A Wolf Among Bears",
+   "area": "Mirkholm Keep",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 135,
+   "xp": 70
+  },
+  {
+   "id": 39,
+   "name": "The Bear Truth",
+   "area": "Mirkholm Keep",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 135,
+   "xp": 70
+  },
+  {
+   "id": 40,
+   "name": "Healing Helping",
+   "area": "Mirkholm Keep",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 135,
+   "xp": 335
+  },
+  {
+   "id": 41,
+   "name": "Walking Wounded",
+   "area": "Mirkholm Keep",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 135,
+   "xp": 135
+  },
+  {
+   "id": 42,
+   "name": "Leaders of the Pack",
+   "area": "Mirkholm Keep",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 135,
+   "xp": 420
+  },
+  {
+   "id": 43,
+   "name": "Where Wolves?",
+   "area": "Mirkholm Keep",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 135,
+   "xp": 135
+  },
+  {
+   "id": 44,
+   "name": "Clean Them Out",
+   "area": "Mirkholm Keep",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 135,
+   "xp": 420
+  },
+  {
+   "id": 45,
+   "name": "Grendel with Care",
+   "area": "Mirkholm Keep",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 135,
+   "xp": 70
+  },
+  {
+   "id": 46,
+   "name": "Good Eats",
+   "area": "Mirkholm Keep",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 135,
+   "xp": 335
+  },
+  {
+   "id": 47,
+   "name": "From Dusk the Dawn",
+   "area": "Mirkholm Keep",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 135,
+   "xp": 420
+  },
+  {
+   "id": 48,
+   "name": "On Second Thought\u00e2\u0080\u00a6",
+   "area": "Mirkholm Keep",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 135,
+   "xp": 420
+  },
+  {
+   "id": 49,
+   "name": "All is Revealed",
+   "area": "Mirkholm Keep",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 135,
+   "xp": 420
+  },
+  {
+   "id": 50,
+   "name": "The King and I",
+   "area": "Mirkholm Keep",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 90
+  },
+  {
+   "id": 51,
+   "name": "The Bigger They Are",
+   "area": "Mirkholm Keep",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 440
+  },
+  {
+   "id": 52,
+   "name": "Dark Wings",
+   "area": "Ravenscar",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 90
+  },
+  {
+   "id": 53,
+   "name": "Blackbird in a Cage",
+   "area": "Ravenscar",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 440
+  },
+  {
+   "id": 54,
+   "name": "Bustin' Loose",
+   "area": "Ravenscar",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 550
+  },
+  {
+   "id": 55,
+   "name": "A Wing and a Prayer",
+   "area": "Ravenscar",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 440
+  },
+  {
+   "id": 56,
+   "name": "No Substitutions",
+   "area": "Ravenscar",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 175
+  },
+  {
+   "id": 57,
+   "name": "Cauldron of Plenty",
+   "area": "Ravenscar",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 175
+  },
+  {
+   "id": 58,
+   "name": "The Tower of Lore",
+   "area": "Ravenscar",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 550
+  },
+  {
+   "id": 59,
+   "name": "Talons of the Coven",
+   "area": "Ravenscar",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 440
+  },
+  {
+   "id": 60,
+   "name": "Chip Off the Old Block",
+   "area": "Ravenscar",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 175
+  },
+  {
+   "id": 61,
+   "name": "Taking Names",
+   "area": "Ravenscar",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 550
+  },
+  {
+   "id": 62,
+   "name": "The Unusual Suspects",
+   "area": "Ravenscar",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 90
+  },
+  {
+   "id": 63,
+   "name": "Cups and Hearts",
+   "area": "Ravenscar",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 90
+  },
+  {
+   "id": 64,
+   "name": "Time on Their Side",
+   "area": "Ravenscar",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 90
+  },
+  {
+   "id": 65,
+   "name": "The Long Way",
+   "area": "Ravenscar",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 90
+  },
+  {
+   "id": 66,
+   "name": "Dusty Roads",
+   "area": "Ravenscar",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 440
+  },
+  {
+   "id": 67,
+   "name": "A Fistful of Feathers",
+   "area": "Ravenscar",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 440
+  },
+  {
+   "id": 68,
+   "name": "Blood Brother",
+   "area": "Ravenscar",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 550
+  }
+ ]
+}

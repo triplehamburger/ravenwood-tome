@@ -1,0 +1,3080 @@
+{
+ "worldSlug": "empyrea",
+ "worldName": null,
+ "source": "https://spiraltracker.com/empyrea (web.archive.org snapshot, retrieved 2026-12-11)",
+ "quests": [
+  {
+   "id": 1,
+   "name": "Baba Boohooie",
+   "area": "Arcanum",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1100,
+   "xp": 72714
+  },
+  {
+   "id": 2,
+   "name": "Sparck's Ark",
+   "area": "Arcanum",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1760,
+   "xp": 89652
+  },
+  {
+   "id": 3,
+   "name": "Captain No Captain",
+   "area": "Walruskberg",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1830,
+   "xp": 83406
+  },
+  {
+   "id": 4,
+   "name": "Swine of the Ancient Mariner",
+   "area": "Azteca / Zocalo",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2450,
+   "xp": 134373
+  },
+  {
+   "id": 5,
+   "name": "Unstuck Pig",
+   "area": "Arcanum",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 440,
+   "xp": 25446
+  },
+  {
+   "id": 6,
+   "name": "Shadow Tricks",
+   "area": "Arcanum",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2300,
+   "xp": 441648
+  },
+  {
+   "id": 7,
+   "name": "Almost Time to Go",
+   "area": "Arcanum",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 220,
+   "xp": 15756
+  },
+  {
+   "id": 8,
+   "name": "Go Time",
+   "area": "Arcanum",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 840,
+   "xp": 60657
+  },
+  {
+   "id": 9,
+   "name": "To Boldly Crash\u00e2\u0080\u00a6",
+   "area": "Aeriel Shores / Aeriel Jungle",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 440,
+   "xp": 31512
+  },
+  {
+   "id": 10,
+   "name": "Spell-Castaway",
+   "area": "Aeriel Shores / Aeriel Jungle",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1100,
+   "xp": 72714
+  },
+  {
+   "id": 11,
+   "name": "Crusher? We Barely Know Her!",
+   "area": "Aeriel Shores / Aeriel Jungle",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1390,
+   "xp": 64026
+  },
+  {
+   "id": 12,
+   "name": "May the Beastman Win",
+   "area": "Aeriel Shores / Aeriel Jungle",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2660,
+   "xp": 486624
+  },
+  {
+   "id": 13,
+   "name": "The Raiders Raided",
+   "area": "Aeriel Shores / Aeriel Jungle",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2040,
+   "xp": 435657
+  },
+  {
+   "id": 14,
+   "name": "Raider Nation",
+   "area": "Aeriel Shores / Aeriel Jungle",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 4130,
+   "xp": 195777
+  },
+  {
+   "id": 15,
+   "name": "Beasty Mountain High",
+   "area": "Aeriel Shores / Aeriel Jungle",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 7200,
+   "xp": 375051
+  },
+  {
+   "id": 16,
+   "name": "Life's a Beast",
+   "area": "Aeriel Shores / Aeriel Jungle",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 4310,
+   "xp": 215232
+  },
+  {
+   "id": 17,
+   "name": "CaleBAM!",
+   "area": "Aeriel Shores / Aeriel Jungle",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 3510,
+   "xp": 144810
+  },
+  {
+   "id": 18,
+   "name": "Khan Found it!",
+   "area": "Aeriel Shores / Aeriel Jungle",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 660,
+   "xp": 41202
+  },
+  {
+   "id": 19,
+   "name": "Whaeriel?",
+   "area": "Aeriel Shores / Aeriel Jungle",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 440,
+   "xp": 25446
+  },
+  {
+   "id": 20,
+   "name": "Eyes Are the Prize",
+   "area": "Aeriel Shores / Aeriel Jungle",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1420,
+   "xp": 390756
+  },
+  {
+   "id": 21,
+   "name": "Web Head",
+   "area": "Aeriel Shores / Aeriel Jungle",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2040,
+   "xp": 441723
+  },
+  {
+   "id": 22,
+   "name": "Incantation Investigation",
+   "area": "Aeriel Shores / Aeriel Jungle",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2190,
+   "xp": 134448
+  },
+  {
+   "id": 23,
+   "name": "Khan Games",
+   "area": "Aeriel Shores / Aeriel Jungle",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2050,
+   "xp": 99162
+  },
+  {
+   "id": 24,
+   "name": "The Path of Khan",
+   "area": "Aeriel Shores / Aeriel Jungle",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": "true",
+   "gold": 2050,
+   "xp": 99162
+  },
+  {
+   "id": 25,
+   "name": "From A to Z",
+   "area": "Aeriel Shores / Aeriel Jungle",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1860,
+   "xp": 152901
+  },
+  {
+   "id": 26,
+   "name": "Zanadus and Don'ts",
+   "area": "Zanadu + Zanadu Sewers",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2490,
+   "xp": 136740
+  },
+  {
+   "id": 27,
+   "name": "Out of His Comfort Zone",
+   "area": "Zanadu + Zanadu Sewers",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2450,
+   "xp": 134373
+  },
+  {
+   "id": 28,
+   "name": "Welcome to the Leisure Dome",
+   "area": "Zanadu + Zanadu Sewers",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 660,
+   "xp": 41202
+  },
+  {
+   "id": 29,
+   "name": "A Little Khan and Dance",
+   "area": "Zanadu + Zanadu Sewers",
+   "steps": [
+    {
+     "type": "puzzle"
+    }
+   ],
+   "instance": "true",
+   "gold": 1790,
+   "xp": 99237
+  },
+  {
+   "id": 30,
+   "name": "King Khan",
+   "area": "Zanadu + Zanadu Sewers",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 440,
+   "xp": 31512
+  },
+  {
+   "id": 31,
+   "name": "Ruumbaya",
+   "area": "Zanadu + Zanadu Sewers",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2960,
+   "xp": 147507
+  },
+  {
+   "id": 32,
+   "name": "Waiting in the Sky",
+   "area": "Zanadu + Zanadu Sewers",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1390,
+   "xp": 64026
+  },
+  {
+   "id": 33,
+   "name": "It Really is a Silly name",
+   "area": "Zanadu + Zanadu Sewers",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": "true",
+   "gold": 3510,
+   "xp": 144810
+  },
+  {
+   "id": 34,
+   "name": "A Hazy Cosmic Jive",
+   "area": "Zanadu + Zanadu Sewers",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 4420,
+   "xp": 253065
+  },
+  {
+   "id": 35,
+   "name": "Negative Reinforcement",
+   "area": "Zanadu + Zanadu Sewers",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 2630,
+   "xp": 159894
+  },
+  {
+   "id": 36,
+   "name": "Sparck in Charge",
+   "area": "Zanadu + Zanadu Sewers",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "instance": "true",
+   "gold": 2340,
+   "xp": 96540
+  },
+  {
+   "id": 37,
+   "name": "Rebel Rebel",
+   "area": "Zanadu + Zanadu Sewers",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2440,
+   "xp": 476934
+  },
+  {
+   "id": 38,
+   "name": "The Return of the King",
+   "area": "Zanadu + Zanadu Sewers",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1390,
+   "xp": 64026
+  },
+  {
+   "id": 39,
+   "name": "Such a Krok",
+   "area": "Zanadu + Zanadu Sewers",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 3510,
+   "xp": 144810
+  },
+  {
+   "id": 40,
+   "name": "To the Bat's Cave!",
+   "area": "Zanadu + Zanadu Sewers",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "d_and_c"
+    }
+   ],
+   "gold": 4380,
+   "xp": 532197
+  },
+  {
+   "id": 41,
+   "name": "Meeting of the Minds",
+   "area": "Zanadu + Zanadu Sewers",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": "true",
+   "gold": 3510,
+   "xp": 144810
+  },
+  {
+   "id": 42,
+   "name": "A Chain of Ice and Fire",
+   "area": "Zanadu + Zanadu Sewers",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 880,
+   "xp": 50892
+  },
+  {
+   "id": 43,
+   "name": "Avalanche!",
+   "area": "Outer Athanor",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1170,
+   "xp": 54336
+  },
+  {
+   "id": 44,
+   "name": "Dread Shed",
+   "area": "Outer Athanor",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2190,
+   "xp": 134448
+  },
+  {
+   "id": 45,
+   "name": "Steam Wrath",
+   "area": "Outer Athanor",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "instance": "true",
+   "gold": 3210,
+   "xp": 243450
+  },
+  {
+   "id": 46,
+   "name": "Real Politics",
+   "area": "Outer Athanor",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1830,
+   "xp": 95538
+  },
+  {
+   "id": 47,
+   "name": "Afraid of the Dark",
+   "area": "Outer Athanor",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "elite"
+    }
+   ],
+   "gold": 1170,
+   "xp": 48270
+  },
+  {
+   "id": 48,
+   "name": "Lava Trouble",
+   "area": "Outer Athanor",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 220,
+   "xp": 15756
+  },
+  {
+   "id": 49,
+   "name": "A Hot Mess",
+   "area": "Outer Athanor",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "instance": false,
+   "gold": 1390,
+   "xp": 64026
+  },
+  {
+   "id": 50,
+   "name": "Mean Steam",
+   "area": "Outer Athanor",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true
+  },
+  {
+   "id": 51,
+   "name": "Tunnel Visions",
+   "area": "Outer Athanor",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 880,
+   "xp": 56958
+  },
+  {
+   "id": 52,
+   "name": "Snowballistic!",
+   "area": "Outer Athanor",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1170,
+   "xp": 54336
+  },
+  {
+   "id": 53,
+   "name": "Cold Storage",
+   "area": "Outer Athanor",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": "true",
+   "gold": 2010,
+   "xp": 108927
+  },
+  {
+   "id": 54,
+   "name": "Ice, Meet Fire",
+   "area": "Outer Athanor",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2010,
+   "xp": 108927
+  },
+  {
+   "id": 55,
+   "name": "Tunnel of Terror",
+   "area": "Outer Athanor",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": "true",
+   "gold": 4310,
+   "xp": 215232
+  },
+  {
+   "id": 56,
+   "name": "Simmering Tensions",
+   "area": "Inner Athanor",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2010,
+   "xp": 108927
+  },
+  {
+   "id": 57,
+   "name": "Inside Voices",
+   "area": "Inner Athanor",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 660,
+   "xp": 47268
+  },
+  {
+   "id": 58,
+   "name": "Too Hot to Handle",
+   "area": "Inner Athanor",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1170,
+   "xp": 54336
+  },
+  {
+   "id": 59,
+   "name": "Peace Pipe",
+   "area": "Inner Athanor",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1460,
+   "xp": 10558
+  },
+  {
+   "id": 60,
+   "name": "Lava at First Sight",
+   "area": "Inner Athanor",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1790,
+   "xp": 99237
+  },
+  {
+   "id": 61,
+   "name": "Cistern, Turn, Turn",
+   "area": "Inner Athanor",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "instance": true,
+   "gold": 1570,
+   "xp": 83481
+  },
+  {
+   "id": 62,
+   "name": "Getting Warmer",
+   "area": "Inner Athanor",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 220,
+   "xp": 15756
+  },
+  {
+   "id": 63,
+   "name": "Cold War",
+   "area": "Outer Athanor",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 620,
+   "xp": 50967
+  },
+  {
+   "id": 64,
+   "name": "Bunker Busters",
+   "area": "Outer Athanor",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1830,
+   "xp": 95538
+  },
+  {
+   "id": 65,
+   "name": "Re-Counciliation",
+   "area": "Outer Athanor",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1060,
+   "xp": 76413
+  },
+  {
+   "id": 66,
+   "name": "Insulation Insurrection",
+   "area": "Inner Athanor",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 840,
+   "xp": 60657
+  },
+  {
+   "id": 67,
+   "name": "Great Scott, Bat Bots",
+   "area": "Inner Athanor",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "instance": true,
+   "gold": 1820,
+   "xp": 419901
+  },
+  {
+   "id": 68,
+   "name": "Full Steam Ahead",
+   "area": "Inner Athanor",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 620,
+   "xp": 50967
+  },
+  {
+   "id": 69,
+   "name": "Athano-More",
+   "area": "Inner Athanor",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 3250,
+   "xp": 216927
+  },
+  {
+   "id": 70,
+   "name": "Bat-tlefield",
+   "area": "Inner Athanor",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 2010,
+   "xp": 108927
+  },
+  {
+   "id": 71,
+   "name": "The Deadliest Catch",
+   "area": "Inner Athanor",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2880,
+   "xp": 508446
+  },
+  {
+   "id": 72,
+   "name": "Eat or Be Eaten",
+   "area": "Inner Athanor",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 440,
+   "xp": 25446
+  },
+  {
+   "id": 73,
+   "name": "Gut Bomb",
+   "area": "Sepidious",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2660,
+   "xp": 217257
+  },
+  {
+   "id": 74,
+   "name": "Belly Aching",
+   "area": "Sepidious",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2040,
+   "xp": 441723
+  },
+  {
+   "id": 75,
+   "name": "He's Good for the Heart",
+   "area": "Sepidious",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2230,
+   "xp": 118617
+  },
+  {
+   "id": 76,
+   "name": "Qhatastrophe",
+   "area": "Sepidious",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 3510,
+   "xp": 144810
+  },
+  {
+   "id": 77,
+   "name": "The Eyes Have it",
+   "area": "Sepidious",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1830,
+   "xp": 89472
+  },
+  {
+   "id": 78,
+   "name": "Oaky-Doke",
+   "area": "Sepidious",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 3510,
+   "xp": 144810
+  },
+  {
+   "id": 79,
+   "name": "Disappearing Ink",
+   "area": "Sepidious",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2450,
+   "xp": 140439
+  },
+  {
+   "id": 80,
+   "name": "The Other Side of the Coin",
+   "area": "Sepidious",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 2340,
+   "xp": 96540
+  },
+  {
+   "id": 81,
+   "name": "Eye-Eye, Captain",
+   "area": "Sepidious",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1790,
+   "xp": 99237
+  },
+  {
+   "id": 82,
+   "name": "Right in the Eye",
+   "area": "Sepidious",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 3510,
+   "xp": 144810
+  },
+  {
+   "id": 83,
+   "name": "Brain Drain",
+   "area": "Sepidious",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 3030,
+   "xp": 231525
+  },
+  {
+   "id": 84,
+   "name": "Massive Headache",
+   "area": "Sepidious",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 2340,
+   "xp": 96540
+  },
+  {
+   "id": 85,
+   "name": "Only Mostly Dead",
+   "area": "Sepidious",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2340,
+   "xp": 137070
+  },
+  {
+   "id": 86,
+   "name": "Of Note",
+   "area": "The Arcanum / Ravenwood",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1125,
+   "xp": 74757
+  },
+  {
+   "id": 87,
+   "name": "With all the Dying Trees I Scream",
+   "area": "The Arcanum / Ravenwood",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 3375,
+   "xp": 444689
+  },
+  {
+   "id": 88,
+   "name": "Finally Growing Into It",
+   "area": "The Arcanum / Ravenwood",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 4050,
+   "xp": 591590
+  },
+  {
+   "id": 89,
+   "name": "Make Like a Tree and Go",
+   "area": "The Arcanum / Ravenwood",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 28450
+  },
+  {
+   "id": 90,
+   "name": "Empyre-B",
+   "area": "Aeriel Shore & Jungle",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 28450
+  },
+  {
+   "id": 91,
+   "name": "Communications Officer",
+   "area": "Aeriel Shore & Jungle",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1800,
+   "xp": 394480
+  },
+  {
+   "id": 92,
+   "name": "Go Full Circle",
+   "area": "Aeriel Shore & Jungle",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 675,
+   "xp": 162500
+  },
+  {
+   "id": 93,
+   "name": "Into the Jungle",
+   "area": "Aeriel Shore & Jungle",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 1575,
+   "xp": 171388
+  },
+  {
+   "id": 94,
+   "name": "To Samsara",
+   "area": "Samsara",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 675,
+   "xp": 78833
+  },
+  {
+   "id": 95,
+   "name": "Wheel in the Sky",
+   "area": "Samsara",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 675,
+   "xp": 53571
+  },
+  {
+   "id": 96,
+   "name": "Purify Me",
+   "area": "Samsara",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1575,
+   "xp": 200785
+  },
+  {
+   "id": 97,
+   "name": "Further to Fly",
+   "area": "Samsara",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 900,
+   "xp": 96690
+  },
+  {
+   "id": 98,
+   "name": "The Quest Bears Fruit",
+   "area": "Mandalla / Samsara Village",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 900,
+   "xp": 86891
+  },
+  {
+   "id": 99,
+   "name": "Fungus Humungous",
+   "area": "Mandalla / Samsara Village",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 900,
+   "xp": 86891
+  },
+  {
+   "id": 100,
+   "name": "The Spore the Merrier",
+   "area": "Mandalla / Samsara Village",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": "true",
+   "gold": 1355,
+   "xp": 153531
+  },
+  {
+   "id": 101,
+   "name": "Pretty Darn Quickening",
+   "area": "Mandalla / Samsara Village",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 905,
+   "xp": 56900
+  },
+  {
+   "id": 102,
+   "name": "Into the Great Beyond",
+   "area": "Nexus",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 680,
+   "xp": 69034
+  },
+  {
+   "id": 103,
+   "name": "Dream Deeper",
+   "area": "Nexus (Reverie)",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 28450
+  },
+  {
+   "id": 104,
+   "name": "Dreams and Nightmares",
+   "area": "Nexus (Reverie)",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "instance": "true",
+   "gold": 3615,
+   "xp": 571732
+  },
+  {
+   "id": 105,
+   "name": "'Til Wizard Voices Wake Us",
+   "area": "Nexus (Reverie)",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 28450
+  },
+  {
+   "id": 106,
+   "name": "Zana-Redo",
+   "area": "Nexus (Reverie)",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 17857
+  },
+  {
+   "id": 107,
+   "name": "Pretty Standard Procedure",
+   "area": "Zanadu",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 4295,
+   "xp": 1194155
+  },
+  {
+   "id": 108,
+   "name": "This Little Light Net of Mine\u00e2\u0080\u00a6",
+   "area": "Zanadu",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1355,
+   "xp": 85350
+  },
+  {
+   "id": 109,
+   "name": "At the End of His Hope",
+   "area": "Zanadu",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "instance": "true",
+   "gold": 2035,
+   "xp": 139882
+  },
+  {
+   "id": 110,
+   "name": "The Voyage Home",
+   "area": "Zanadu",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1130,
+   "xp": 100019
+  },
+  {
+   "id": 111,
+   "name": "Sparck Seconds that Emotion",
+   "area": "Nimbus Citadel",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 2040,
+   "xp": 161648
+  },
+  {
+   "id": 112,
+   "name": "A Light Fight",
+   "area": "Nimbus Citadel",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": "true",
+   "gold": 1360,
+   "xp": 153531
+  },
+  {
+   "id": 113,
+   "name": "Raven is the Word",
+   "area": "Nimbus Citadel",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1135,
+   "xp": 190220
+  },
+  {
+   "id": 114,
+   "name": "The Ultimate Price of Peace",
+   "area": "Nimbus Citadel",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": "true",
+   "gold": 1360,
+   "xp": 153531
+  },
+  {
+   "id": 115,
+   "name": "More Like Scare-o Plains",
+   "area": "Nimbus Citadel",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1135,
+   "xp": 107283
+  },
+  {
+   "id": 116,
+   "name": "Welcome to the Grand Contusion",
+   "area": "Nimbus Citadel",
+   "steps": [
+    {
+     "type": "elite"
+    }
+   ],
+   "instance": true,
+   "gold": 455,
+   "xp": 51177
+  },
+  {
+   "id": 117,
+   "name": "Stream On",
+   "area": "Port Aero / Plains / Velo City",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2495,
+   "xp": 573313
+  },
+  {
+   "id": 118,
+   "name": "Dude Looks Like a Lion",
+   "area": "Port Aero / Plains / Velo City",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 680,
+   "xp": 69034
+  },
+  {
+   "id": 119,
+   "name": "Take Me Down to Velo City",
+   "area": "Port Aero / Plains / Velo City",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1135,
+   "xp": 104748
+  },
+  {
+   "id": 120,
+   "name": "Newts Hate Frogs",
+   "area": "Port Aero / Plains / Velo City",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 680,
+   "xp": 69034
+  },
+  {
+   "id": 121,
+   "name": "Lord Humongish",
+   "area": "Port Aero / Plains / Velo City",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": "true",
+   "gold": 910,
+   "xp": 102354
+  },
+  {
+   "id": 122,
+   "name": "A for Real Snipe Hunt",
+   "area": "Port Aero / Plains / Velo City",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1590,
+   "xp": 369359
+  },
+  {
+   "id": 123,
+   "name": "When the Whirlyburly's Done",
+   "area": "Port Aero / Plains / Velo City",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2725,
+   "xp": 280271
+  },
+  {
+   "id": 124,
+   "name": "Where the Blue-ffalo Roam\u00e2\u0080\u00a6",
+   "area": "Port Aero / Plains / Velo City",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 910,
+   "xp": 109618
+  },
+  {
+   "id": 125,
+   "name": "...And the Skies Are Dark Cloudy All Day",
+   "area": "Port Aero / Plains / Velo City",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1815,
+   "xp": 214507
+  },
+  {
+   "id": 126,
+   "name": "The Truth Hurts",
+   "area": "Southwest Aero Plains",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1140,
+   "xp": 90220
+  },
+  {
+   "id": 127,
+   "name": "Ain't No Citadel High Enough",
+   "area": "Port Aero / Plains / Velo City",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "gold": 2965,
+   "xp": 282000
+  },
+  {
+   "id": 128,
+   "name": "The Search for Sparck",
+   "area": "Nimbus Citadel",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 685,
+   "xp": 69034
+  },
+  {
+   "id": 129,
+   "name": "Fair-Weather Friends",
+   "area": "Nimbus Citadel",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": "true",
+   "gold": 1370,
+   "xp": 153531
+  },
+  {
+   "id": 130,
+   "name": "Vanitus Veritas",
+   "area": "Nimbus Citadel",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 685,
+   "xp": 69034
+  },
+  {
+   "id": 131,
+   "name": "The Only Thing to Fear\u00e2\u0080\u00a6",
+   "area": "Nimbus Citadel",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": "true",
+   "gold": 1370,
+   "xp": 153531
+  },
+  {
+   "id": 132,
+   "name": "The Celestial Loophole",
+   "area": "Nimbus Citadel",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1370,
+   "xp": 147867
+  },
+  {
+   "id": 133,
+   "name": "A Less than Admirable Admiral",
+   "area": "Nimbus Citadel",
+   "steps": [
+    {
+     "type": "cheat"
+    }
+   ],
+   "gold": 230,
+   "xp": 40584
+  },
+  {
+   "id": 134,
+   "name": "We got a Mandalla Down!",
+   "area": "Samsara Village",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 455,
+   "xp": 28450
+  },
+  {
+   "id": 135,
+   "name": "The Shattered Wheel",
+   "area": "Samsara Village",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 685,
+   "xp": 78833
+  },
+  {
+   "id": 136,
+   "name": "Swarming Skies",
+   "area": "Samsara Village",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 455,
+   "xp": 58441
+  },
+  {
+   "id": 137,
+   "name": "Maizes and Monsters",
+   "area": "Samsara Village",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 455,
+   "xp": 58441
+  },
+  {
+   "id": 138,
+   "name": "The Shadow of Death",
+   "area": "Samsara Village",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 910,
+   "xp": 86891
+  },
+  {
+   "id": 139,
+   "name": "Save Our Scrolls",
+   "area": "Samsara Village",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2280,
+   "xp": 455456
+  },
+  {
+   "id": 140,
+   "name": "A Cry for Help",
+   "area": "Samsara Village",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1140,
+   "xp": 114547
+  },
+  {
+   "id": 141,
+   "name": "Search and Rescue",
+   "area": "Chaos Jungle",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2280,
+   "xp": 337293
+  },
+  {
+   "id": 142,
+   "name": "Jungle Chaos!",
+   "area": "Chaos Jungle",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1140,
+   "xp": 90220
+  },
+  {
+   "id": 143,
+   "name": "Fallout",
+   "area": "Chaos Jungle",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "instance": true,
+   "gold": 2745,
+   "xp": 499369
+  },
+  {
+   "id": 144,
+   "name": "Signal to Noise",
+   "area": "Chaos Jungle",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1145,
+   "xp": 60229
+  },
+  {
+   "id": 145,
+   "name": "Rescue Mission",
+   "area": "Chaos Jungle",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 915,
+   "xp": 102354
+  },
+  {
+   "id": 146,
+   "name": "Rebuilding the Bat",
+   "area": "Chaos Jungle",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1375,
+   "xp": 147867
+  },
+  {
+   "id": 147,
+   "name": "Gathering Shadows",
+   "area": "Chaos Jungle",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1605,
+   "xp": 376623
+  },
+  {
+   "id": 148,
+   "name": "Extra Life",
+   "area": "Chaos Jungle",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 4120,
+   "xp": 712519
+  },
+  {
+   "id": 149,
+   "name": "Timber Timbre",
+   "area": "Husk",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1145,
+   "xp": 130010
+  },
+  {
+   "id": 150,
+   "name": "Astral Project Your Voice!",
+   "area": "Husk",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1375,
+   "xp": 153531
+  },
+  {
+   "id": 151,
+   "name": "Battling the Elementals",
+   "area": "Husk",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 915,
+   "xp": 119417
+  },
+  {
+   "id": 152,
+   "name": "In the Elemental Groove",
+   "area": "Husk",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 1375,
+   "xp": 153531
+  },
+  {
+   "id": 153,
+   "name": "Spirit of the Grove",
+   "area": "Husk",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 915,
+   "xp": 119417
+  },
+  {
+   "id": 154,
+   "name": "Smells Like Tree Spirit",
+   "area": "Husk",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 685,
+   "xp": 61770
+  },
+  {
+   "id": 155,
+   "name": "Braving the Storm",
+   "area": "Husk",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "instance": false,
+   "gold": 1605,
+   "xp": 188451
+  },
+  {
+   "id": 156,
+   "name": "Storm the Titan",
+   "area": "Husk",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": false,
+   "gold": 460,
+   "xp": 51177
+  },
+  {
+   "id": 157,
+   "name": "The End of Days",
+   "area": "Husk",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": null,
+   "xp": null
+  },
+  {
+   "id": 158,
+   "name": "Undo the Undoing",
+   "area": "Husk",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 460,
+   "xp": 28450
+  },
+  {
+   "id": 159,
+   "name": "Nothing to Fear",
+   "area": "Husk",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 460,
+   "xp": 135714
+  }
+ ]
+}

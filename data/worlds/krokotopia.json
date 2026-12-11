@@ -1,0 +1,1106 @@
+{
+ "worldSlug": "krokotopia",
+ "worldName": null,
+ "source": "https://spiraltracker.com/krokotopia (web.archive.org snapshot, retrieved 2026-12-11)",
+ "quests": [
+  {
+   "id": 1,
+   "name": "A Whole New World",
+   "area": "Royal Hall",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": null,
+   "xp": 115
+  },
+  {
+   "id": 2,
+   "name": "Digging in the Dirt",
+   "area": "Royal Hall",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": null,
+   "xp": 80
+  },
+  {
+   "id": 3,
+   "name": "Make Some Rubbings",
+   "area": "Royal Hall",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 38,
+   "xp": 165
+  },
+  {
+   "id": 4,
+   "name": "Fragments of a Key",
+   "area": "Altar of Kings",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": null,
+   "xp": 410
+  },
+  {
+   "id": 5,
+   "name": "The Final Rubbing",
+   "area": "Royal Hall",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 38,
+   "xp": 560
+  },
+  {
+   "id": 6,
+   "name": "Speak to the Assistant",
+   "area": "Royal Hall",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": null,
+   "xp": 85
+  },
+  {
+   "id": 7,
+   "name": "Find My Colleague",
+   "area": "Chamber of Fire",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 38,
+   "xp": 85
+  },
+  {
+   "id": 8,
+   "name": "New Digs",
+   "area": "Chamber of Fire",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 43,
+   "xp": 195
+  },
+  {
+   "id": 9,
+   "name": "Quarter Master",
+   "area": "Chamber of Fire",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 43,
+   "xp": 645
+  },
+  {
+   "id": 10,
+   "name": "Back to the Archeologist",
+   "area": "Chamber of Fire",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 45,
+   "xp": 685
+  },
+  {
+   "id": 11,
+   "name": "Assault on the Palace",
+   "area": "Palace of Fire",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 45,
+   "xp": 685
+  },
+  {
+   "id": 12,
+   "name": "Gather the Troops",
+   "area": "Palace of Fire",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 33,
+   "xp": 145
+  },
+  {
+   "id": 13,
+   "name": "Payback",
+   "area": "Palace of Fire",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 38,
+   "xp": 445
+  },
+  {
+   "id": 14,
+   "name": "Give 'Em Another Round",
+   "area": "Palace of Fire",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 86,
+   "xp": 600
+  },
+  {
+   "id": 15,
+   "name": "Back to Winthrop",
+   "area": "Palace of Fire",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": null,
+   "xp": 75
+  },
+  {
+   "id": 16,
+   "name": "Into the Map Room",
+   "area": "Palace of Fire",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": null,
+   "xp": 685
+  },
+  {
+   "id": 17,
+   "name": "Serpent Staff",
+   "area": "Palace of Fire",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": null,
+   "xp": 600
+  },
+  {
+   "id": 18,
+   "name": "Eye of Krok",
+   "area": "Palace of Fire",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": null,
+   "xp": 645
+  },
+  {
+   "id": 19,
+   "name": "Use the Map Room",
+   "area": "Palace of Fire",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": null,
+   "xp": 205
+  },
+  {
+   "id": 20,
+   "name": "Permission to Enter",
+   "area": "Palace of Fire",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": null,
+   "xp": 685
+  },
+  {
+   "id": 21,
+   "name": "Fangdango",
+   "area": "Palace of Fire",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": null,
+   "xp": 105
+  },
+  {
+   "id": 22,
+   "name": "Order at Last",
+   "area": "Hall of Champions",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": null,
+   "xp": 480
+  },
+  {
+   "id": 23,
+   "name": "The Great General",
+   "area": "Hall of Champions",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": null,
+   "xp": 105
+  },
+  {
+   "id": 24,
+   "name": "Minion Massacre",
+   "area": "Hall of Champions",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 43,
+   "xp": 480
+  },
+  {
+   "id": 25,
+   "name": "Search for the Seal",
+   "area": "Hall of Champions",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 43,
+   "xp": 645
+  },
+  {
+   "id": 26,
+   "name": "General Admission",
+   "area": "Hall of Champions",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": null,
+   "xp": 685
+  },
+  {
+   "id": 27,
+   "name": "Coin of Destiny",
+   "area": "Hall of Champions",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 45,
+   "xp": 685
+  },
+  {
+   "id": 28,
+   "name": "Lay of the Land",
+   "area": "Hall of Champions",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 48,
+   "xp": 735
+  },
+  {
+   "id": 29,
+   "name": "Blades of Ice",
+   "area": "Hall of Champions",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 43,
+   "xp": 685
+  },
+  {
+   "id": 30,
+   "name": "Armor Handle",
+   "area": "Hall of Champions",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 43,
+   "xp": 685
+  },
+  {
+   "id": 31,
+   "name": "Get Some Bling",
+   "area": "Hall of Champions",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": null,
+   "xp": 155
+  },
+  {
+   "id": 32,
+   "name": "Grip It!",
+   "area": "Hall of Champions",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 43,
+   "xp": 685
+  },
+  {
+   "id": 33,
+   "name": "Forge Key",
+   "area": "Hall of Champions",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 43,
+   "xp": 685
+  },
+  {
+   "id": 34,
+   "name": "Taking It to the Tuts",
+   "area": "Hall of Champions",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 43,
+   "xp": 515
+  },
+  {
+   "id": 35,
+   "name": "Back Among the Fold",
+   "area": "Hall of Champions",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 96,
+   "xp": 735
+  },
+  {
+   "id": 36,
+   "name": "Quest for the Warrior",
+   "area": "Grand Arena",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": null,
+   "xp": 115
+  },
+  {
+   "id": 37,
+   "name": "Mark of the Gladiator",
+   "area": "Grand Arena",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": null,
+   "xp": 515
+  },
+  {
+   "id": 38,
+   "name": "Gladiator Games",
+   "area": "Grand Arena",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": null,
+   "xp": 645
+  },
+  {
+   "id": 39,
+   "name": "Are You Experienced?",
+   "area": "Grand Arena",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 43,
+   "xp": 645
+  },
+  {
+   "id": 40,
+   "name": "Battle of the Sunbird",
+   "area": "Grand Arena",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 45,
+   "xp": 685
+  },
+  {
+   "id": 41,
+   "name": "Along Came a Spider",
+   "area": "Grand Arena",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 45,
+   "xp": 685
+  },
+  {
+   "id": 42,
+   "name": "Stonechin",
+   "area": "Grand Arena",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 45,
+   "xp": 685
+  },
+  {
+   "id": 43,
+   "name": "Enter Sandman",
+   "area": "Grand Arena",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 45,
+   "xp": 685
+  },
+  {
+   "id": 44,
+   "name": "Malletmane",
+   "area": "Grand Arena",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 45,
+   "xp": 685
+  },
+  {
+   "id": 45,
+   "name": "Krokotopian Idol",
+   "area": "Grand Arena",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 45,
+   "xp": 685
+  },
+  {
+   "id": 46,
+   "name": "Who's More Amazing?",
+   "area": "Grand Arena",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 45,
+   "xp": 685
+  },
+  {
+   "id": 47,
+   "name": "The Ultimate Battle",
+   "area": "Grand Arena",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": null,
+   "xp": 735
+  },
+  {
+   "id": 48,
+   "name": "Return to Shalek",
+   "area": "Entrance Hall",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": null,
+   "xp": 735
+  },
+  {
+   "id": 49,
+   "name": "Find the Fang",
+   "area": "Entrance Hall",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": null,
+   "xp": 115
+  },
+  {
+   "id": 50,
+   "name": "Breaking the Vault",
+   "area": "Entrance Hall",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 48,
+   "xp": 735
+  },
+  {
+   "id": 51,
+   "name": "Retribution",
+   "area": "Entrance Hall",
+   "steps": [
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": null,
+   "xp": 645
+  },
+  {
+   "id": 52,
+   "name": "Guardians at the Gate",
+   "area": "Entrance Hall",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 50,
+   "xp": 785
+  },
+  {
+   "id": 53,
+   "name": "New Allies",
+   "area": "Entrance Hall",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": null,
+   "xp": 585
+  },
+  {
+   "id": 54,
+   "name": "Overpower the Overseer",
+   "area": "Emperor's Retreat",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 50,
+   "xp": 785
+  },
+  {
+   "id": 55,
+   "name": "The Right Combination",
+   "area": "Entrance Hall",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 100,
+   "xp": 845
+  },
+  {
+   "id": 56,
+   "name": "Back to Balance",
+   "area": "Entrance Hall",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": null,
+   "xp": 845
+  },
+  {
+   "id": 57,
+   "name": "Tomb of Storms",
+   "area": "Tomb of Storms",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": null,
+   "xp": 135
+  },
+  {
+   "id": 58,
+   "name": "De-Cipher the Ahnics",
+   "area": "Tomb of Storms",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 50,
+   "xp": 845
+  },
+  {
+   "id": 59,
+   "name": "De-Cipher the Djeserits",
+   "area": "Tomb of Storms",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 50,
+   "xp": 845
+  },
+  {
+   "id": 60,
+   "name": "The Key to the Temple",
+   "area": "Tomb of Storms",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 55,
+   "xp": 915
+  },
+  {
+   "id": 61,
+   "name": "Temple Dweller",
+   "area": "Tomb of Storms",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "instance": false,
+   "gold": 58,
+   "xp": 960
+  },
+  {
+   "id": 62,
+   "name": "Test of Strength",
+   "area": "Tomb of Storms",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": null,
+   "xp": 960
+  },
+  {
+   "id": 63,
+   "name": "Get Smart",
+   "area": "Tomb of Storms",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": null,
+   "xp": 960
+  },
+  {
+   "id": 64,
+   "name": "Triumphant Return",
+   "area": "Tomb of Storms",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 116,
+   "xp": 960
+  },
+  {
+   "id": 65,
+   "name": "Missing Souls",
+   "area": "Tomb of Storms",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": null,
+   "xp": 150
+  }
+ ]
+}

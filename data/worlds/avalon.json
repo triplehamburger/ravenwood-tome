@@ -1,0 +1,2643 @@
+{
+ "worldSlug": "avalon",
+ "worldName": null,
+ "source": "https://spiraltracker.com/avalon (web.archive.org snapshot, retrieved 2026-12-11)",
+ "quests": [
+  {
+   "id": 1,
+   "name": "This Little Light of Mine",
+   "area": "MooShu",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 1805
+  },
+  {
+   "id": 2,
+   "name": "Positively Absolutely",
+   "area": "MooShu",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 500,
+   "xp": 18485
+  },
+  {
+   "id": 3,
+   "name": "Light Shine Down",
+   "area": "Wizard City",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 1805
+  },
+  {
+   "id": 4,
+   "name": "Signs and Portents",
+   "area": "Wizard City",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 90,
+   "xp": 3610
+  },
+  {
+   "id": 5,
+   "name": "Who Knows?",
+   "area": "Caliburn",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 1805
+  },
+  {
+   "id": 6,
+   "name": "Steamed Crab",
+   "area": "High Road",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 540,
+   "xp": 19835
+  },
+  {
+   "id": 7,
+   "name": "Crab Leg",
+   "area": "High Road",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 1805
+  },
+  {
+   "id": 8,
+   "name": "A Taste of Poison",
+   "area": "High Road",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 12155
+  },
+  {
+   "id": 9,
+   "name": "Well Poisoned",
+   "area": "High Road",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 12155
+  },
+  {
+   "id": 10,
+   "name": "That Miracle Clove",
+   "area": "High Road",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 145,
+   "xp": 6075
+  },
+  {
+   "id": 11,
+   "name": "Pound Some Sense",
+   "area": "High Road",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 12155
+  },
+  {
+   "id": 12,
+   "name": "I'm Getting Better",
+   "area": "High Road",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 2025
+  },
+  {
+   "id": 13,
+   "name": "Fields of Gold",
+   "area": "High Road",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 1805
+  },
+  {
+   "id": 14,
+   "name": "Fields of Barley",
+   "area": "High Road",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 145,
+   "xp": 5410
+  },
+  {
+   "id": 15,
+   "name": "Sumner's Tale",
+   "area": "High Road",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 1805
+  },
+  {
+   "id": 16,
+   "name": "A Very Brave and Noble Thing",
+   "area": "High Road",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 12155
+  },
+  {
+   "id": 17,
+   "name": "Vexing Thoughts",
+   "area": "High Road",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 12155
+  },
+  {
+   "id": 18,
+   "name": "Every Rose Has Its Thorn",
+   "area": "High Road",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 1000,
+   "xp": 40510
+  },
+  {
+   "id": 19,
+   "name": "On One Hand",
+   "area": "High Road",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 2025
+  },
+  {
+   "id": 20,
+   "name": "A Brave and Noble Thing",
+   "area": "High Road",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 1805
+  },
+  {
+   "id": 21,
+   "name": "Arrow to the Face",
+   "area": "High Road",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 630,
+   "xp": 25245
+  },
+  {
+   "id": 22,
+   "name": "To Bravely Go",
+   "area": "High Road",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 1805
+  },
+  {
+   "id": 23,
+   "name": "Fool's Knight",
+   "area": "Caer Lyon",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 500,
+   "xp": 18490
+  },
+  {
+   "id": 24,
+   "name": "Around Here Someplace",
+   "area": "Caer Lyon",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 545,
+   "xp": 10130
+  },
+  {
+   "id": 25,
+   "name": "Broken Signs",
+   "area": "Caer Lyon",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 2025
+  },
+  {
+   "id": 26,
+   "name": "Displacing Beasts",
+   "area": "Caer Lyon",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 12155
+  },
+  {
+   "id": 27,
+   "name": "Songs of Bravery",
+   "area": "Caer Lyon",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 6450
+  },
+  {
+   "id": 28,
+   "name": "Cloud Trail",
+   "area": "Caer Lyon",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 350,
+   "xp": 15040
+  },
+  {
+   "id": 29,
+   "name": "Painting the Town Red",
+   "area": "Caer Lyon",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 720,
+   "xp": 30610
+  },
+  {
+   "id": 30,
+   "name": "From Here to Eternity",
+   "area": "Caer Lyon",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 250,
+   "xp": 10740
+  },
+  {
+   "id": 31,
+   "name": "Paint My Masterpiece",
+   "area": "Caer Lyon",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 2150
+  },
+  {
+   "id": 32,
+   "name": "Nice Part of Town",
+   "area": "Caer Lyon",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 545,
+   "xp": 23630
+  },
+  {
+   "id": 33,
+   "name": "Hurry Up and Leaf",
+   "area": "Caer Lyon",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 2150
+  },
+  {
+   "id": 34,
+   "name": "Little Willow",
+   "area": "Caer Lyon",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 400,
+   "xp": 17190
+  },
+  {
+   "id": 35,
+   "name": "A Joyous Occasion",
+   "area": "Caer Lyon",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 4300
+  },
+  {
+   "id": 36,
+   "name": "Great Wild Wood",
+   "area": "Caer Lyon",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 575,
+   "xp": 24165
+  },
+  {
+   "id": 37,
+   "name": "Appeal to Civility",
+   "area": "Caer Lyon",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 4300
+  },
+  {
+   "id": 38,
+   "name": "Into the Wild",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 2150
+  },
+  {
+   "id": 39,
+   "name": "Owls of a Feather",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 4550
+  },
+  {
+   "id": 40,
+   "name": "Into the Nest",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "instance": true,
+   "gold": 1730,
+   "xp": 60900
+  },
+  {
+   "id": 41,
+   "name": "Friend of the Family",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 2275
+  },
+  {
+   "id": 42,
+   "name": "Bravest Knight",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 4550
+  },
+  {
+   "id": 43,
+   "name": "White Out",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 4550
+  },
+  {
+   "id": 44,
+   "name": "Broken Vows",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 4550
+  },
+  {
+   "id": 45,
+   "name": "Dread of Knight",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 430,
+   "xp": 18780
+  },
+  {
+   "id": 46,
+   "name": "Light My Fire",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 6830
+  },
+  {
+   "id": 47,
+   "name": "Shoes Are Made For Walking",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 100,
+   "xp": 4550
+  },
+  {
+   "id": 48,
+   "name": "Weirwood Rover",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 310,
+   "xp": 13660
+  },
+  {
+   "id": 49,
+   "name": "In These Shoes",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 2275
+  },
+  {
+   "id": 50,
+   "name": "Lair of the Winter Wyrm",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 550,
+   "xp": 23335
+  },
+  {
+   "id": 51,
+   "name": "Out of the Woods",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 320,
+   "xp": 18215
+  },
+  {
+   "id": 52,
+   "name": "Bravely Bold Sir Robin",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 7220
+  },
+  {
+   "id": 53,
+   "name": "Lost the Music",
+   "area": "Caer Lyon",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 12890
+  },
+  {
+   "id": 54,
+   "name": "Head Held Low",
+   "area": "Caer Lyon",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 260,
+   "xp": 10740
+  },
+  {
+   "id": 55,
+   "name": "Greatest of Sports",
+   "area": "Caer Lyon",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 465,
+   "xp": 19335
+  },
+  {
+   "id": 56,
+   "name": "Show Me the Way",
+   "area": "Abbey Road",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 2150
+  },
+  {
+   "id": 57,
+   "name": "Burning Iron",
+   "area": "Abbey Road",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 145,
+   "xp": 5730
+  },
+  {
+   "id": 58,
+   "name": "If I Had a Hammer",
+   "area": "Abbey Road",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 7640
+  },
+  {
+   "id": 59,
+   "name": "Six to Go",
+   "area": "Abbey Road",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 545,
+   "xp": 25045
+  },
+  {
+   "id": 60,
+   "name": "The Parting Glass",
+   "area": "Abbey Road",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 2275
+  },
+  {
+   "id": 61,
+   "name": "Warbird",
+   "area": "Abbey Road",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 145,
+   "xp": 5730
+  },
+  {
+   "id": 62,
+   "name": "On a Steel Mount I Ride",
+   "area": "Caer Lyon",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 2150
+  },
+  {
+   "id": 63,
+   "name": "Lute Drop",
+   "area": "Caer Lyon",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 630,
+   "xp": 26315
+  },
+  {
+   "id": 64,
+   "name": "I Wanna Be Adored",
+   "area": "Caer Lyon",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 6445
+  },
+  {
+   "id": 65,
+   "name": "Bye Bye Bad Man",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 2150
+  },
+  {
+   "id": 66,
+   "name": "Worst Day Since Yesterday",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 520,
+   "xp": 25045
+  },
+  {
+   "id": 67,
+   "name": "Far Away Girls",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 6830
+  },
+  {
+   "id": 68,
+   "name": "Of Lost Liberty",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 550,
+   "xp": 23335
+  },
+  {
+   "id": 69,
+   "name": "The Rare Ould Times",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 100,
+   "xp": 4550
+  },
+  {
+   "id": 70,
+   "name": "'Tis a Magic Place",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 100,
+   "xp": 4550
+  },
+  {
+   "id": 71,
+   "name": "To the Pipes of Pan",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 2275
+  },
+  {
+   "id": 72,
+   "name": "Dark Night Rises",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 400,
+   "xp": 14880
+  },
+  {
+   "id": 73,
+   "name": "'Twas Brillig",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 475,
+   "xp": 19335
+  },
+  {
+   "id": 74,
+   "name": "O Frabjous Day",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 1805
+  },
+  {
+   "id": 75,
+   "name": "Beneath the Haunted Moon",
+   "area": "The Wild",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 6830
+  },
+  {
+   "id": 76,
+   "name": "Wyrd to Your Mother",
+   "area": "The Wyrd",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 360,
+   "xp": 15935
+  },
+  {
+   "id": 77,
+   "name": "Speed of Darkness",
+   "area": "The Wyrd",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 19920
+  },
+  {
+   "id": 78,
+   "name": "Man With No Country",
+   "area": "The Wyrd",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 7245
+  },
+  {
+   "id": 79,
+   "name": "Sky Full of Sulfur",
+   "area": "The Wyrd",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 270,
+   "xp": 12075
+  },
+  {
+   "id": 80,
+   "name": "Two Heads Are Worse",
+   "area": "The Wyrd",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 4830
+  },
+  {
+   "id": 81,
+   "name": "Billy Brute",
+   "area": "The Wyrd",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 7245
+  },
+  {
+   "id": 82,
+   "name": "Walk the Lonesome Hills",
+   "area": "The Wyrd",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 750,
+   "xp": 33800
+  },
+  {
+   "id": 83,
+   "name": "Bloody Good",
+   "area": "The Wyrd",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 2415
+  },
+  {
+   "id": 84,
+   "name": "Knight Blind",
+   "area": "The Wyrd",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 775,
+   "xp": 34405
+  },
+  {
+   "id": 85,
+   "name": "Pair of Brown Eyes",
+   "area": "The Wyrd",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 7245
+  },
+  {
+   "id": 86,
+   "name": "Paths of Sorrow",
+   "area": "The Wyrd",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false
+  },
+  {
+   "id": 87,
+   "name": "Haunted",
+   "area": "The Wyrd",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 275,
+   "xp": 34405
+  },
+  {
+   "id": 88,
+   "name": "Tomb of Broken Dreams",
+   "area": "The Wyrd",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 7245
+  },
+  {
+   "id": 89,
+   "name": "Family Values",
+   "area": "The Wyrd",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 4830
+  },
+  {
+   "id": 90,
+   "name": "Guest Right",
+   "area": "The Wyrd",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 785,
+   "xp": 35010
+  },
+  {
+   "id": 91,
+   "name": "Man In the Mirror",
+   "area": "The Wyrd",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 330,
+   "xp": 14485
+  },
+  {
+   "id": 92,
+   "name": "The Rainbow's End",
+   "area": "The Wyrd",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 200,
+   "xp": 9660
+  },
+  {
+   "id": 93,
+   "name": "A Strange Race of People",
+   "area": "The Wyrd",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 7245
+  },
+  {
+   "id": 94,
+   "name": "Where the Demons Dwell",
+   "area": "The Wyrd",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 490,
+   "xp": 21730
+  },
+  {
+   "id": 95,
+   "name": "And They Do Live Well",
+   "area": "Dun Dara",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 2415
+  },
+  {
+   "id": 96,
+   "name": "Queen of Light Took Her Bow",
+   "area": "Dun Dara",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 2560
+  },
+  {
+   "id": 97,
+   "name": "Walk the Night Alone",
+   "area": "Dun Dara",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 100,
+   "xp": 5120
+  },
+  {
+   "id": 98,
+   "name": "A Song of George",
+   "area": "Dun Dara",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 320,
+   "xp": 15355
+  },
+  {
+   "id": 99,
+   "name": "Taste of Victory",
+   "area": "Dun Dara",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 2560
+  },
+  {
+   "id": 100,
+   "name": "The Pain of War",
+   "area": "Dun Dara",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 600,
+   "xp": 21115
+  },
+  {
+   "id": 101,
+   "name": "Stairway to Belle Regard",
+   "area": "Dun Dara",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 545,
+   "xp": 26235
+  },
+  {
+   "id": 102,
+   "name": "Over the Hills and Far Away",
+   "area": "Dun Dara",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 320,
+   "xp": 15335
+  },
+  {
+   "id": 103,
+   "name": "Many Dreams Come True",
+   "area": "Dun Dara",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 5120
+  },
+  {
+   "id": 104,
+   "name": "Silver Linings",
+   "area": "Dun Dara",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 5120
+  },
+  {
+   "id": 105,
+   "name": "Kiss From a Rose",
+   "area": "Dun Dara",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 145,
+   "xp": 7680
+  },
+  {
+   "id": 106,
+   "name": "Just the Pacts",
+   "area": "Dun Dara",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 175,
+   "xp": 10240
+  },
+  {
+   "id": 107,
+   "name": "Alas Poor Wyrm",
+   "area": "Dun Dara",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 7680
+  },
+  {
+   "id": 108,
+   "name": "Vigor of Death",
+   "area": "Dun Dara",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 320,
+   "xp": 15355
+  },
+  {
+   "id": 109,
+   "name": "Charmed Life",
+   "area": "Dun Dara",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 145,
+   "xp": 7680
+  },
+  {
+   "id": 110,
+   "name": "Dressing the Part",
+   "area": "Dun Dara",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 145,
+   "xp": 7680
+  },
+  {
+   "id": 111,
+   "name": "Ten Years Gone",
+   "area": "Abbey Road",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 2560
+  },
+  {
+   "id": 112,
+   "name": "Smog and Stone",
+   "area": "Abbey Road",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 425,
+   "xp": 17195
+  },
+  {
+   "id": 113,
+   "name": "Stone Smith",
+   "area": "Abbey Road",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 1910
+  },
+  {
+   "id": 114,
+   "name": "The Stonecutters",
+   "area": "Abbey Road",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 345,
+   "xp": 13375
+  },
+  {
+   "id": 115,
+   "name": "The Shape of the Rose",
+   "area": "Abbey Road",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 145,
+   "xp": 5730
+  },
+  {
+   "id": 116,
+   "name": "Call the Banners",
+   "area": "Abbey Road",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 460,
+   "xp": 19100
+  },
+  {
+   "id": 117,
+   "name": "Throw Down the Gauntlet",
+   "area": "Outer Yard",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 460,
+   "xp": 19100
+  },
+  {
+   "id": 118,
+   "name": "Constant and True",
+   "area": "Outer Yard",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 500,
+   "xp": 24420
+  },
+  {
+   "id": 119,
+   "name": "Wisdom of Owls",
+   "area": "Outer Yard",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 2715
+  },
+  {
+   "id": 120,
+   "name": "Break the Hand",
+   "area": "Outer Yard",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 315,
+   "xp": 16280
+  },
+  {
+   "id": 121,
+   "name": "Who's Gonna Ride",
+   "area": "Outer Yard",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 2715
+  },
+  {
+   "id": 122,
+   "name": "Follow the Music",
+   "area": "Outer Yard",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 445,
+   "xp": 22385
+  },
+  {
+   "id": 123,
+   "name": "Seek and Hide",
+   "area": "Outer Yard",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 5430
+  },
+  {
+   "id": 124,
+   "name": "Happy Trails",
+   "area": "Outer Yard",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 2715
+  },
+  {
+   "id": 125,
+   "name": "Sacred Text",
+   "area": "Outer Yard",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 8140
+  },
+  {
+   "id": 126,
+   "name": "Don't Say No",
+   "area": "Outer Yard",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 2715
+  },
+  {
+   "id": 127,
+   "name": "In the Dark",
+   "area": "Outer Yard",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 375,
+   "xp": 18995
+  },
+  {
+   "id": 128,
+   "name": "Creatures of Habit",
+   "area": "Outer Yard",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 500,
+   "xp": 24420
+  },
+  {
+   "id": 129,
+   "name": "Being the Third Number",
+   "area": "Outer Yard",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 5430
+  },
+  {
+   "id": 130,
+   "name": "The Long Way Down",
+   "area": "Outer Yard",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 415,
+   "xp": 25095
+  },
+  {
+   "id": 131,
+   "name": "Step Down",
+   "area": "Lake Shore",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 5430
+  },
+  {
+   "id": 132,
+   "name": "The Razor's Edge",
+   "area": "Lake Shore",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 110,
+   "xp": 5750
+  },
+  {
+   "id": 133,
+   "name": "The Simplest Answer",
+   "area": "Lake Shore",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 500,
+   "xp": 28755
+  },
+  {
+   "id": 134,
+   "name": "Straight Edge",
+   "area": "Lake Shore",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 465,
+   "xp": 23005
+  },
+  {
+   "id": 135,
+   "name": "A Wee Bit O The Brogue",
+   "area": "Lake Shore",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 23005
+  },
+  {
+   "id": 136,
+   "name": "Waving the Olive Branch",
+   "area": "Lake Shore",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 11500
+  },
+  {
+   "id": 137,
+   "name": "Black Magic Woman",
+   "area": "Lake Shore",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 675,
+   "xp": 34505
+  },
+  {
+   "id": 138,
+   "name": "A Hero by Any Other Name",
+   "area": "Lake Shore",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 175,
+   "xp": 8625
+  },
+  {
+   "id": 139,
+   "name": "As Above So Below",
+   "area": "Lake Shore",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 630,
+   "xp": 31635
+  },
+  {
+   "id": 140,
+   "name": "Down in the Depths",
+   "area": "Deepwater",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 230,
+   "xp": 11500
+  },
+  {
+   "id": 141,
+   "name": "Get a Piece of the Rock",
+   "area": "Deepwater",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 400,
+   "xp": 20305
+  },
+  {
+   "id": 142,
+   "name": "A Piece of Mine",
+   "area": "Deepwater",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 175,
+   "xp": 9150
+  },
+  {
+   "id": 143,
+   "name": "I'se the B'y",
+   "area": "Deepwater",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 405,
+   "xp": 24345
+  },
+  {
+   "id": 144,
+   "name": "And the Deep Blue Sea",
+   "area": "Deepwater",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 175,
+   "xp": 9150
+  },
+  {
+   "id": 145,
+   "name": "Come A'Knocking at My Door",
+   "area": "The Catacombs",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 405,
+   "xp": 21345
+  },
+  {
+   "id": 146,
+   "name": "Fear of the Dark",
+   "area": "The Catacombs",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 315,
+   "xp": 18295
+  },
+  {
+   "id": 147,
+   "name": "Revelations",
+   "area": "The Catacombs",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 115,
+   "xp": 6100
+  },
+  {
+   "id": 148,
+   "name": "Running Free",
+   "area": "The Catacombs",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 115,
+   "xp": 6100
+  },
+  {
+   "id": 149,
+   "name": "Another Life",
+   "area": "The Catacombs",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 480,
+   "xp": 25155
+  },
+  {
+   "id": 150,
+   "name": "Drifter",
+   "area": "The Catacombs",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": 3050
+  },
+  {
+   "id": 151,
+   "name": "Hallowed Be Thy Name",
+   "area": "The Catacombs",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 315,
+   "xp": 18295
+  },
+  {
+   "id": 152,
+   "name": "Strange World",
+   "area": "The Catacombs",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 175,
+   "xp": 9150
+  },
+  {
+   "id": 153,
+   "name": "Run Silent Run Deep",
+   "area": "Crystal Caves",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 470,
+   "xp": 25855
+  },
+  {
+   "id": 154,
+   "name": "D\u00c3\u00a9j\u00c3\u00a0 Vu",
+   "area": "Crystal Caves",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 175,
+   "xp": 9690
+  },
+  {
+   "id": 155,
+   "name": "Ghost of the Navigator",
+   "area": "Crystal Caves",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 475,
+   "xp": 25855
+  },
+  {
+   "id": 156,
+   "name": "Where Owls Dare",
+   "area": "Crystal Caves",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 110,
+   "xp": 6460
+  },
+  {
+   "id": 157,
+   "name": "Caught Somewhere in Time",
+   "area": "Crystal Caves",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 420,
+   "xp": 23430
+  },
+  {
+   "id": 158,
+   "name": "Take Me to the Other Side",
+   "area": "Crystal Caves",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 2265,
+   "xp": 125215
+  },
+  {
+   "id": 159,
+   "name": "The Head of the Dragon",
+   "area": "Crystal Caves",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 1950,
+   "xp": 105030
+  },
+  {
+   "id": 160,
+   "name": "The Guns of Avalon",
+   "area": "Crystal Caves",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 520,
+   "xp": 27445
+  },
+  {
+   "id": 161,
+   "name": "A Great Storm Coming",
+   "area": "Crystal Caves",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2265,
+   "xp": 125215
+  }
+ ]
+}

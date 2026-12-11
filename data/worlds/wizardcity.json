@@ -1,0 +1,747 @@
+{
+ "worldSlug": "wizardcity",
+ "worldName": "Wizard City",
+ "source": "https://spiraltracker.com/wizardcity (web.archive.org snapshot, retrieved 2026-12-11)",
+ "quests": [
+  {
+   "id": 1,
+   "name": "Unicorn Way",
+   "area": "Unicorn Way",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 2,
+   "xp": 5
+  },
+  {
+   "id": 2,
+   "name": "Ghost Hunters",
+   "area": "Unicorn Way",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 5,
+   "xp": 45
+  },
+  {
+   "id": 3,
+   "name": "Skeleton Crew",
+   "area": "Unicorn Way",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 10,
+   "xp": 95
+  },
+  {
+   "id": 4,
+   "name": "Monsters and Mazes",
+   "area": "Unicorn Way",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 5,
+   "xp": 110
+  },
+  {
+   "id": 5,
+   "name": "Finding Out Why",
+   "area": "Unicorn Way",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 20,
+   "xp": 120
+  },
+  {
+   "id": 6,
+   "name": "Who Could It Be Now?",
+   "area": "Unicorn Way",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 5,
+   "xp": 45
+  },
+  {
+   "id": 7,
+   "name": "Sinister Skeleton",
+   "area": "Unicorn Way",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 10,
+   "xp": 110
+  },
+  {
+   "id": 8,
+   "name": "Grim Tales",
+   "area": "Unicorn Way",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 20,
+   "xp": 150
+  },
+  {
+   "id": 9,
+   "name": "To Ravenwood!",
+   "area": "Unicorn Way",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 10,
+   "xp": 20
+  },
+  {
+   "id": 10,
+   "name": "Panic In Three Streets!",
+   "area": "Unicorn Way",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 10,
+   "xp": 10
+  },
+  {
+   "id": 11,
+   "name": "A Good Day to Cyclops",
+   "area": "Cyclops Lane",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 13,
+   "xp": 15
+  },
+  {
+   "id": 12,
+   "name": "A Stroll With Trolls",
+   "area": "Cyclops Lane",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 22,
+   "xp": 155
+  },
+  {
+   "id": 13,
+   "name": "Run and Done",
+   "area": "Cyclops Lane",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 20,
+   "xp": 130
+  },
+  {
+   "id": 14,
+   "name": "The Cave Escape",
+   "area": "Cyclops Lane",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 25,
+   "xp": 210
+  },
+  {
+   "id": 15,
+   "name": "Oh Me, Oh Minotaur",
+   "area": "Cyclops Lane",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 23,
+   "xp": 155
+  },
+  {
+   "id": 16,
+   "name": "Akilles' Deal",
+   "area": "Cyclops Lane",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 30,
+   "xp": 220
+  },
+  {
+   "id": 17,
+   "name": "Putting Out the Fire!",
+   "area": "Olde Town",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 13,
+   "xp": 15
+  },
+  {
+   "id": 18,
+   "name": "She Ran Crying Wildfire",
+   "area": "Firecat Alley",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 15,
+   "xp": 105
+  },
+  {
+   "id": 19,
+   "name": "Which Hunt?",
+   "area": "Firecat Alley",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 18,
+   "xp": 150
+  },
+  {
+   "id": 20,
+   "name": "100% Not That Witch",
+   "area": "Firecat Alley",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 23,
+   "xp": 230
+  },
+  {
+   "id": 21,
+   "name": "Which Craft?",
+   "area": "Firecat Alley",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 25,
+   "xp": 250
+  },
+  {
+   "id": 22,
+   "name": "The Cure",
+   "area": "Firecat Alley",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": null,
+   "xp": 250
+  },
+  {
+   "id": 23,
+   "name": "Firecat's In The Bag",
+   "area": "Firecat Alley",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 10,
+   "xp": 25
+  },
+  {
+   "id": 24,
+   "name": "Trouble on Triton Avenue",
+   "area": "Triton Avenue",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 14,
+   "xp": 15
+  },
+  {
+   "id": 25,
+   "name": "Menacing Minions",
+   "area": "Triton Avenue",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 12,
+   "xp": 235
+  },
+  {
+   "id": 26,
+   "name": "The Shadow of Death Magic",
+   "area": "Triton Avenue",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 15,
+   "xp": 240
+  },
+  {
+   "id": 27,
+   "name": "Quest for Clues",
+   "area": "Triton Avenue",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 12,
+   "xp": 230
+  },
+  {
+   "id": 28,
+   "name": "Catching a Glimpse",
+   "area": "Triton Avenue",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 8,
+   "xp": 55
+  },
+  {
+   "id": 29,
+   "name": "Clear as Crystal",
+   "area": "Triton Avenue",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 14,
+   "xp": 190
+  },
+  {
+   "id": 30,
+   "name": "Luminate",
+   "area": "Triton Avenue",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 13,
+   "xp": 55
+  },
+  {
+   "id": 31,
+   "name": "The Enemy Revealed",
+   "area": "Triton Avenue",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 15,
+   "xp": 195
+  },
+  {
+   "id": 32,
+   "name": "To Tame a Tempest",
+   "area": "Triton Avenue",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 13,
+   "xp": 85
+  },
+  {
+   "id": 33,
+   "name": "Triton Report",
+   "area": "Triton Avenue",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 10,
+   "xp": 55
+  },
+  {
+   "id": 34,
+   "name": "Calming the Chaos",
+   "area": "Triton Avenue",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 13,
+   "xp": 55
+  },
+  {
+   "id": 35,
+   "name": "A Brief History of the Spiral",
+   "area": "Olde Town",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": null,
+   "xp": 250
+  },
+  {
+   "id": 36,
+   "name": "Throwing Nightshade",
+   "area": "Haunted Cave",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": null,
+   "xp": 275
+  },
+  {
+   "id": 37,
+   "name": "Things and Stuff",
+   "area": "Haunted Cave",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 18,
+   "xp": 150
+  },
+  {
+   "id": 38,
+   "name": "Take a Walk on the Nightside",
+   "area": "Olde Town",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 66,
+   "xp": 320
+  }
+ ]
+}

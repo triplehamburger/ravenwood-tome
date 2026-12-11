@@ -1,0 +1,1036 @@
+{
+ "worldSlug": "wintertusk",
+ "worldName": "Wintertusk",
+ "source": "https://spiraltracker.com/wintertusk (web.archive.org snapshot, retrieved 2026-12-11)",
+ "quests": [
+  {
+   "id": 1,
+   "name": "Cold News",
+   "area": "Northguard",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 30,
+   "xp": 630
+  },
+  {
+   "id": 2,
+   "name": "Times are Tough",
+   "area": "Northguard",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 30,
+   "xp": 630,
+   "unlocks": [
+    {
+     "name": "Lore from a Stone",
+     "location": "Grizzleheim",
+     "count": 1,
+     "area": "Northguard"
+    },
+    {
+     "name": "The Troggs",
+     "location": "Grizzleheim",
+     "count": 1,
+     "area": "Northguard"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "News of the North",
+   "area": "Northguard",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 60,
+   "xp": 1260
+  },
+  {
+   "id": 4,
+   "name": "A Bigger Boat",
+   "area": "Northguard",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 1890
+  },
+  {
+   "id": 5,
+   "name": "Cold Day in Hrundle",
+   "area": "Hrundle Fjord",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 90,
+   "xp": 1890
+  },
+  {
+   "id": 6,
+   "name": "The Cold Gates",
+   "area": "Hrundle Fjord",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 60,
+   "xp": 1260
+  },
+  {
+   "id": 7,
+   "name": "And on Drums\u2026",
+   "area": "Hrundle Fjord",
+   "steps": [
+    {
+     "type": "dnd"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 3785
+  },
+  {
+   "id": 8,
+   "name": "Hready to Hrundle",
+   "area": "Hrundle Fjord",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 180,
+   "xp": 1890
+  },
+  {
+   "id": 9,
+   "name": "Springtime for Hrundle",
+   "area": "Hrundle Fjord",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 390,
+   "xp": 7725,
+   "unlocks": [
+    {
+     "name": "The Rune Generation",
+     "rawMeta": "1 quest \u00b7 Hrundle Fjord"
+    },
+    {
+     "name": "The Thaw That Counts",
+     "rawMeta": "2 quests \u00b7 Hrundle Fjord"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "name": "Big Grandma's House",
+   "area": "Hrundle Fjord",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 30,
+   "xp": 630
+  },
+  {
+   "id": 11,
+   "name": "That's So Raven",
+   "area": "Hrundle Fjord",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 30,
+   "xp": 630
+  },
+  {
+   "id": 12,
+   "name": "Norn Time",
+   "area": "Hrundle Fjord",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 465,
+   "xp": 9175
+  },
+  {
+   "id": 13,
+   "name": "Turn a New Leif",
+   "area": "Hrundle Fjord",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 140,
+   "xp": 2680
+  },
+  {
+   "id": 14,
+   "name": "Tooth and Leaf",
+   "area": "Hrundle Fjord",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "dnd"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 400,
+   "xp": 8035
+  },
+  {
+   "id": 15,
+   "name": "Root of the Loom",
+   "area": "Hrundle Fjord",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 230,
+   "xp": 4690
+  },
+  {
+   "id": 16,
+   "name": "Austrilund Weekend",
+   "area": "Austrilund",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 100,
+   "xp": 2010
+  },
+  {
+   "id": 17,
+   "name": "Four Challenges",
+   "area": "Austrilund",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 35,
+   "xp": 710,
+   "unlocks": [
+    {
+     "name": "Lost My Marbles",
+     "rawMeta": "3 quests \u00b7 Austrilund"
+    },
+    {
+     "name": "Shot in the Heart",
+     "rawMeta": "1 quest \u00b7 Austrilund"
+    },
+    {
+     "name": "Trapper Gone",
+     "rawMeta": "1 quest \u00b7 Austrilund"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "name": "Board to Death",
+   "area": "Austrilund",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 670,
+   "xp": 13910
+  },
+  {
+   "id": 19,
+   "name": "Pieces of You",
+   "area": "Austrilund",
+   "steps": [
+    {
+     "type": "dnd"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 350,
+   "xp": 7515
+  },
+  {
+   "id": 20,
+   "name": "Riddle Me This",
+   "area": "Austrilund",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 1420
+  },
+  {
+   "id": 21,
+   "name": "Spear Carrier",
+   "area": "Austrilund",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 275,
+   "xp": 5675
+  },
+  {
+   "id": 22,
+   "name": "Out Clubbing",
+   "area": "Austrilund",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 250,
+   "xp": 5140
+  },
+  {
+   "id": 23,
+   "name": "Enemy at the Gate",
+   "area": "Austrilund",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 870,
+   "xp": 17910
+  },
+  {
+   "id": 24,
+   "name": "Into the Vestrilund",
+   "area": "Vestrilund",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 100,
+   "xp": 2010,
+   "unlocks": [
+    {
+     "name": "Breakfast Club",
+     "rawMeta": "2 quests \u00b7 Hrundle Fjord"
+    },
+    {
+     "name": "Along the Watchtower",
+     "rawMeta": "1 quest \u00b7 Vestrilund"
+    },
+    {
+     "name": "Brothers Grim",
+     "rawMeta": "1 quest \u00b7 Vestrilund"
+    },
+    {
+     "name": "Ice-C",
+     "rawMeta": "5 quests \u00b7 Vestrilund"
+    },
+    {
+     "name": "Yamhanded",
+     "rawMeta": "1 quest \u00b7 Vestrilund"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "name": "Fishes & Loaves",
+   "area": "Vestrilund",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 105,
+   "xp": 2255
+  },
+  {
+   "id": 26,
+   "name": "Monster Mash",
+   "area": "Vestrilund",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 305,
+   "xp": 8270
+  },
+  {
+   "id": 27,
+   "name": "Golden Axe",
+   "area": "Vestrilund",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 210,
+   "xp": 4555
+  },
+  {
+   "id": 28,
+   "name": "Trees for the Forest",
+   "area": "Vestrilund",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 105,
+   "xp": 2390
+  },
+  {
+   "id": 29,
+   "name": "The Walls Have Ice",
+   "area": "Vestrilund",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 105,
+   "xp": 2390
+  },
+  {
+   "id": 30,
+   "name": "Key to the Kingdom",
+   "area": "Vestrilund",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 1590
+  },
+  {
+   "id": 31,
+   "name": "That Was Easy\u2026",
+   "area": "Vestrilund",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 295,
+   "xp": 6570
+  },
+  {
+   "id": 32,
+   "name": "Sing a Warsong",
+   "area": "Vestrilund",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 35,
+   "xp": 795
+  },
+  {
+   "id": 33,
+   "name": "Warriors Three",
+   "area": "Vestrilund",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 745,
+   "xp": 16530
+  },
+  {
+   "id": 34,
+   "name": "Su Su Sudrilund",
+   "area": "Sudrilund",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 305,
+   "xp": 6120,
+   "unlocks": [
+    {
+     "name": "Going Underground",
+     "rawMeta": "1 quest \u00b7 Sudrilund"
+    },
+    {
+     "name": "Tree of Valor",
+     "rawMeta": "1 quest \u00b7 Sudrilund"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "name": "Calling Ketil Black",
+   "area": "Sudrilund",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 510,
+   "xp": 11590,
+   "unlocks": [
+    {
+     "name": "Black Feathers",
+     "rawMeta": "1 quest \u00b7 Sudrilund"
+    },
+    {
+     "name": "Going Underground",
+     "rawMeta": "1 quest \u00b7 Sudrilund"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "name": "Use Your Illusion",
+   "area": "Sudrilund",
+   "steps": [
+    {
+     "type": "dnd"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 295,
+   "xp": 6760
+  },
+  {
+   "id": 37,
+   "name": "The Dragon Gate",
+   "area": "Sudrilund",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 1690
+  },
+  {
+   "id": 38,
+   "name": "Golden Delicious",
+   "area": "Sudrilund",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 375,
+   "xp": 8660
+  },
+  {
+   "id": 39,
+   "name": "Weight of the Word",
+   "area": "Sudrilund",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 255,
+   "xp": 5915
+  },
+  {
+   "id": 40,
+   "name": "Nordrilund Exposure",
+   "area": "Nordrilund",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 100,
+   "xp": 2010
+  },
+  {
+   "id": 41,
+   "name": "A Bridge Too Far",
+   "area": "Nordrilund",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 4475,
+   "unlocks": [
+    {
+     "name": "Hammar Time",
+     "rawMeta": "2 quests \u00b7 Nordrilund"
+    },
+    {
+     "name": "There A Cave?",
+     "rawMeta": "3 quests \u00b7 Nordrilund"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "name": "The Riddle of the Road",
+   "area": "Nordrilund",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 175,
+   "xp": 4225
+  },
+  {
+   "id": 43,
+   "name": "\u2026A Serpent's Tooth",
+   "area": "Nordrilund",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "dnd"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 480,
+   "xp": 11035
+  },
+  {
+   "id": 44,
+   "name": "Bones of the Earth",
+   "area": "Nordrilund",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 100,
+   "xp": 2010
+  },
+  {
+   "id": 45,
+   "name": "Take the Low Road",
+   "area": "Nordrilund",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "dnd"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 230,
+   "xp": 5375
+  },
+  {
+   "id": 46,
+   "name": "Hammer Don't Hurt 'Em",
+   "area": "Nordrilund",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 380,
+   "xp": 8955
+  },
+  {
+   "id": 47,
+   "name": "Bridge to Nowhere",
+   "area": "Nordrilund",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 435,
+   "xp": 10075
+  },
+  {
+   "id": 48,
+   "name": "A Hello to Arms",
+   "area": "Nordrilund",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 230,
+   "xp": 5375
+  },
+  {
+   "id": 49,
+   "name": "The Magic Flute",
+   "area": "Nordrilund",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 435,
+   "xp": 10075
+  },
+  {
+   "id": 50,
+   "name": "Rune With a View",
+   "area": "Nastrond",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 420,
+   "xp": 9850
+  },
+  {
+   "id": 51,
+   "name": "Winter News",
+   "area": "Nordrilund",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 1340
+  }
+ ]
+}

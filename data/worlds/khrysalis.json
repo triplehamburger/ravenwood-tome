@@ -1,0 +1,4825 @@
+{
+ "worldSlug": "khrysalis",
+ "worldName": null,
+ "source": "https://spiraltracker.com/khrysalis (web.archive.org snapshot, retrieved 2026-12-11)",
+ "quests": [
+  {
+   "id": 1,
+   "name": "Letters of Light",
+   "area": "Wizard City",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 280,
+   "xp": 23160
+  },
+  {
+   "id": 2,
+   "name": "Calling the Council",
+   "area": "Wizard City",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 280,
+   "xp": 23160
+  },
+  {
+   "id": 3,
+   "name": "Emissaries of Light",
+   "area": "Wizard City",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 5790
+  },
+  {
+   "id": 4,
+   "name": "Proof of Life",
+   "area": "Wizard City",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 420,
+   "xp": 34740
+  },
+  {
+   "id": 5,
+   "name": "The Last Seed",
+   "area": "Wizard City",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 5790
+  },
+  {
+   "id": 6,
+   "name": "Last Rites",
+   "area": "Wizard City",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 490,
+   "xp": 40530
+  },
+  {
+   "id": 7,
+   "name": "The Third Point",
+   "area": "Wizard City",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 5790
+  },
+  {
+   "id": 8,
+   "name": "Diamond Forge",
+   "area": "Wizard City",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 210,
+   "xp": 17370
+  },
+  {
+   "id": 9,
+   "name": "Cruel Forces",
+   "area": "Bastion",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 280,
+   "xp": 23160
+  },
+  {
+   "id": 10,
+   "name": "Quality of Mercy",
+   "area": "Bastion",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 930,
+   "xp": 76720
+  },
+  {
+   "id": 11,
+   "name": "Silent Meditation",
+   "area": "Bastion",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 580,
+   "xp": 47770
+  },
+  {
+   "id": 12,
+   "name": "Way of the Wisp",
+   "area": "Bastion",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 210,
+   "xp": 17370
+  },
+  {
+   "id": 13,
+   "name": "Vanishing Dream",
+   "area": "Bastion",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 210,
+   "xp": 17370
+  },
+  {
+   "id": 14,
+   "name": "Secret Heart",
+   "area": "Bastion",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 720,
+   "xp": 59350
+  },
+  {
+   "id": 15,
+   "name": "Free Mouse",
+   "area": "Bastion",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 980,
+   "xp": 81060
+  },
+  {
+   "id": 16,
+   "name": "Market Street",
+   "area": "Silent Market",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 5790
+  },
+  {
+   "id": 17,
+   "name": "Lost Sign",
+   "area": "Silent Market",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 140,
+   "xp": 11580
+  },
+  {
+   "id": 18,
+   "name": "War Plans",
+   "area": "Silent Market",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 650,
+   "xp": 53560
+  },
+  {
+   "id": 19,
+   "name": "Fading Footsteps",
+   "area": "Silent Market",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 210,
+   "xp": 17370
+  },
+  {
+   "id": 20,
+   "name": "Window Shopping",
+   "area": "Silent Market",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 140,
+   "xp": 11580
+  },
+  {
+   "id": 21,
+   "name": "Blind Leads",
+   "area": "Silent Market",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 585,
+   "xp": 50280
+  },
+  {
+   "id": 22,
+   "name": "Mouse in the Moon",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 210,
+   "xp": 18410
+  },
+  {
+   "id": 23,
+   "name": "Tunnel Trouble",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 495,
+   "xp": 42955
+  },
+  {
+   "id": 24,
+   "name": "Long Way 'Round",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 425,
+   "xp": 36820
+  },
+  {
+   "id": 25,
+   "name": "One of Uzzz",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 140,
+   "xp": 12270
+  },
+  {
+   "id": 26,
+   "name": "Lazy Dayz",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 635,
+   "xp": 55230
+  },
+  {
+   "id": 27,
+   "name": "Taproot",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 425,
+   "xp": 36820
+  },
+  {
+   "id": 28,
+   "name": "Nightwatch",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 725,
+   "xp": 62900
+  },
+  {
+   "id": 29,
+   "name": "Bumbler Town",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 6135
+  },
+  {
+   "id": 30,
+   "name": "Z-Z-Zabotage!",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "gold": 635,
+   "xp": 55230
+  },
+  {
+   "id": 31,
+   "name": "Pollen Days",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 565,
+   "xp": 49095
+  },
+  {
+   "id": 32,
+   "name": "Honeymill",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 585,
+   "xp": 50625
+  },
+  {
+   "id": 33,
+   "name": "Rat in a Cage",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 730,
+   "xp": 66675
+  },
+  {
+   "id": 34,
+   "name": "Wing Tips",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 215,
+   "xp": 19515
+  },
+  {
+   "id": 35,
+   "name": "Test Pattern",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 860,
+   "xp": 78060
+  },
+  {
+   "id": 36,
+   "name": "Blowing Smoke",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 215,
+   "xp": 19515
+  },
+  {
+   "id": 37,
+   "name": "Detention Block",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 430,
+   "xp": 39030
+  },
+  {
+   "id": 38,
+   "name": "Smoke Rings",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 285,
+   "xp": 26020
+  },
+  {
+   "id": 39,
+   "name": "Warrior Brood",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 500,
+   "xp": 45535
+  },
+  {
+   "id": 40,
+   "name": "Escape from Apiary",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 645,
+   "xp": 58545
+  },
+  {
+   "id": 41,
+   "name": "Mouse Tracks",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 800,
+   "xp": 73180
+  },
+  {
+   "id": 42,
+   "name": "Foothold",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 6505
+  },
+  {
+   "id": 43,
+   "name": "Head to Foot",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 935,
+   "xp": 84565
+  },
+  {
+   "id": 44,
+   "name": "Pepper Grass Nook",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 6505
+  },
+  {
+   "id": 45,
+   "name": "Mouse Days Are Over",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 210,
+   "xp": 19515
+  },
+  {
+   "id": 46,
+   "name": "Lake Noise",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 740,
+   "xp": 67455
+  },
+  {
+   "id": 47,
+   "name": "Code Switchers",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 6895
+  },
+  {
+   "id": 48,
+   "name": "Good Times",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": null
+  },
+  {
+   "id": 49,
+   "name": "Cry Havoc",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1615,
+   "xp": 151690
+  },
+  {
+   "id": 50,
+   "name": "The World Is Closing In",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 6895
+  },
+  {
+   "id": 51,
+   "name": "Lost Signal",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1115,
+   "xp": 105150
+  },
+  {
+   "id": 52,
+   "name": "Carry On",
+   "area": "Silent Market",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 6895
+  },
+  {
+   "id": 53,
+   "name": "For All the Tea",
+   "area": "Silent Market",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1040,
+   "xp": 98255
+  },
+  {
+   "id": 54,
+   "name": "You Shouldn't Have",
+   "area": "Silent Market",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 605,
+   "xp": 56885
+  },
+  {
+   "id": 55,
+   "name": "Crack in the Mask",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 815,
+   "xp": 75845
+  },
+  {
+   "id": 56,
+   "name": "Rebel Sign",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 27995
+  },
+  {
+   "id": 57,
+   "name": "Break Out",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 21930
+  },
+  {
+   "id": 58,
+   "name": "Can't Take the Sky",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 21930
+  },
+  {
+   "id": 59,
+   "name": "Dig Dug",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 445,
+   "xp": 43855
+  },
+  {
+   "id": 60,
+   "name": "Cut the Cords",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 29240
+  },
+  {
+   "id": 61,
+   "name": "Soaring Free",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7310
+  },
+  {
+   "id": 62,
+   "name": "A Cunning Plan",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": null
+  },
+  {
+   "id": 63,
+   "name": "Siege Warfare",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 520,
+   "xp": 51165
+  },
+  {
+   "id": 64,
+   "name": "Take a Message",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7310
+  },
+  {
+   "id": 65,
+   "name": "Build Up",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 815,
+   "xp": 80400
+  },
+  {
+   "id": 66,
+   "name": "New Plan",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7310
+  },
+  {
+   "id": 67,
+   "name": "How I Learned to Stop Worrying",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 750,
+   "xp": 73100
+  },
+  {
+   "id": 68,
+   "name": "Eggs on the Side",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 1135,
+   "xp": 111465
+  },
+  {
+   "id": 69,
+   "name": "Baa Baa Goatweaver",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 126085
+  },
+  {
+   "id": 70,
+   "name": "Sticky Situation",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1060,
+   "xp": 104155
+  },
+  {
+   "id": 71,
+   "name": "Feed Me",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 670,
+   "xp": 65785
+  },
+  {
+   "id": 72,
+   "name": "Barrels of Fun",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 21930
+  },
+  {
+   "id": 73,
+   "name": "Local Expertise",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 46490
+  },
+  {
+   "id": 74,
+   "name": "Hypothetically Speaking",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 825,
+   "xp": 85230
+  },
+  {
+   "id": 75,
+   "name": "All You Need to Do",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 76,
+   "name": "Take Me In",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "gold": 600,
+   "xp": 61990
+  },
+  {
+   "id": 77,
+   "name": "Blind Eye",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1670,
+   "xp": 172400
+  },
+  {
+   "id": 78,
+   "name": "Fly Me to the Woods",
+   "area": "Last Wood / Moon Cliffs / Bastion",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 79,
+   "name": "Planning the Attack",
+   "area": "Last Wood / Moon Cliffs / Bastion",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 900,
+   "xp": 92980
+  },
+  {
+   "id": 80,
+   "name": "First Through the Breach",
+   "area": "Last Wood / Moon Cliffs / Bastion",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 995,
+   "xp": 102665
+  },
+  {
+   "id": 81,
+   "name": "Face of a Queen",
+   "area": "Last Wood / Moon Cliffs / Bastion",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 82,
+   "name": "Lair of the White Worm",
+   "area": "Bastion",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 695,
+   "xp": 71675
+  },
+  {
+   "id": 83,
+   "name": "Winter Comes Early",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 84,
+   "name": "Scorpion in Winter",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 23245
+  },
+  {
+   "id": 85,
+   "name": "Love at First Sting",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "instance": true,
+   "gold": 1595,
+   "xp": 164650
+  },
+  {
+   "id": 86,
+   "name": "Broke Her Crown",
+   "area": "Bastion / Moon Cliffs",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 87,
+   "name": "The Future's in the Air",
+   "area": "Bastion / Moon Cliffs",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 88,
+   "name": "Queensrych",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 770,
+   "xp": 79425
+  },
+  {
+   "id": 89,
+   "name": "Fix the Moon",
+   "area": "Bastion / Moon Cliffs",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 15500
+  },
+  {
+   "id": 90,
+   "name": "Hole Cards",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 91,
+   "name": "Darkest Darkness",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 46490
+  },
+  {
+   "id": 92,
+   "name": "Gravel in the Gizzard",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 46490
+  },
+  {
+   "id": 93,
+   "name": "Pass of the Spider",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 300,
+   "xp": 30995
+  },
+  {
+   "id": 94,
+   "name": "Abyssal Cave",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1370,
+   "xp": 156905
+  },
+  {
+   "id": 95,
+   "name": "Two Pieces",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 96,
+   "name": "Broken Glass",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 97,
+   "name": "Shape of My Heart",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 825,
+   "xp": 85230
+  },
+  {
+   "id": 98,
+   "name": "Mended Tears",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 46490
+  },
+  {
+   "id": 99,
+   "name": "Heart of Glass",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 100,
+   "name": "Darkest Night",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 15500
+  },
+  {
+   "id": 101,
+   "name": "Moon Aria",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 225,
+   "xp": 23245
+  },
+  {
+   "id": 102,
+   "name": "Moonlight Shadows",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "instance": true,
+   "gold": 1295,
+   "xp": 133655
+  },
+  {
+   "id": 103,
+   "name": "Free Shadows",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 104,
+   "name": "Shadow Dancer",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 15500
+  },
+  {
+   "id": 105,
+   "name": "Touching Shadow",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1145,
+   "xp": 118165
+  },
+  {
+   "id": 106,
+   "name": "Shadows and Don'ts",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "tutorial"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "name": "A Pact with Darkness",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "name": "Shadow Self",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 223245
+  },
+  {
+   "id": 109,
+   "name": "Restoring the Past",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 110,
+   "name": "Kingless",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 15500
+  },
+  {
+   "id": 111,
+   "name": "Uneasy Allies",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 112,
+   "name": "Let's Bee Friends",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 113,
+   "name": "Toe Biter",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 114,
+   "name": "Waggle Dance",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 900,
+   "xp": 92980
+  },
+  {
+   "id": 115,
+   "name": "Up All Night",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 525,
+   "xp": 54240
+  },
+  {
+   "id": 116,
+   "name": "Feel the Rhythm of the Night",
+   "area": "Moon Cliffs",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 995,
+   "xp": 102665
+  },
+  {
+   "id": 117,
+   "name": "Bastion Found",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 900,
+   "xp": 92980
+  },
+  {
+   "id": 118,
+   "name": "Lost Seat",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 46490
+  },
+  {
+   "id": 119,
+   "name": "Fit for a King",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 23245
+  },
+  {
+   "id": 120,
+   "name": "Strange Allies",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 121,
+   "name": "Amber Tomb",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 46490
+  },
+  {
+   "id": 122,
+   "name": "Unstuck in Time",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 675,
+   "xp": 69735
+  },
+  {
+   "id": 123,
+   "name": "Irreplaceable",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 124,
+   "name": "The Dread Fort",
+   "area": "Last Wood",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 23250
+  },
+  {
+   "id": 125,
+   "name": "Twilight Days",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 23245
+  },
+  {
+   "id": 126,
+   "name": "Blackout",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 1220,
+   "xp": 125910
+  },
+  {
+   "id": 127,
+   "name": "Fort Rachias",
+   "area": "Tyrian Gorge",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 15500
+  },
+  {
+   "id": 128,
+   "name": "Into Rachias",
+   "area": "Fort Rachias",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1050,
+   "xp": 108475
+  },
+  {
+   "id": 129,
+   "name": "Bees in Their Mouths",
+   "area": "Fort Rachias",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1200,
+   "xp": 123970
+  },
+  {
+   "id": 130,
+   "name": "Devil's Flowers",
+   "area": "Fort Rachias",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 975,
+   "xp": 100730
+  },
+  {
+   "id": 131,
+   "name": "Fifth Column",
+   "area": "Fort Rachias",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 15495
+  },
+  {
+   "id": 132,
+   "name": "Black and White",
+   "area": "Fort Rachias",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 525,
+   "xp": 54240
+  },
+  {
+   "id": 133,
+   "name": "King of the Plains",
+   "area": "Fort Rachias",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 525,
+   "xp": 54240
+  },
+  {
+   "id": 134,
+   "name": "Twelve Toes",
+   "area": "Fort Rachias",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 1070,
+   "xp": 110415
+  },
+  {
+   "id": 135,
+   "name": "Sage Advice",
+   "area": "Fort Rachias",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 15500
+  },
+  {
+   "id": 136,
+   "name": "Not a Number",
+   "area": "Fort Rachias",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 675,
+   "xp": 69735
+  },
+  {
+   "id": 137,
+   "name": "We Want Information",
+   "area": "Fort Rachias",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 525,
+   "xp": 54240
+  },
+  {
+   "id": 138,
+   "name": "Invaders",
+   "area": "Fort Rachias",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 770,
+   "xp": 79240
+  },
+  {
+   "id": 139,
+   "name": "Hold Off",
+   "area": "Fort Rachias",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 140,
+   "name": "Way of the Samoorai",
+   "area": "Fort Rachias",
+   "steps": [
+    {
+     "type": "interact"
+    }
+   ],
+   "gold": 300,
+   "xp": 30995
+  },
+  {
+   "id": 141,
+   "name": "Dying Star Stuff",
+   "area": "Fort Rachias",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1520,
+   "xp": 156900
+  },
+  {
+   "id": 142,
+   "name": "Edge of Forever",
+   "area": "Fort Rachias",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 23250
+  },
+  {
+   "id": 143,
+   "name": "Back in the Saddle",
+   "area": "Bastion",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 23250
+  },
+  {
+   "id": 144,
+   "name": "Beach Comber",
+   "area": "Bastion",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 145,
+   "name": "Pod People",
+   "area": "Fort Rachias",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 46490
+  },
+  {
+   "id": 146,
+   "name": "Through the Barrier",
+   "area": "Fort Rachias",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 23245
+  },
+  {
+   "id": 147,
+   "name": "Single File",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 46490
+  },
+  {
+   "id": 148,
+   "name": "Old Man of the Desert",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 695,
+   "xp": 71675
+  },
+  {
+   "id": 149,
+   "name": "Tame the Wind",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 900,
+   "xp": 92980
+  },
+  {
+   "id": 150,
+   "name": "Hopping Mad",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 770,
+   "xp": 79425
+  },
+  {
+   "id": 151,
+   "name": "Band of Brothers",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 30995
+  },
+  {
+   "id": 152,
+   "name": "Hear Me Roar",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "instance": true,
+   "gold": 1200,
+   "xp": 123970
+  },
+  {
+   "id": 153,
+   "name": "Bug Works",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 825,
+   "xp": 85230
+  },
+  {
+   "id": 154,
+   "name": "Mariner's Tale",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 770,
+   "xp": 79425
+  },
+  {
+   "id": 155,
+   "name": "Spirit that Plagued Us So",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 675,
+   "xp": 69740
+  },
+  {
+   "id": 156,
+   "name": "Star-Dogged",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 15500
+  },
+  {
+   "id": 157,
+   "name": "Oh Hai",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 46490
+  },
+  {
+   "id": 158,
+   "name": "Nor Any Drop to Drink",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 15500
+  },
+  {
+   "id": 159,
+   "name": "From Their Bodies Fly",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 15500
+  },
+  {
+   "id": 160,
+   "name": "The Horned Moo",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 46490
+  },
+  {
+   "id": 161,
+   "name": "Thy Glittering Eye",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 162,
+   "name": "Alone, Alone, All, All, Alone",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 46490
+  },
+  {
+   "id": 163,
+   "name": "And They All Dead Did Lie",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 164,
+   "name": "Living On",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 165,
+   "name": "Curse in a Dead Bear's Eye",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 920,
+   "xp": 94915
+  },
+  {
+   "id": 166,
+   "name": "O Happy Spirit Things!",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 167,
+   "name": "From My Neck So Free!",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 69735
+  },
+  {
+   "id": 168,
+   "name": "He Shone Bright!",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 770,
+   "xp": 79420
+  },
+  {
+   "id": 169,
+   "name": "The Mariner Hath His Will!",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 23245
+  },
+  {
+   "id": 170,
+   "name": "He Heard the Loud Bassoon",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 770,
+   "xp": 79420
+  },
+  {
+   "id": 171,
+   "name": "He Was Tyrannous and Strong",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 375,
+   "xp": 38745
+  },
+  {
+   "id": 172,
+   "name": "Diver Down",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 225,
+   "xp": 23245
+  },
+  {
+   "id": 173,
+   "name": "The Full Bug",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 675,
+   "xp": 69735
+  },
+  {
+   "id": 174,
+   "name": "Fair Warning",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 675,
+   "xp": 69735
+  },
+  {
+   "id": 175,
+   "name": "The Tide is High",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 600,
+   "xp": 61985
+  },
+  {
+   "id": 176,
+   "name": "Sea of Heartbreak",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 600,
+   "xp": 61985
+  },
+  {
+   "id": 177,
+   "name": "Edge of the Maelstrom",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 900,
+   "xp": 92975
+  },
+  {
+   "id": 178,
+   "name": "Maelstrom Rising",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 600,
+   "xp": 61985
+  },
+  {
+   "id": 179,
+   "name": "The Last Mile",
+   "area": "Crescent Beach",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "instance": true,
+   "gold": 375,
+   "xp": 38740
+  },
+  {
+   "id": 180,
+   "name": "Moar Ghosts",
+   "area": "Ruined Alcazar",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 181,
+   "name": "Memento",
+   "area": "Ruined Alcazar",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 46490
+  },
+  {
+   "id": 182,
+   "name": "Fragments of a Life",
+   "area": "Ruined Alcazar",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 600,
+   "xp": 61990
+  },
+  {
+   "id": 183,
+   "name": "Skyfall",
+   "area": "Ruined Alcazar",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 770,
+   "xp": 79420
+  },
+  {
+   "id": 184,
+   "name": "Star Talker",
+   "area": "Ruined Alcazar",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 46490
+  },
+  {
+   "id": 185,
+   "name": "Deep Blue Something",
+   "area": "Ruined Alcazar",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 975,
+   "xp": 100730
+  },
+  {
+   "id": 186,
+   "name": "Hart of a Star",
+   "area": "Ruined Alcazar",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 1125,
+   "xp": 116225
+  },
+  {
+   "id": 187,
+   "name": "Cor Serpentis",
+   "area": "Ruined Alcazar",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 1050,
+   "xp": 108475
+  },
+  {
+   "id": 188,
+   "name": "The Rarest Egg",
+   "area": "Ruined Alcazar",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 975,
+   "xp": 100730
+  },
+  {
+   "id": 189,
+   "name": "Ashes on Your Eyes",
+   "area": "Ruined Alcazar",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 15500
+  },
+  {
+   "id": 190,
+   "name": "Stairway to Heaven",
+   "area": "Ruined Alcazar",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 23245
+  },
+  {
+   "id": 191,
+   "name": "Radiance Reborn",
+   "area": "Radiance Reborn",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 375,
+   "xp": 38750
+  },
+  {
+   "id": 192,
+   "name": "Chambers of the Mind",
+   "area": "Radiance Reborn",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 15500
+  },
+  {
+   "id": 193,
+   "name": "A Dream of Avalon",
+   "area": "Radiance Reborn",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 845,
+   "xp": 87170
+  },
+  {
+   "id": 194,
+   "name": "A Dream of Wizard City",
+   "area": "Radiance Reborn",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 620,
+   "xp": 63925
+  },
+  {
+   "id": 195,
+   "name": "A Dream of Khrysalis",
+   "area": "Radiance Reborn",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 525,
+   "xp": 59664
+  },
+  {
+   "id": 196,
+   "name": "Ray of Light",
+   "area": "Radiance Reborn",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 23245
+  },
+  {
+   "id": 197,
+   "name": "Take Me Down to Mantis City",
+   "area": "Radiance Reborn",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 15500
+  },
+  {
+   "id": 198,
+   "name": "Lost Light",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 199,
+   "name": "Swirling Leaf",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 770,
+   "xp": 79420
+  },
+  {
+   "id": 200,
+   "name": "Like Minds",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1200,
+   "xp": 123970
+  },
+  {
+   "id": 201,
+   "name": "Heard it Through the Leaf Vine",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 900,
+   "xp": 92980
+  },
+  {
+   "id": 202,
+   "name": "Shoulders of Giants",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 15500
+  },
+  {
+   "id": 203,
+   "name": "Postcard from the Edge",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 23250
+  },
+  {
+   "id": 204,
+   "name": "Can't Go Home Again",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 826,
+   "xp": 85420
+  },
+  {
+   "id": 205,
+   "name": "Sending a Message",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 23250
+  },
+  {
+   "id": 206,
+   "name": "Zed's Dead, Baby",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 207,
+   "name": "On the Outs",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7500
+  },
+  {
+   "id": 208,
+   "name": "Wild Hornet Chase",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 375,
+   "xp": 38750
+  },
+  {
+   "id": 209,
+   "name": "Tower of Pale Beauty",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 675,
+   "xp": 69735
+  },
+  {
+   "id": 210,
+   "name": "Zed's Place",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 23245
+  },
+  {
+   "id": 211,
+   "name": "Let's Step Inside",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 525,
+   "xp": 54240
+  },
+  {
+   "id": 212,
+   "name": "Locus of the Apocalypse",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 600,
+   "xp": 61990
+  },
+  {
+   "id": 213,
+   "name": "Two of Three",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 750,
+   "xp": 77490
+  },
+  {
+   "id": 214,
+   "name": "Calmer Heads",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 15500
+  },
+  {
+   "id": 215,
+   "name": "Garrison",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 525,
+   "xp": 54240
+  },
+  {
+   "id": 216,
+   "name": "Common People",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 525,
+   "xp": 54245
+  },
+  {
+   "id": 217,
+   "name": "The Eleventh Movement",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 695,
+   "xp": 71670
+  },
+  {
+   "id": 218,
+   "name": "Broken Fang",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1050,
+   "xp": 108480
+  },
+  {
+   "id": 219,
+   "name": "There Will Be Blood",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 15500
+  },
+  {
+   "id": 220,
+   "name": "Walking Flower",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 600,
+   "xp": 61985
+  },
+  {
+   "id": 221,
+   "name": "Charred Leaf",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 600,
+   "xp": 61985
+  },
+  {
+   "id": 222,
+   "name": "Beauty Revisited",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 223,
+   "name": "Black Roller",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 23245
+  },
+  {
+   "id": 224,
+   "name": "Right Here Right Now",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 225,
+   "name": "One More Campaign",
+   "area": "Sardonyx",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 15500
+  },
+  {
+   "id": 226,
+   "name": "Badlands",
+   "area": "Kondha Desert",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 227,
+   "name": "Free Pattern!",
+   "area": "Kondha Desert",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 600,
+   "xp": 61990
+  },
+  {
+   "id": 228,
+   "name": "A Kondha Tail",
+   "area": "Kondha Desert",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 600,
+   "xp": 61985
+  },
+  {
+   "id": 229,
+   "name": "No Country for Old Mice!",
+   "area": "Kondha Desert",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 30995
+  },
+  {
+   "id": 230,
+   "name": "Meet the Family",
+   "area": "Kondha Desert",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 23250
+  },
+  {
+   "id": 231,
+   "name": "Desert Fruit",
+   "area": "Kondha Desert",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 23245
+  },
+  {
+   "id": 232,
+   "name": "Joshua",
+   "area": "Kondha Desert",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 46490
+  },
+  {
+   "id": 233,
+   "name": "Jasper",
+   "area": "Kondha Desert",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 46490
+  },
+  {
+   "id": 234,
+   "name": "One Of Us",
+   "area": "Kondha Desert",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 23250
+  },
+  {
+   "id": 235,
+   "name": "Under Their Noses",
+   "area": "Kondha Desert",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 525,
+   "xp": 54240
+  },
+  {
+   "id": 236,
+   "name": "Shame About That",
+   "area": "Kondha Desert",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1125,
+   "xp": 116230
+  },
+  {
+   "id": 237,
+   "name": "Creeping Water",
+   "area": "Kondha Desert",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 525,
+   "xp": 54240
+  },
+  {
+   "id": 238,
+   "name": "Treebeards",
+   "area": "Kondha Desert",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 600,
+   "xp": 61985
+  },
+  {
+   "id": 239,
+   "name": "Valley of the Dark Sun",
+   "area": "Kondha Desert",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 15500
+  },
+  {
+   "id": 240,
+   "name": "Solar Power",
+   "area": "Solar Arc",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 15500
+  },
+  {
+   "id": 241,
+   "name": "Sun Storm",
+   "area": "Solar Arc",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 525,
+   "xp": 54240
+  },
+  {
+   "id": 242,
+   "name": "Life Giving",
+   "area": "Solar Arc",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 15500
+  },
+  {
+   "id": 243,
+   "name": "Sun Fire",
+   "area": "Solar Arc",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 525,
+   "xp": 54240
+  },
+  {
+   "id": 244,
+   "name": "Underworld Sun",
+   "area": "Solar Arc",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 15500
+  },
+  {
+   "id": 245,
+   "name": "Frozen Sun",
+   "area": "Solar Arc",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 525,
+   "xp": 54240
+  },
+  {
+   "id": 246,
+   "name": "The Eye of the Sun",
+   "area": "Solar Arc",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 15500
+  },
+  {
+   "id": 247,
+   "name": "Solar Justice",
+   "area": "Solar Arc",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 15500
+  },
+  {
+   "id": 248,
+   "name": "Sun's Shadow",
+   "area": "Solar Arc",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 15500
+  },
+  {
+   "id": 249,
+   "name": "Creatures of Shadows and Light",
+   "area": "Solar Arc",
+   "steps": [
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1165,
+   "xp": 120095
+  },
+  {
+   "id": 250,
+   "name": "Higher Learning",
+   "area": "Solar Arc",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 251,
+   "name": "Last Pillar",
+   "area": "Solar Arc",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 252,
+   "name": "Tri-Stat",
+   "area": "Solar Arc",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 7750
+  },
+  {
+   "id": 253,
+   "name": "Into the Lair",
+   "area": "The Hive",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 46490
+  },
+  {
+   "id": 254,
+   "name": "The Warp",
+   "area": "The Hive",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 450,
+   "xp": 46490
+  },
+  {
+   "id": 255,
+   "name": "Way of Gloom",
+   "area": "The Hive",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 46490
+  },
+  {
+   "id": 256,
+   "name": "Panopticon",
+   "area": "The Hive",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 525,
+   "xp": 54240
+  },
+  {
+   "id": 257,
+   "name": "One Bad Rat",
+   "area": "The Hive",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 770,
+   "xp": 79420
+  },
+  {
+   "id": 258,
+   "name": "Pit of Despair",
+   "area": "The Hive",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 900,
+   "xp": 92980
+  },
+  {
+   "id": 259,
+   "name": "Some Web",
+   "area": "The Hive",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 300,
+   "xp": 30995
+  },
+  {
+   "id": 260,
+   "name": "The Black Hole",
+   "area": "The Hive",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "instance": true,
+   "gold": 825,
+   "xp": 85230
+  },
+  {
+   "id": 261,
+   "name": "Some Web",
+   "area": "The Hive",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 30995
+  },
+  {
+   "id": 262,
+   "name": "Open Doors",
+   "area": "The Hive",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 675,
+   "xp": 69735
+  },
+  {
+   "id": 263,
+   "name": "Reclusive",
+   "area": "The Hive",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 620,
+   "xp": 63925
+  },
+  {
+   "id": 264,
+   "name": "The Weft",
+   "area": "The Hive",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "instance": false,
+   "gold": 600,
+   "xp": 61985
+  },
+  {
+   "id": 265,
+   "name": "Palace of Fangs",
+   "area": "The Hive",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 46490
+  },
+  {
+   "id": 266,
+   "name": "Shadow Smith",
+   "area": "The Hive",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 675,
+   "xp": 69735
+  },
+  {
+   "id": 267,
+   "name": "Night Orb",
+   "area": "The Hive",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 995,
+   "xp": 102665
+  },
+  {
+   "id": 268,
+   "name": "Price of the Blade",
+   "area": "The Hive",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 30995
+  },
+  {
+   "id": 269,
+   "name": "House of the Magi",
+   "area": "The Hive",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 525,
+   "xp": 54240
+  },
+  {
+   "id": 270,
+   "name": "Adepts of the Magi",
+   "area": "The Hive",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 525,
+   "xp": 54240
+  },
+  {
+   "id": 271,
+   "name": "Reflection of Shadow",
+   "area": "The Hive",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 525,
+   "xp": 54240
+  },
+  {
+   "id": 272,
+   "name": "Metastasis",
+   "area": "The Hive",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 23250
+  },
+  {
+   "id": 273,
+   "name": "Unweaving Shadow",
+   "area": "The Hive",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 46490
+  },
+  {
+   "id": 274,
+   "name": "Antivenin",
+   "area": "The Hive",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 23245
+  },
+  {
+   "id": 275,
+   "name": "Way of Night",
+   "area": "The Hive",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 525,
+   "xp": 54240
+  },
+  {
+   "id": 276,
+   "name": "Doom Tree",
+   "area": "Shadow Palace",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 770,
+   "xp": 79425
+  },
+  {
+   "id": 277,
+   "name": "Shadow Palace",
+   "area": "Shadow Palace",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 23245
+  },
+  {
+   "id": 278,
+   "name": "The Galleries",
+   "area": "Shadow Palace",
+   "steps": [
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "instance": true,
+   "gold": 2405,
+   "xp": 247940
+  },
+  {
+   "id": 279,
+   "name": "Final Challenge",
+   "area": "Shadow Palace",
+   "steps": [
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 545,
+   "xp": 56175
+  },
+  {
+   "id": 280,
+   "name": "Light and Shadow",
+   "area": "Sardonyx / Bastion / The Commons",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 600,
+   "xp": 61990
+  }
+ ]
+}

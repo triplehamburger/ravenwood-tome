@@ -1,0 +1,671 @@
+{
+ "worldSlug": "selenopolis",
+ "worldName": null,
+ "source": "https://spiraltracker.com/selenopolis (web.archive.org snapshot, retrieved 2026-12-11)",
+ "quests": [
+  {
+   "id": 1,
+   "name": "Arcanum101",
+   "area": "The Arcanum",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 55,
+   "xp": null
+  },
+  {
+   "id": 2,
+   "name": "Dark Gripe Of The Moon",
+   "area": "Selenopolis \u00e2\u0080\u0093 Krokotopia",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 80,
+   "xp": null
+  },
+  {
+   "id": 3,
+   "name": "Save Ceren & Istar",
+   "area": "Garden of Khonsu",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 20,
+   "xp": null
+  },
+  {
+   "id": 4,
+   "name": "Tick, Tick, Lune",
+   "area": "Vivarium",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": null
+  },
+  {
+   "id": 5,
+   "name": "Need For Seeds",
+   "area": "Vivarium",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "gold": 95,
+   "xp": null
+  },
+  {
+   "id": 6,
+   "name": "Come on Chameleons!",
+   "area": "Vivarium",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "collect"
+    }
+   ],
+   "gold": 105,
+   "xp": null
+  },
+  {
+   "id": 7,
+   "name": "Tut-Tut, Now",
+   "area": "Vivarium",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 95,
+   "xp": null
+  },
+  {
+   "id": 8,
+   "name": "The Mean Tree",
+   "area": "Vivarium",
+   "steps": [
+    {
+     "type": "cheat"
+    }
+   ],
+   "gold": 75,
+   "xp": null
+  },
+  {
+   "id": 9,
+   "name": "Life From Death",
+   "area": "Vivarium",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "gold": 135,
+   "xp": null
+  },
+  {
+   "id": 10,
+   "name": "Nightchant and the Moon",
+   "area": "Garden of Khonsu",
+   "steps": [
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": null
+  },
+  {
+   "id": 11,
+   "name": "Save Ozzy, Pork & Quartermane",
+   "area": "Tomb of the Forgotten",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 20,
+   "xp": null
+  },
+  {
+   "id": 12,
+   "name": "Chamele-off!",
+   "area": "Tomb of the Forgotten",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 35,
+   "xp": null
+  },
+  {
+   "id": 13,
+   "name": "Are You My Mummy?",
+   "area": "Tomb of the Forgotten",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 60,
+   "xp": null
+  },
+  {
+   "id": 14,
+   "name": "The Ghost Eaters",
+   "area": "Tomb of the Forgotten",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": null
+  },
+  {
+   "id": 15,
+   "name": "Prophet Motive",
+   "area": "Tomb of the Forgotten",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 35,
+   "xp": null
+  },
+  {
+   "id": 16,
+   "name": "You and Mimas",
+   "area": "Tomb of the Forgotten",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": null
+  },
+  {
+   "id": 17,
+   "name": "Stuck On Khonsu",
+   "area": "Tomb of the Forgotten",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 60,
+   "xp": null
+  },
+  {
+   "id": 18,
+   "name": "Light and Night Fight",
+   "area": "Tomb of the Forgotten (Krokotopia)",
+   "steps": [
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 95,
+   "xp": null
+  },
+  {
+   "id": 19,
+   "name": "Friends Like These",
+   "area": "Tomb of the Forgotten (Krokotopia)",
+   "steps": [
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 60,
+   "xp": null
+  },
+  {
+   "id": 20,
+   "name": "Puzzles & Pathways",
+   "area": "Tomb of the Forgotten",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 85,
+   "xp": null
+  },
+  {
+   "id": 21,
+   "name": "Wherever Yous Are",
+   "area": "Tomb of the Forgotten",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 60,
+   "xp": null
+  },
+  {
+   "id": 22,
+   "name": "This Anubites",
+   "area": "Tomb of the Forgotten",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 35,
+   "xp": null
+  },
+  {
+   "id": 23,
+   "name": "Behold His Works and Despair",
+   "area": "Tomb of the Forgotten (Krokotopia)",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": null
+  },
+  {
+   "id": 24,
+   "name": "Save Ivan & Dyvim",
+   "area": "Selenopolis",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 20,
+   "xp": null
+  },
+  {
+   "id": 25,
+   "name": "A Tale of Two Captives",
+   "area": "Marketplace of Ideas",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false
+  },
+  {
+   "id": 26,
+   "name": "Et Tu, Khonsu?",
+   "area": "Marketplace of Ideas",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true
+  },
+  {
+   "id": 27,
+   "name": "Tawarest in Peace",
+   "area": "Marketplace of Ideas",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 165,
+   "xp": null
+  },
+  {
+   "id": 28,
+   "name": "Thothic Horror",
+   "area": "Marketplace of Ideas",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 115,
+   "xp": null
+  },
+  {
+   "id": 29,
+   "name": "Anubis, Anu-That",
+   "area": "Marketplace of Ideas",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 60,
+   "xp": null
+  },
+  {
+   "id": 30,
+   "name": "Ra Is War",
+   "area": "Marketplace of Ideas",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": null
+  },
+  {
+   "id": 31,
+   "name": "The Final Act",
+   "area": "Marketplace of Ideas",
+   "steps": [
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 65,
+   "xp": null
+  },
+  {
+   "id": 32,
+   "name": "Weremander By Night",
+   "area": "Selenopolis",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 50,
+   "xp": null
+  },
+  {
+   "id": 33,
+   "name": "From Moon to the Earth",
+   "area": "Selenopolis",
+   "steps": [
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 65,
+   "xp": null
+  }
+ ]
+}

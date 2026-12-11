@@ -1,0 +1,1834 @@
+{
+ "worldSlug": "dragonspyre",
+ "worldName": null,
+ "source": "https://spiraltracker.com/dragonspyre (web.archive.org snapshot, retrieved 2026-12-11)",
+ "quests": [
+  {
+   "id": 1,
+   "name": "Bad Blood",
+   "area": "Wizard City",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 3000
+  },
+  {
+   "id": 2,
+   "name": "Crystal-Matic",
+   "area": "Wizard City",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 103,
+   "xp": 655
+  },
+  {
+   "id": 3,
+   "name": "Holger's Crystals",
+   "area": "Wizard City",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 103,
+   "xp": 655
+  },
+  {
+   "id": 4,
+   "name": "Stone Tower Pilot",
+   "area": "The Tower Archives",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 655
+  },
+  {
+   "id": 5,
+   "name": "The Crystal Towers",
+   "area": "The Tower Archives",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 1650
+  },
+  {
+   "id": 6,
+   "name": "The Towering Crystal",
+   "area": "The Tower Archives",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 655
+  },
+  {
+   "id": 7,
+   "name": "Friend of My Friend",
+   "area": "The Tower Archives",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 1650
+  },
+  {
+   "id": 8,
+   "name": "Key to Trust",
+   "area": "The Tower Archives",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 103,
+   "xp": 655
+  },
+  {
+   "id": 9,
+   "name": "Wizard and Crystal",
+   "area": "The Tower Archives",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 103,
+   "xp": 2065
+  },
+  {
+   "id": 10,
+   "name": "The Last Key",
+   "area": "The Tower Archives",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 655
+  },
+  {
+   "id": 11,
+   "name": "The Dragon's Claw",
+   "area": "The Tower Archives",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 103,
+   "xp": 655
+  },
+  {
+   "id": 12,
+   "name": "Portal Combat",
+   "area": "The Tower Archives",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 2065
+  },
+  {
+   "id": 13,
+   "name": "Warkeeper",
+   "area": "Plaza of Conquests",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 330
+  },
+  {
+   "id": 14,
+   "name": "General Recommendation",
+   "area": "Plaza of Conquests",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 330
+  },
+  {
+   "id": 15,
+   "name": "Battle On",
+   "area": "Plaza of Conquests",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 103,
+   "xp": 2180
+  },
+  {
+   "id": 16,
+   "name": "Blood From a Stone",
+   "area": "Plaza of Conquests",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 206,
+   "xp": 2065
+  },
+  {
+   "id": 17,
+   "name": "Recommend This",
+   "area": "Plaza of Conquests",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 103,
+   "xp": 330
+  },
+  {
+   "id": 18,
+   "name": "The Art of War",
+   "area": "Plaza of Conquests",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": null,
+   "xp": 695
+  },
+  {
+   "id": 19,
+   "name": "Stone Soup",
+   "area": "Plaza of Conquests",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 2065
+  },
+  {
+   "id": 20,
+   "name": "Application Procedures",
+   "area": "Plaza of Conquests",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 330
+  },
+  {
+   "id": 21,
+   "name": "The Best Defense",
+   "area": "Plaza of Conquests",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 206,
+   "xp": 2180
+  },
+  {
+   "id": 22,
+   "name": "No Weaklings Allowed",
+   "area": "Plaza of Conquests",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 206,
+   "xp": 695
+  },
+  {
+   "id": 23,
+   "name": "Fighting With Dishonor",
+   "area": "Plaza of Conquests",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 103,
+   "xp": 330
+  },
+  {
+   "id": 24,
+   "name": "Trapper Keeper",
+   "area": "Plaza of Conquests",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 2180
+  },
+  {
+   "id": 25,
+   "name": "Foe of Foes",
+   "area": "Plaza of Conquests",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 695
+  },
+  {
+   "id": 26,
+   "name": "Going Portal",
+   "area": "Plaza of Conquests",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 330
+  },
+  {
+   "id": 27,
+   "name": "Don't Fall In",
+   "area": "The Grand Chasm",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 103,
+   "xp": 330
+  },
+  {
+   "id": 28,
+   "name": "The Paper Chase",
+   "area": "The Grand Chasm",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 360
+  },
+  {
+   "id": 29,
+   "name": "So Little Time",
+   "area": "The Grand Chasm",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 108,
+   "xp": 715
+  },
+  {
+   "id": 30,
+   "name": "Crystal Crawlies",
+   "area": "The Grand Chasm",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 1785
+  },
+  {
+   "id": 31,
+   "name": "Charged Up",
+   "area": "The Grand Chasm",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 108,
+   "xp": 360
+  },
+  {
+   "id": 32,
+   "name": "Just Charge It",
+   "area": "The Grand Chasm",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": null,
+   "xp": 715
+  },
+  {
+   "id": 33,
+   "name": "The Time Is Right",
+   "area": "The Grand Chasm",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 216,
+   "xp": 2230
+  },
+  {
+   "id": 34,
+   "name": "Forward\u00e2\u0080\u00a6 Into History!",
+   "area": "The Grand Chasm",
+   "steps": [
+    {
+     "type": "interact"
+    }
+   ],
+   "gold": 108,
+   "xp": 2230
+  },
+  {
+   "id": 35,
+   "name": "Back to the Beginning",
+   "area": "The Grand Chasm",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 108,
+   "xp": 715
+  },
+  {
+   "id": 36,
+   "name": "The Vault of Fire",
+   "area": "The Grand Chasm",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": null,
+   "xp": 2230
+  },
+  {
+   "id": 37,
+   "name": "One Good Deed",
+   "area": "The Grand Chasm",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 2230
+  },
+  {
+   "id": 38,
+   "name": "Stone Free",
+   "area": "The Grand Chasm",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 2230
+  },
+  {
+   "id": 39,
+   "name": "Attune Town",
+   "area": "The Grand Chasm",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 103,
+   "xp": 695
+  },
+  {
+   "id": 40,
+   "name": "Portal Decay",
+   "area": "The Drake Hatchery",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 2180
+  },
+  {
+   "id": 41,
+   "name": "The Glamorous Life",
+   "area": "The Drake Hatchery",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": null,
+   "xp": 2180
+  },
+  {
+   "id": 42,
+   "name": "Control Ring",
+   "area": "The Drake Hatchery",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 755
+  },
+  {
+   "id": 43,
+   "name": "Welcome to the Academy",
+   "area": "The Drake Hatchery",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 390
+  },
+  {
+   "id": 44,
+   "name": "Textbook Example",
+   "area": "The Drake Hatchery",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 1875
+  },
+  {
+   "id": 45,
+   "name": "Et Tu, Statue",
+   "area": "The Drake Hatchery",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 118,
+   "xp": 755
+  },
+  {
+   "id": 46,
+   "name": "Enter the Dragon Rider",
+   "area": "The Drake Hatchery",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 375
+  },
+  {
+   "id": 47,
+   "name": "The Drakester",
+   "area": "The Drake Hatchery",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 755
+  },
+  {
+   "id": 48,
+   "name": "The Good Old Days",
+   "area": "The Drake Hatchery",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 375
+  },
+  {
+   "id": 49,
+   "name": "Rein It In",
+   "area": "The Drake Hatchery",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 2345
+  },
+  {
+   "id": 50,
+   "name": "Rein Check",
+   "area": "The Drake Hatchery",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 118,
+   "xp": 755
+  },
+  {
+   "id": 51,
+   "name": "Feels So Good",
+   "area": "The Drake Hatchery",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 2345
+  },
+  {
+   "id": 52,
+   "name": "Passing Out",
+   "area": "The Crucible",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 236,
+   "xp": 2345
+  },
+  {
+   "id": 53,
+   "name": "A Strenuous Course",
+   "area": "The Crucible",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 415
+  },
+  {
+   "id": 54,
+   "name": "Back in Session",
+   "area": "The Crucible",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 1970
+  },
+  {
+   "id": 55,
+   "name": "A Brief History",
+   "area": "The Crucible",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 790
+  },
+  {
+   "id": 56,
+   "name": "Justice Hurts",
+   "area": "The Crucible",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 240,
+   "xp": 2460
+  },
+  {
+   "id": 57,
+   "name": "You Call This Easy?",
+   "area": "The Crucible",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 120,
+   "xp": 2460
+  },
+  {
+   "id": 58,
+   "name": "Judge Not",
+   "area": "The Crucible",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 2460
+  },
+  {
+   "id": 59,
+   "name": "It's an Honor",
+   "area": "The Crucible",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 240,
+   "xp": 2460
+  },
+  {
+   "id": 60,
+   "name": "Feeling Defensive?",
+   "area": "The Crucible",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 2460
+  },
+  {
+   "id": 61,
+   "name": "Pick Up the Spare",
+   "area": "The Crucible",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 240,
+   "xp": 2460
+  },
+  {
+   "id": 62,
+   "name": "Obsidian in Crystal",
+   "area": "The Crucible",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 240,
+   "xp": 2460
+  },
+  {
+   "id": 63,
+   "name": "The Last Lesson",
+   "area": "The Crucible",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 2460
+  },
+  {
+   "id": 64,
+   "name": "Acceptance at Last",
+   "area": "The Crucible",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 240,
+   "xp": 2460
+  },
+  {
+   "id": 65,
+   "name": "Bridge to Over There",
+   "area": "The Labyrinth",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": null,
+   "xp": 830
+  },
+  {
+   "id": 66,
+   "name": "Jail Break",
+   "area": "The Labyrinth",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": null,
+   "xp": 2580
+  },
+  {
+   "id": 67,
+   "name": "The Den of the Dean",
+   "area": "The Labyrinth",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 250,
+   "xp": 2580
+  },
+  {
+   "id": 68,
+   "name": "Cloak and Danger",
+   "area": "The Labyrinth",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 125,
+   "xp": 2580
+  },
+  {
+   "id": 69,
+   "name": "Staff Direction",
+   "area": "The Labyrinth",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": null,
+   "xp": 2580
+  },
+  {
+   "id": 70,
+   "name": "The Lesser Evil",
+   "area": "The Labyrinth",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": null,
+   "xp": 2580
+  },
+  {
+   "id": 71,
+   "name": "Stay for Detention",
+   "area": "The Labyrinth",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": null,
+   "xp": 2460
+  },
+  {
+   "id": 72,
+   "name": "Fire Shield",
+   "area": "Dragonspyre Academy",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 240,
+   "xp": 2460
+  },
+  {
+   "id": 73,
+   "name": "Win or Go Home",
+   "area": "Dragonspyre Academy",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 128,
+   "xp": 2785
+  },
+  {
+   "id": 74,
+   "name": "Wizard Tours",
+   "area": "Dragonspyre Academy",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 2620
+  },
+  {
+   "id": 75,
+   "name": "Headless Rider",
+   "area": "Crystal Grove",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 125,
+   "xp": 840
+  },
+  {
+   "id": 76,
+   "name": "Quest for Perfection",
+   "area": "Crystal Grove",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 125,
+   "xp": 840
+  },
+  {
+   "id": 77,
+   "name": "Root of the Problem",
+   "area": "Crystal Grove",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": null,
+   "xp": 840
+  },
+  {
+   "id": 78,
+   "name": "Cutter's Way",
+   "area": "Crystal Grove",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 250,
+   "xp": 2620
+  },
+  {
+   "id": 79,
+   "name": "Room to Breathe",
+   "area": "Crystal Grove",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 125,
+   "xp": 2095
+  },
+  {
+   "id": 80,
+   "name": "A Quiet Place to Work",
+   "area": "Crystal Grove",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 2620
+  },
+  {
+   "id": 81,
+   "name": "Sit and Spin",
+   "area": "Crystal Grove",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 2095
+  },
+  {
+   "id": 82,
+   "name": "Tools of the Trade",
+   "area": "The Crystal Grove",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 125,
+   "xp": 840
+  },
+  {
+   "id": 83,
+   "name": "Table Where?",
+   "area": "Crystal Grove",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 2620
+  },
+  {
+   "id": 84,
+   "name": "Staff Assembly",
+   "area": "Crystal Grove",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 250,
+   "xp": 2620
+  },
+  {
+   "id": 85,
+   "name": "Forged in Fire",
+   "area": "Crystal Grove",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 128,
+   "xp": 2785
+  },
+  {
+   "id": 86,
+   "name": "Earn Your Wings",
+   "area": "The Drake Hatchery",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 450
+  },
+  {
+   "id": 87,
+   "name": "Mother of Fire",
+   "area": "The Drake Hatchery",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 450
+  },
+  {
+   "id": 88,
+   "name": "Don't Count Your Eggs\u00e2\u0080\u00a6",
+   "area": "The Drake Hatchery",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": null,
+   "xp": 2345
+  },
+  {
+   "id": 89,
+   "name": "Over Easy",
+   "area": "The Drake Hatchery",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 118,
+   "xp": 755
+  },
+  {
+   "id": 90,
+   "name": "Hammer Time",
+   "area": "The Drake Hatchery",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 118,
+   "xp": 1875
+  },
+  {
+   "id": 91,
+   "name": "Break an Egg",
+   "area": "The Drake Hatchery",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 2345
+  },
+  {
+   "id": 92,
+   "name": "Words of Wisdom",
+   "area": "The Drake Hatchery",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 118,
+   "xp": 375
+  },
+  {
+   "id": 93,
+   "name": "Fly Free",
+   "area": "The Forum",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 755
+  },
+  {
+   "id": 94,
+   "name": "Hit the Books",
+   "area": "The Forum",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 890
+  },
+  {
+   "id": 95,
+   "name": "Read the Manual",
+   "area": "The Forum",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 128,
+   "xp": 890
+  },
+  {
+   "id": 96,
+   "name": "Training Wings",
+   "area": "The Forum",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 128,
+   "xp": 890
+  },
+  {
+   "id": 97,
+   "name": "Overdue Fees",
+   "area": "The Forum",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 128,
+   "xp": 2785
+  },
+  {
+   "id": 98,
+   "name": "Third Time is the Charm",
+   "area": "The Forum",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 890
+  },
+  {
+   "id": 99,
+   "name": "Fuel and Flame",
+   "area": "The Forum",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 2230
+  },
+  {
+   "id": 100,
+   "name": "Forging the Fire",
+   "area": "The Forum",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 128,
+   "xp": 890
+  },
+  {
+   "id": 101,
+   "name": "Repo Mage",
+   "area": "The Forum",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 128,
+   "xp": 2230
+  },
+  {
+   "id": 102,
+   "name": "Ancient Dragon Secret",
+   "area": "The Forum",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 890
+  },
+  {
+   "id": 103,
+   "name": "He Who Smelt It",
+   "area": "The Forum",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 128,
+   "xp": 890
+  },
+  {
+   "id": 104,
+   "name": "Scales of the Dragon",
+   "area": "The Forum",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 128,
+   "xp": 2785
+  },
+  {
+   "id": 105,
+   "name": "Armor for Baby",
+   "area": "The Forum",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 2785
+  },
+  {
+   "id": 106,
+   "name": "The Last Dragon Rider",
+   "area": "The Forum",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 128,
+   "xp": 450
+  },
+  {
+   "id": 107,
+   "name": "The Final Countdown",
+   "area": "The Forum",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": null,
+   "xp": 2785
+  }
+ ]
+}

@@ -1,0 +1,2456 @@
+{
+ "worldSlug": "zafaria",
+ "worldName": null,
+ "source": "https://spiraltracker.com/zafaria (web.archive.org snapshot, retrieved 2026-12-11)",
+ "quests": [
+  {
+   "id": 1,
+   "name": "Dire News From Abroad",
+   "area": "The Commons",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 40,
+   "xp": 1005
+  },
+  {
+   "id": 2,
+   "name": "Natural Born Pyromancer",
+   "area": "Baobab Crossroads",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 40,
+   "xp": 1005
+  },
+  {
+   "id": 3,
+   "name": "Missing Class",
+   "area": "Baobab Crossroads",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 80,
+   "xp": 2010
+  },
+  {
+   "id": 4,
+   "name": "Jambo Means Hello",
+   "area": "Baobab Crossroads",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 40,
+   "xp": 1005
+  },
+  {
+   "id": 5,
+   "name": "Lion Around",
+   "area": "Baobab Crossroads",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 40,
+   "xp": 1005
+  },
+  {
+   "id": 6,
+   "name": "Going to Market",
+   "area": "Baobab Crossroads",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 230,
+   "xp": 6040
+  },
+  {
+   "id": 7,
+   "name": "No Bother",
+   "area": "Baobab Crossroads",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 40,
+   "xp": 1005
+  },
+  {
+   "id": 8,
+   "name": "Restricted Access",
+   "area": "Baobab Crossroads",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 40,
+   "xp": 1005
+  },
+  {
+   "id": 9,
+   "name": "Meet the Elephants",
+   "area": "Baobab Crown",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 40,
+   "xp": 1005
+  },
+  {
+   "id": 10,
+   "name": "I Intend to Have Other Plans",
+   "area": "Baobab Crown",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 40,
+   "xp": 1005
+  },
+  {
+   "id": 11,
+   "name": "Lost Your Way",
+   "area": "Baobab Crown",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 360,
+   "xp": 9310
+  },
+  {
+   "id": 12,
+   "name": "Night Running",
+   "area": "Baobab Crown",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 40,
+   "xp": 1005
+  },
+  {
+   "id": 13,
+   "name": "Lion Taming",
+   "area": "Baobab Crown",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 230,
+   "xp": 6040
+  },
+  {
+   "id": 14,
+   "name": "Wasn't He Just There?",
+   "area": "Baobab Crown",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 40,
+   "xp": 1005
+  },
+  {
+   "id": 15,
+   "name": "Outlaws in the Market",
+   "area": "Baobab Crown",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 430,
+   "xp": 11080
+  },
+  {
+   "id": 16,
+   "name": "Permission Granted",
+   "area": "Baobab Crown",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 40,
+   "xp": 1005
+  },
+  {
+   "id": 17,
+   "name": "Into the Lion\u00e2\u0080\u0099s Jaws",
+   "area": "Baobab Crown",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 40,
+   "xp": 1005
+  },
+  {
+   "id": 18,
+   "name": "In The Grass",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 40,
+   "xp": 1005
+  },
+  {
+   "id": 19,
+   "name": "Master of Disaster",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 2130
+  },
+  {
+   "id": 20,
+   "name": "Show of Strength",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 230,
+   "xp": 6400
+  },
+  {
+   "id": 21,
+   "name": "All\u00e2\u0080\u0099s Well",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 5340
+  },
+  {
+   "id": 22,
+   "name": "Open Cages",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 4270
+  },
+  {
+   "id": 23,
+   "name": "Wild Lion Chase",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 40,
+   "xp": 1070
+  },
+  {
+   "id": 24,
+   "name": "Dangerous Attraction",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 230,
+   "xp": 6400
+  },
+  {
+   "id": 25,
+   "name": "Living with Lions",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 230,
+   "xp": 6400
+  },
+  {
+   "id": 26,
+   "name": "Biltong",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 230,
+   "xp": 6400
+  },
+  {
+   "id": 27,
+   "name": "Walk on the Wild Side",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 40,
+   "xp": 1065
+  },
+  {
+   "id": 28,
+   "name": "Plight of the Lions",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 40,
+   "xp": 1065
+  },
+  {
+   "id": 29,
+   "name": "Picket Fences",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 5340
+  },
+  {
+   "id": 30,
+   "name": "In the Cold Distance",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 110,
+   "xp": 3200
+  },
+  {
+   "id": 31,
+   "name": "Fight to Survive",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 230,
+   "xp": 6400
+  },
+  {
+   "id": 32,
+   "name": "Narley Dude",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 2130
+  },
+  {
+   "id": 33,
+   "name": "Does Your Garden Grow",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 110,
+   "xp": 3200
+  },
+  {
+   "id": 34,
+   "name": "My Work Is Done",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 40,
+   "xp": 1065
+  },
+  {
+   "id": 35,
+   "name": "Rock of Ages",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 40,
+   "xp": 1065
+  },
+  {
+   "id": 36,
+   "name": "Poisoned Well",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 230,
+   "xp": 6400
+  },
+  {
+   "id": 37,
+   "name": "Meddling Wizards",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 370,
+   "xp": 8800
+  },
+  {
+   "id": 38,
+   "name": "Fruit of Life",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 5040
+  },
+  {
+   "id": 39,
+   "name": "Lioness Sleeps Tonight",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 520,
+   "xp": 14340
+  },
+  {
+   "id": 40,
+   "name": "Heal Me",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 40,
+   "xp": 1065
+  },
+  {
+   "id": 41,
+   "name": "Book of Babalawo",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 4024
+  },
+  {
+   "id": 42,
+   "name": "Local Treasures",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 290,
+   "xp": 5330
+  },
+  {
+   "id": 43,
+   "name": "Off the Boil",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 5335
+  },
+  {
+   "id": 44,
+   "name": "Beat of a Different Drum",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 190,
+   "xp": 5340
+  },
+  {
+   "id": 45,
+   "name": "Drum Kit",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 240,
+   "xp": 6790
+  },
+  {
+   "id": 46,
+   "name": "Drum Queen",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 40,
+   "xp": 1130
+  },
+  {
+   "id": 47,
+   "name": "Top of the Rock",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 200,
+   "xp": 6780
+  },
+  {
+   "id": 48,
+   "name": "Pride in the Name",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "instance": true,
+   "gold": 850,
+   "xp": 24025
+  },
+  {
+   "id": 49,
+   "name": "Out of the Sun",
+   "area": "Savannah",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 2260
+  },
+  {
+   "id": 50,
+   "name": "Coming to Zamunda",
+   "area": "Zamunda Outskirts",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 2260
+  },
+  {
+   "id": 51,
+   "name": "The Road to Zamunda",
+   "area": "Zamunda Outskirts",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 2260
+  },
+  {
+   "id": 52,
+   "name": "Chaos Rains",
+   "area": "Zamunda Outskirts",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 280,
+   "xp": 10800
+  },
+  {
+   "id": 53,
+   "name": "Tower Defense",
+   "area": "Zamunda Outskirts",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 340,
+   "xp": 9600
+  },
+  {
+   "id": 54,
+   "name": "Through the Zorse Gates",
+   "area": "Zamunda Outskirts",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 80,
+   "xp": 2400
+  },
+  {
+   "id": 55,
+   "name": "Back Into the Fray",
+   "area": "Zamunda Outskirts",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 640,
+   "xp": 9600
+  },
+  {
+   "id": 56,
+   "name": "Muster the Troops",
+   "area": "Zamunda Outskirts",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 580,
+   "xp": 10800
+  },
+  {
+   "id": 57,
+   "name": "The King\u00e2\u0080\u0099s Shadow",
+   "area": "Zamunda",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 1200
+  },
+  {
+   "id": 58,
+   "name": "Don\u00e2\u0080\u0099t Impress Me Much",
+   "area": "Zamunda",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 250,
+   "xp": 7200
+  },
+  {
+   "id": 59,
+   "name": "Prisoner of Zamunda",
+   "area": "Zamunda",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 390,
+   "xp": 10800
+  },
+  {
+   "id": 60,
+   "name": "Helter Skelter",
+   "area": "Zamunda",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 270,
+   "xp": 7200
+  },
+  {
+   "id": 61,
+   "name": "Burning Tower",
+   "area": "Zamunda",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 300,
+   "xp": 8400
+  },
+  {
+   "id": 62,
+   "name": "Master of the River",
+   "area": "Zamunda",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 250,
+   "xp": 7200
+  },
+  {
+   "id": 63,
+   "name": "Water Beats Fire",
+   "area": "Zamunda",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 330,
+   "xp": 9600
+  },
+  {
+   "id": 64,
+   "name": "Back on the Trail",
+   "area": "Zamunda",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 170,
+   "xp": 4800
+  },
+  {
+   "id": 65,
+   "name": "Snake in the Grass",
+   "area": "Zamunda",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 1200
+  },
+  {
+   "id": 66,
+   "name": "Shadow of a King",
+   "area": "Zamunda",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 170,
+   "xp": 5010
+  },
+  {
+   "id": 67,
+   "name": "Wild Zorses",
+   "area": "Zamunda",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 260,
+   "xp": 7630
+  },
+  {
+   "id": 68,
+   "name": "The Snake\u00e2\u0080\u0099s Footprints",
+   "area": "Zamunda",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 490,
+   "xp": 14300
+  },
+  {
+   "id": 69,
+   "name": "Tomb Soldiers",
+   "area": "Zamunda",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 170,
+   "xp": 5080
+  },
+  {
+   "id": 70,
+   "name": "Into the Zebra Tomb",
+   "area": "Zamunda",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 390,
+   "xp": 11440
+  },
+  {
+   "id": 71,
+   "name": "Tomb of the Zebra Kings",
+   "area": "Zamunda",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "gold": 930,
+   "xp": 25740
+  },
+  {
+   "id": 72,
+   "name": "Lust for Life",
+   "area": "Zamunda",
+   "steps": [
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 930,
+   "xp": 25740
+  },
+  {
+   "id": 73,
+   "name": "Long Winded Warrior",
+   "area": "Zamunda",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 1270
+  },
+  {
+   "id": 74,
+   "name": "Letter for the Queen",
+   "area": "Zamunda",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 1270
+  },
+  {
+   "id": 75,
+   "name": "Savannah Run",
+   "area": "Zamunda",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 40,
+   "xp": 1065
+  },
+  {
+   "id": 76,
+   "name": "Lawn Ornament",
+   "area": "Zamunda",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 70,
+   "xp": 2260
+  },
+  {
+   "id": 77,
+   "name": "Give It Away Now",
+   "area": "Zamunda",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 120,
+   "xp": 3390
+  },
+  {
+   "id": 78,
+   "name": "Still Broke",
+   "area": "Zamunda",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 4265
+  },
+  {
+   "id": 79,
+   "name": "Drum Run",
+   "area": "Stone Town",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 80,
+   "xp": 2400
+  },
+  {
+   "id": 80,
+   "name": "On the Docks",
+   "area": "Stone Town",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 1345
+  },
+  {
+   "id": 81,
+   "name": "Sharp as a Tusk",
+   "area": "Stone Town",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 260,
+   "xp": 8080
+  },
+  {
+   "id": 82,
+   "name": "Missing Stripes",
+   "area": "Stone Town",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 1345
+  },
+  {
+   "id": 83,
+   "name": "The Silver Queen",
+   "area": "Stone Town",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 1345
+  },
+  {
+   "id": 84,
+   "name": "Elephant March",
+   "area": "Stone Town",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 80,
+   "xp": 2690
+  },
+  {
+   "id": 85,
+   "name": "Orders from the Queen",
+   "area": "Stone Town",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 260,
+   "xp": 8080
+  },
+  {
+   "id": 86,
+   "name": "My Pen",
+   "area": "Stone Town",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 260,
+   "xp": 8080
+  },
+  {
+   "id": 87,
+   "name": "All Access Pass",
+   "area": "Stone Town",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 80,
+   "xp": 2690
+  },
+  {
+   "id": 88,
+   "name": "Class Is Very Entertaining",
+   "area": "Stone Town",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 1345
+  },
+  {
+   "id": 89,
+   "name": "Quiet Riot",
+   "area": "Stone Town",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 1345
+  },
+  {
+   "id": 90,
+   "name": "Calm Like a Bomb",
+   "area": "Stone Town",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 260,
+   "xp": 8080
+  },
+  {
+   "id": 91,
+   "name": "Bulls on Parade",
+   "area": "Stone Town",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 260,
+   "xp": 8080
+  },
+  {
+   "id": 92,
+   "name": "Know Your Enemy",
+   "area": "Stone Town",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 180,
+   "xp": 5380
+  },
+  {
+   "id": 93,
+   "name": "Across the Spiral",
+   "area": "Stone Town",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 260,
+   "xp": 8080
+  },
+  {
+   "id": 94,
+   "name": "Welcome to the Jungle",
+   "area": "Stone Town",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 1345
+  },
+  {
+   "id": 95,
+   "name": "River Rapids",
+   "area": "Stone Town",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 1345
+  },
+  {
+   "id": 96,
+   "name": "The Cat Who Could",
+   "area": "Stone Town",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 260,
+   "xp": 8080
+  },
+  {
+   "id": 97,
+   "name": "Down the Crazy River",
+   "area": "Stone Town",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 260,
+   "xp": 8080
+  },
+  {
+   "id": 98,
+   "name": "Fastest Hunk of Junk",
+   "area": "Waterfront",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 120,
+   "xp": 4040
+  },
+  {
+   "id": 99,
+   "name": "Trail of the Trickster",
+   "area": "Waterfront",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 260,
+   "xp": 8080
+  },
+  {
+   "id": 100,
+   "name": "Under the Big Tent",
+   "area": "Waterfront",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 580,
+   "xp": 13800
+  },
+  {
+   "id": 101,
+   "name": "Barge Right In",
+   "area": "Waterfront",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 400,
+   "xp": 12120
+  },
+  {
+   "id": 102,
+   "name": "Down By The River",
+   "area": "Waterfront",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 1345
+  },
+  {
+   "id": 103,
+   "name": "Morning Report",
+   "area": "Waterfront",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 80,
+   "xp": 2690
+  },
+  {
+   "id": 104,
+   "name": "Arrest That Man",
+   "area": "Waterfront",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 45,
+   "xp": 1345
+  },
+  {
+   "id": 105,
+   "name": "Catching Shadows",
+   "area": "Waterfront",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 1345
+  },
+  {
+   "id": 106,
+   "name": "Mission Impossible",
+   "area": "Waterfront",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 260,
+   "xp": 8080
+  },
+  {
+   "id": 107,
+   "name": "Do I Look Fat In This?",
+   "area": "Waterfront",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 350,
+   "xp": 5380
+  },
+  {
+   "id": 108,
+   "name": "The Black Palace",
+   "area": "Waterfront",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1370,
+   "xp": 41420
+  },
+  {
+   "id": 109,
+   "name": "Do I Look Fat In This?",
+   "area": "Waterfront",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 350,
+   "xp": 5380
+  },
+  {
+   "id": 110,
+   "name": "Let Him Free",
+   "area": "Waterfront",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 120,
+   "xp": 4040
+  },
+  {
+   "id": 111,
+   "name": "Hannibal\u00e2\u0080\u0099s Queen",
+   "area": "Waterfront",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 1345
+  },
+  {
+   "id": 112,
+   "name": "You Can Jive",
+   "area": "Waterfront",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": false,
+   "gold": 45,
+   "xp": 1345
+  },
+  {
+   "id": 113,
+   "name": "Dancing Queen",
+   "area": "Drum Jungle",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 120,
+   "xp": 4040
+  },
+  {
+   "id": 114,
+   "name": "Lost in the Jungle",
+   "area": "Drum Jungle",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 80,
+   "xp": 2690
+  },
+  {
+   "id": 115,
+   "name": "Smoke Signals",
+   "area": "Drum Jungle",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 260,
+   "xp": 8080
+  },
+  {
+   "id": 116,
+   "name": "Escape From the Apes",
+   "area": "Drum Jungle",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 360,
+   "xp": 11110
+  },
+  {
+   "id": 117,
+   "name": "Tragedy of the Apes",
+   "area": "Drum Jungle",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 80,
+   "xp": 2690
+  },
+  {
+   "id": 118,
+   "name": "Fall From Grace",
+   "area": "Drum Jungle",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 260,
+   "xp": 8080
+  },
+  {
+   "id": 119,
+   "name": "Down in the Hole",
+   "area": "Drum Jungle",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 260,
+   "xp": 2690
+  },
+  {
+   "id": 120,
+   "name": "For My Next Trick",
+   "area": "Drum Jungle",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 260,
+   "xp": 8080
+  },
+  {
+   "id": 121,
+   "name": "Making a Mask",
+   "area": "Drum Jungle",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 330,
+   "xp": 10780
+  },
+  {
+   "id": 122,
+   "name": "The Witch Doctor",
+   "area": "Drum Jungle",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 80,
+   "xp": 2690
+  },
+  {
+   "id": 123,
+   "name": "Shrimp and Algae!",
+   "area": "Drum Jungle",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 260,
+   "xp": 8080
+  },
+  {
+   "id": 124,
+   "name": "Caged Follies",
+   "area": "Drum Jungle",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 120,
+   "xp": 4040
+  },
+  {
+   "id": 125,
+   "name": "What Is This Burning?",
+   "area": "Drum Jungle",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 13810
+  },
+  {
+   "id": 126,
+   "name": "Ship of Tears",
+   "area": "Drum Jungle",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 13805
+  },
+  {
+   "id": 127,
+   "name": "Kingdom of the Blind",
+   "area": "Drum Jungle",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 45,
+   "xp": 1350
+  },
+  {
+   "id": 128,
+   "name": "Shango\u00e2\u0080\u0099s Swords",
+   "area": "Drum Jungle",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 600,
+   "xp": 33680
+  },
+  {
+   "id": 129,
+   "name": "Cutting Through the Mist",
+   "area": "Drum Jungle",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 12460
+  },
+  {
+   "id": 130,
+   "name": "Spider Bridge",
+   "area": "Drum Jungle",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 490,
+   "xp": 12120
+  },
+  {
+   "id": 131,
+   "name": "Knockin on Kallah\u00e2\u0080\u0099s Door",
+   "area": "Drum Jungle",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 340,
+   "xp": 10780
+  },
+  {
+   "id": 132,
+   "name": "I Can See Clearly Now",
+   "area": "Elephant Graveyard",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 120,
+   "xp": 4040
+  },
+  {
+   "id": 133,
+   "name": "Drum House",
+   "area": "Elephant Graveyard",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 13470
+  },
+  {
+   "id": 134,
+   "name": "Drum Circle",
+   "area": "Elephant Graveyard",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 120,
+   "xp": 4040
+  },
+  {
+   "id": 135,
+   "name": "Pure Water",
+   "area": "Elephant Graveyard",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 340,
+   "xp": 10780
+  },
+  {
+   "id": 136,
+   "name": "Pool Cleaning",
+   "area": "Elephant Graveyard",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 310,
+   "xp": 9430
+  },
+  {
+   "id": 137,
+   "name": "Drum Beat",
+   "area": "Elephant Graveyard",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 220,
+   "xp": 6740
+  },
+  {
+   "id": 138,
+   "name": "Opening Beat",
+   "area": "Elephant Graveyard",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 120,
+   "xp": 4040
+  },
+  {
+   "id": 139,
+   "name": "Tomb Raiders",
+   "area": "Elephant Graveyard",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1160,
+   "xp": 35025
+  },
+  {
+   "id": 140,
+   "name": "Tomb Sweet Tomb",
+   "area": "Elephant Graveyard",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 80,
+   "xp": 2690
+  },
+  {
+   "id": 141,
+   "name": "You Think You Can Drum",
+   "area": "Elephant Graveyard",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 120,
+   "xp": 4040
+  },
+  {
+   "id": 142,
+   "name": "Spin Me Right Round",
+   "area": "Elephant Graveyard",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 1000,
+   "xp": 30310
+  },
+  {
+   "id": 143,
+   "name": "When Elephants Cry",
+   "area": "Elephant Graveyard",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 80,
+   "xp": 2690
+  },
+  {
+   "id": 144,
+   "name": "Formerly Known As",
+   "area": "Elephant Graveyard",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 45,
+   "xp": 1345
+  },
+  {
+   "id": 145,
+   "name": "Tree of Woe",
+   "area": "Elephant Graveyard",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 140,
+   "xp": 4040
+  },
+  {
+   "id": 146,
+   "name": "Heart of Darkness",
+   "area": "Elephant Graveyard",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 130,
+   "xp": 4040
+  },
+  {
+   "id": 147,
+   "name": "Wizard in the Mirror",
+   "area": "Mirror Lake",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 1330,
+   "xp": 40070
+  },
+  {
+   "id": 148,
+   "name": "Chasing Shadows",
+   "area": "Mirror Lake",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 130,
+   "xp": 4040
+  },
+  {
+   "id": 149,
+   "name": "Through Glass, Darkly",
+   "area": "Mirror Lake",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1350,
+   "xp": 45
+  }
+ ]
+}

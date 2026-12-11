@@ -1,0 +1,2568 @@
+{
+ "worldSlug": "ahmarra",
+ "worldName": null,
+ "source": "https://spiraltracker.com/ahmarra (web.archive.org snapshot, retrieved 2026-12-11)",
+ "quests": [
+  {
+   "id": 1,
+   "name": "Where Dreams May Go",
+   "area": "Ravenwood",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 890,
+   "xp": 112140
+  },
+  {
+   "id": 2,
+   "name": "First Cry",
+   "area": "Dasein Estate",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 840,
+   "xp": 105910
+  },
+  {
+   "id": 3,
+   "name": "Fog of Lore",
+   "area": "Old Ones Memories",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 1090,
+   "xp": 137060
+  },
+  {
+   "id": 4,
+   "name": "Chaos in Her Wake",
+   "area": "Bale Flotilla",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1140,
+   "xp": 143290
+  },
+  {
+   "id": 5,
+   "name": "The Water's on Fire",
+   "area": "Bale Flotilla",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1140,
+   "xp": 143290
+  },
+  {
+   "id": 6,
+   "name": "3, 2, 1 Ignus-tion!",
+   "area": "Bale Flotilla",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cantrip"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cantrip"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1090,
+   "xp": 137060
+  },
+  {
+   "id": 7,
+   "name": "She Fells Sou. Shelli",
+   "area": "Bale Flotilla",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cantrip"
+    },
+    {
+     "type": "pet"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "pet"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1780,
+   "xp": 224280
+  },
+  {
+   "id": 8,
+   "name": "Here There Be Monsters",
+   "area": "Dangerous Whirlpool",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1040,
+   "xp": 130830
+  },
+  {
+   "id": 9,
+   "name": "Thanks For All the Fishing",
+   "area": "Bale Flotilla",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "fish"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 740,
+   "xp": 93450
+  },
+  {
+   "id": 10,
+   "name": "Map Quest",
+   "area": "Bale Flotilla",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1240,
+   "xp": 155750
+  },
+  {
+   "id": 11,
+   "name": "Mock Turtle's Wrong",
+   "area": "Bale Flotilla",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 640,
+   "xp": 80990
+  },
+  {
+   "id": 12,
+   "name": "Join the Dance",
+   "area": "Mock Turtle's Mock-Up",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1040,
+   "xp": 130830
+  },
+  {
+   "id": 13,
+   "name": "Water You Waiting For?",
+   "area": "Bale Flotilla",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 490,
+   "xp": 62300
+  },
+  {
+   "id": 14,
+   "name": "The Sinking City",
+   "area": "Western Sea",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 350,
+   "xp": 43610
+  },
+  {
+   "id": 15,
+   "name": "Theodolite Up My Life",
+   "area": "Flooded City",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "photomancy"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1440,
+   "xp": 180670
+  },
+  {
+   "id": 16,
+   "name": "Edam Eb Tsum Secifircas",
+   "area": "Flooded City",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 490,
+   "xp": 62300
+  },
+  {
+   "id": 17,
+   "name": "Wonderful World of Words",
+   "area": "Flooded City",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "myth_photomancy"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "myth_photomancy"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "myth_photomancy"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 840,
+   "xp": 105910
+  },
+  {
+   "id": 18,
+   "name": "Watch Your Step",
+   "area": "Flooded City",
+   "steps": [
+    {
+     "type": "myth_photomancy"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 990,
+   "xp": 124600
+  },
+  {
+   "id": 19,
+   "name": "The Ancient Cleric",
+   "area": "Flooded City",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1040,
+   "xp": 130830
+  },
+  {
+   "id": 20,
+   "name": "King of Old",
+   "area": "Flooded City",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "cantrip"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1780,
+   "xp": 224280
+  },
+  {
+   "id": 21,
+   "name": "SO MANY PUZZLES!",
+   "area": "Flooded City",
+   "steps": [
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "myth_photomancy"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "fish"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1090,
+   "xp": 137060
+  },
+  {
+   "id": 22,
+   "name": "Sacrifices Must Be Made",
+   "area": "Flooded City",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1240,
+   "xp": 155750
+  },
+  {
+   "id": 23,
+   "name": "Eep From the Deep",
+   "area": "Drowned Passage",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "instance": true,
+   "gold": 690,
+   "xp": 87220
+  },
+  {
+   "id": 24,
+   "name": "Wrath of the Deep",
+   "area": "Ritual of Sacrifice",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "instance": true,
+   "gold": 690,
+   "xp": 87220
+  },
+  {
+   "id": 25,
+   "name": "The Talented Ms. Jaki",
+   "area": "Flooded City",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 56070
+  },
+  {
+   "id": 26,
+   "name": "Tons of Bridges",
+   "area": "Flooded City",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cantrip"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 990,
+   "xp": 124600
+  },
+  {
+   "id": 27,
+   "name": "Doors are Hard",
+   "area": "Flooded City",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 840,
+   "xp": 105910
+  },
+  {
+   "id": 28,
+   "name": "Tears of Heaven",
+   "area": "Flooded City",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 590,
+   "xp": 74760
+  },
+  {
+   "id": 29,
+   "name": "Oli Olo Toxin Spree!",
+   "area": "Final Tear",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1040,
+   "xp": 130830
+  },
+  {
+   "id": 30,
+   "name": "The Only Thing to Fear is... Yikes!",
+   "area": "Flooded City",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 740,
+   "xp": 93450
+  },
+  {
+   "id": 31,
+   "name": "Opening Gambit",
+   "area": "Western Sea",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 990,
+   "xp": 124600
+  },
+  {
+   "id": 32,
+   "name": "Shadows of Shellion",
+   "area": "Island of the Storm",
+   "steps": [
+    {
+     "type": "shadow_photomancy"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "shadow_photomancy"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1290,
+   "xp": 161980
+  },
+  {
+   "id": 33,
+   "name": "Lightning in a Barrel",
+   "area": "Island of the Storm",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1290,
+   "xp": 161980
+  },
+  {
+   "id": 34,
+   "name": "Never Say Dais",
+   "area": "Island of the Storm",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "cantrip"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 840,
+   "xp": 105910
+  },
+  {
+   "id": 35,
+   "name": "Wraith & Peace",
+   "area": "Island of the Storm",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cantrip"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1480,
+   "xp": 186900
+  },
+  {
+   "id": 36,
+   "name": "A Lesson in Suffering",
+   "area": "Island of the Storm",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1290,
+   "xp": 161980
+  },
+  {
+   "id": 37,
+   "name": "On the Origins of Evil",
+   "area": "Storm Manipulator",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "instance": true,
+   "gold": 1040,
+   "xp": 130830
+  },
+  {
+   "id": 38,
+   "name": "Spread the Word",
+   "area": "Island of the Storm",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "pet"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 790,
+   "xp": 99680
+  },
+  {
+   "id": 39,
+   "name": "Prisoners of Winda",
+   "area": "Island of the Storm",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 690,
+   "xp": 87220
+  },
+  {
+   "id": 40,
+   "name": "Fuel for the Pyre",
+   "area": "Battery Farm",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true
+  },
+  {
+   "id": 41,
+   "name": "Circuit Maker",
+   "area": "Island of the Storm",
+   "steps": [
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 350,
+   "xp": 43610
+  },
+  {
+   "id": 42,
+   "name": "Islands of Island of the Storm",
+   "area": "Island of the Storm",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 840,
+   "xp": 105910
+  },
+  {
+   "id": 43,
+   "name": "Fighters on the Storm",
+   "area": "Storm Wall",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1040,
+   "xp": 130830
+  },
+  {
+   "id": 44,
+   "name": "How the West Was Lost",
+   "area": "Western Sea",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 640,
+   "xp": 80990
+  },
+  {
+   "id": 45,
+   "name": "Pirate Ship Combat",
+   "area": "Shellion Fleet",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cantrip"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cantrip"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 2820,
+   "xp": 355110
+  },
+  {
+   "id": 46,
+   "name": "The Petrified Forest",
+   "area": "Primal Archipelago",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 540,
+   "xp": 68530
+  },
+  {
+   "id": 47,
+   "name": "Where For Art Thou, Bartleby?",
+   "area": "Primal Archipelago",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 640,
+   "xp": 80990
+  },
+  {
+   "id": 48,
+   "name": "It's a Life... Tree!",
+   "area": "Primal Archipelago",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 640,
+   "xp": 80990
+  },
+  {
+   "id": 49,
+   "name": "Terra Firma",
+   "area": "Primal Archipelago",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 790,
+   "xp": 99680
+  },
+  {
+   "id": 50,
+   "name": "Collinear Move",
+   "area": "Primal Archipelago",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "myth_photomancy"
+    },
+    {
+     "type": "monstrology"
+    },
+    {
+     "type": "monstrology"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1140,
+   "xp": 143290
+  },
+  {
+   "id": 51,
+   "name": "The Birds!",
+   "area": "Primal Archipelago",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 890,
+   "xp": 112140
+  },
+  {
+   "id": 52,
+   "name": "Bye, Bye, Bird Clan",
+   "area": "Bird Shrine",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1040,
+   "xp": 130830
+  },
+  {
+   "id": 53,
+   "name": "Of Tree We Sing",
+   "area": "Primal Archipelago",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 840,
+   "xp": 105910
+  },
+  {
+   "id": 54,
+   "name": "Ain't It Grand?",
+   "area": "Primal Archipelago",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 590,
+   "xp": 74760
+  },
+  {
+   "id": 55,
+   "name": "History101",
+   "area": "Primal Archipelago",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cantrip"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 56070
+  },
+  {
+   "id": 56,
+   "name": "Fly Like a Seagull",
+   "area": "Primal Archipelago",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 449,
+   "xp": 56070
+  },
+  {
+   "id": 57,
+   "name": "Bug Island Bugaloo",
+   "area": "Primal Archipelago",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 990,
+   "xp": 124600
+  },
+  {
+   "id": 58,
+   "name": "Flood Watch",
+   "area": "Drowned Hive",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "instance": true,
+   "gold": 990,
+   "xp": 124600
+  },
+  {
+   "id": 59,
+   "name": "There's No Eye in Team",
+   "area": "Primal Archipelago",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 540,
+   "xp": 68530
+  },
+  {
+   "id": 60,
+   "name": "Mind Blast",
+   "area": "Primal Archipelago",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 690,
+   "xp": 87220
+  },
+  {
+   "id": 61,
+   "name": "Rabid Granny",
+   "area": "Primal Archipelago",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 640,
+   "xp": 80990
+  },
+  {
+   "id": 62,
+   "name": "The Fault in the Stars",
+   "area": "Bale Flotilla",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "shadow_photomancy"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1090,
+   "xp": 137060
+  },
+  {
+   "id": 63,
+   "name": "Star Seeking",
+   "area": "Eastern Sea",
+   "steps": [
+    {
+     "type": "shadow_photomancy"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 640,
+   "xp": 80990
+  },
+  {
+   "id": 64,
+   "name": "The Nameless City",
+   "area": "Forbidden City",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 790,
+   "xp": 99680
+  },
+  {
+   "id": 65,
+   "name": "The Shadow Out of Time",
+   "area": "Akashic City (Blue)",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 840,
+   "xp": 105910
+  },
+  {
+   "id": 66,
+   "name": "Memory",
+   "area": "Forbidden City",
+   "steps": [
+    {
+     "type": "myth_photomancy"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "myth_photomancy"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "myth_photomancy"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1730,
+   "xp": 218050
+  },
+  {
+   "id": 67,
+   "name": "The Very Odd Folk",
+   "area": "Forbidden City",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 940,
+   "xp": 118370
+  },
+  {
+   "id": 68,
+   "name": "Dreams in the Eldritch House",
+   "area": "Bombshell Stockpile",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1040,
+   "xp": 130830
+  },
+  {
+   "id": 69,
+   "name": "The Era of Ascension",
+   "area": "Akashic City (Yellow)",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 740,
+   "xp": 93450
+  },
+  {
+   "id": 70,
+   "name": "The Alchemist",
+   "area": "Akashic City (Yellow)",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 890,
+   "xp": 112140
+  },
+  {
+   "id": 71,
+   "name": "The Lurking Fear",
+   "area": "Loveshack",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 940,
+   "xp": 118370
+  },
+  {
+   "id": 72,
+   "name": "The Unnameable",
+   "area": "Akashic City (Yellow)",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 490,
+   "xp": 62300
+  },
+  {
+   "id": 73,
+   "name": "The Books",
+   "area": "Akashic City (Yellow)",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 790,
+   "xp": 99680
+  },
+  {
+   "id": 74,
+   "name": "The Picture in the House",
+   "area": "Akashic City (Yellow)",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1090,
+   "xp": 137060
+  },
+  {
+   "id": 75,
+   "name": "The Evil Eldritchman",
+   "area": "Akashic City (Yellow)",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 640,
+   "xp": 80990
+  },
+  {
+   "id": 76,
+   "name": "The Era of Prosperity",
+   "area": "Akashic City (Blue)",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1480,
+   "xp": 186900
+  },
+  {
+   "id": 77,
+   "name": "From Beyond",
+   "area": "Akashic City (Blue)",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 740,
+   "xp": 93450
+  },
+  {
+   "id": 78,
+   "name": "The King in Yellow",
+   "area": "Akashic City (Blue)",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 790,
+   "xp": 99680
+  },
+  {
+   "id": 79,
+   "name": "The Outsider",
+   "area": "Akashic City (Blue)",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1090,
+   "xp": 137060
+  },
+  {
+   "id": 80,
+   "name": "A Reminiscence of Zander",
+   "area": "Zander's Akasha",
+   "steps": [
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1040,
+   "xp": 130830
+  },
+  {
+   "id": 81,
+   "name": "The Late Eldritch and Their Facilities",
+   "area": "Akashic City (Blue)",
+   "steps": [
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 350,
+   "xp": 43610
+  },
+  {
+   "id": 82,
+   "name": "The Downfall Era",
+   "area": "Akashic City (White)",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 990,
+   "xp": 124600
+  },
+  {
+   "id": 83,
+   "name": "Ex Oblivione",
+   "area": "Akashic City (White)",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 890,
+   "xp": 112140
+  },
+  {
+   "id": 84,
+   "name": "The Doom That Came to Ahmarra",
+   "area": "Akashic City (White)",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 940,
+   "xp": 118370
+  },
+  {
+   "id": 85,
+   "name": "The Shunned House",
+   "area": "Weapons Stockpile",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "instance": true,
+   "gold": 690,
+   "xp": 87220
+  },
+  {
+   "id": 86,
+   "name": "The Terrible Old Man",
+   "area": "Akashic City (Yellow)",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 890,
+   "xp": 112140
+  },
+  {
+   "id": 87,
+   "name": "Beyond the Wall of Sleep",
+   "area": "Akashic City (White)",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 490,
+   "xp": 62300
+  },
+  {
+   "id": 88,
+   "name": "The Temple",
+   "area": "(Needs Dungeon Name)",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 490,
+   "xp": 62300
+  },
+  {
+   "id": 89,
+   "name": "The Dream-Quest of Kaddath",
+   "area": "Forbidden City",
+   "steps": [
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1240,
+   "xp": 155750
+  },
+  {
+   "id": 90,
+   "name": "The Whisperer in Darkness",
+   "area": "Forbidden City",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 790,
+   "xp": 99680
+  },
+  {
+   "id": 91,
+   "name": "The Statement of the Wizard",
+   "area": "Akashic City Usu",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2330,
+   "xp": 292810
+  },
+  {
+   "id": 92,
+   "name": "Jelly School",
+   "area": "Eastern Sea",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 690,
+   "xp": 87220
+  },
+  {
+   "id": 93,
+   "name": "Finding... Someone",
+   "area": "Eastern Sea",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 590,
+   "xp": 74760
+  },
+  {
+   "id": 94,
+   "name": "Sinking Feeling",
+   "area": "Eastern Sea",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 690,
+   "xp": 87220
+  },
+  {
+   "id": 95,
+   "name": "Untangling Nauts",
+   "area": "Nautilizer",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    }
+   ],
+   "instance": true,
+   "gold": 690,
+   "xp": 87220
+  },
+  {
+   "id": 96,
+   "name": "In the Dark, They Wait",
+   "area": "Dark Water Trench",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 450,
+   "xp": 56070
+  },
+  {
+   "id": 97,
+   "name": "Animals Crossing",
+   "area": "Dark Water Trench",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 490,
+   "xp": 62300
+  },
+  {
+   "id": 98,
+   "name": "The Worms Crawl in...",
+   "area": "Trench Crossing",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 1040,
+   "xp": 130830
+  },
+  {
+   "id": 99,
+   "name": "Ghosts of the Storm",
+   "area": "Dark Water Trench",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1040,
+   "xp": 130830
+  },
+  {
+   "id": 100,
+   "name": "Poe & Foe",
+   "area": "Underwater Crevice",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true
+  },
+  {
+   "id": 101,
+   "name": "The Beast Below",
+   "area": "Underwater Vortex",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true
+  },
+  {
+   "id": 102,
+   "name": "Tidal Whiplash",
+   "area": "Dark Water Trench",
+   "steps": [
+    {
+     "type": "shadow_photomancy"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 690,
+   "xp": 87220
+  },
+  {
+   "id": 103,
+   "name": "Mael-Ohm",
+   "area": "Skall of Faith",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 1040,
+   "xp": 130830
+  },
+  {
+   "id": 104,
+   "name": "Depth Charge!",
+   "area": "Dark Water Trench",
+   "steps": [
+    {
+     "type": "cantrip"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 56070
+  },
+  {
+   "id": 105,
+   "name": "The Laws of Distraction",
+   "area": "Dark Water Trench",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 56070
+  },
+  {
+   "id": 106,
+   "name": "Kap's Last Scrape",
+   "area": "Dark Water Trench",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 490,
+   "xp": 62300
+  },
+  {
+   "id": 107,
+   "name": "Kapden Crunch",
+   "area": "Skall of War",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true
+  },
+  {
+   "id": 108,
+   "name": "Crossing Over",
+   "area": "Dark Water Trench",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 490,
+   "xp": 62300
+  },
+  {
+   "id": 109,
+   "name": "...The Worms Crawl Out",
+   "area": "Second Crossing",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 1040,
+   "xp": 130830
+  },
+  {
+   "id": 110,
+   "name": "Eternal Judgement",
+   "area": "Dark Water Trench",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "pet"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1390,
+   "xp": 174440
+  },
+  {
+   "id": 111,
+   "name": "Final Judgment",
+   "area": "Skall of Judgement",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true
+  },
+  {
+   "id": 112,
+   "name": "Checkmate",
+   "area": "Eastern Sea",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1140,
+   "xp": 143290
+  },
+  {
+   "id": 113,
+   "name": "Bloop vs. Sinek",
+   "area": "Monster Chasm",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "minigame"
+    }
+   ],
+   "instance": true,
+   "gold": 1390,
+   "xp": 174440
+  },
+  {
+   "id": 114,
+   "name": "Requiem",
+   "area": "Arcanum",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ]
+  }
+ ]
+}

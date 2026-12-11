@@ -1,0 +1,388 @@
+{
+ "worldSlug": "catacombs",
+ "worldName": "Catacombs",
+ "source": "https://spiraltracker.com/catacombs (web.archive.org snapshot, retrieved 2026-12-11)",
+ "quests": [
+  {
+   "id": 1,
+   "name": "Subterranean Sanitation",
+   "area": "Golem Court / The Drains",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 920,
+   "unlocks": [
+    {
+     "name": "Shed Dead Redemption",
+     "count": 3,
+     "location": "Wizard City \u00b7 The Drains"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "name": "These Monsters are Trash",
+   "area": "Golem Court / The Drains",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1150,
+   "unlocks": [
+    {
+     "name": "The Day of Doom",
+     "count": 5,
+     "location": "Wizard City \u00b7 The Drains"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Take Out the Trash",
+   "area": "The Drains",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1300
+  },
+  {
+   "id": 4,
+   "name": "Incan't Take No More",
+   "area": "Golem Court / The Drains",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 460
+  },
+  {
+   "id": 5,
+   "name": "No Place Like Catacomb",
+   "area": "The Catacombs",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 2070
+  },
+  {
+   "id": 6,
+   "name": "Ancient War, What is it Good For?",
+   "area": "The Drains",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1840
+  },
+  {
+   "id": 7,
+   "name": "Bear With Me",
+   "area": "The Catacombs",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1150
+  },
+  {
+   "id": 8,
+   "name": "Blather, Prince, Repeat",
+   "area": "The Catacombs",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    }
+   ],
+   "instance": true,
+   "gold": 1150
+  },
+  {
+   "id": 9,
+   "name": "Veni Vidi Viggor",
+   "area": "The Catacombs",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1610,
+   "unlocks": [
+    {
+     "name": "Buried Things",
+     "count": 1,
+     "location": "The Catacombs"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "name": "The More He Knows",
+   "area": "The Catacombs",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 920
+  },
+  {
+   "id": 11,
+   "name": "Ashback",
+   "area": "Dragonspyre Academy",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 230
+  },
+  {
+   "id": 12,
+   "name": "Deeper Mysteries",
+   "area": "The Catacombs \u2013 Lower Level",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 690
+  },
+  {
+   "id": 13,
+   "name": "Druid Legacies",
+   "area": "The Catacombs \u2013 Lower Level",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 460
+  },
+  {
+   "id": 14,
+   "name": "A Prison Out of Time",
+   "area": "The Catacombs \u2013 Lower Level",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 690
+  },
+  {
+   "id": 15,
+   "name": "Be Kind, Re-Bind",
+   "area": "The Catacombs \u2013 Lower Level",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 920
+  },
+  {
+   "id": 16,
+   "name": "Tempus Fugitives",
+   "area": "The Catacombs \u2013 Lower Level",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1840
+  },
+  {
+   "id": 17,
+   "name": "Return to Avalon",
+   "area": "The Catacombs",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1380
+  },
+  {
+   "id": 18,
+   "name": "The Mind Thief",
+   "area": "The Catacombs",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1380
+  },
+  {
+   "id": 19,
+   "name": "To Face the Devourer",
+   "area": "The Catacombs",
+   "steps": [
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 460
+  }
+ ]
+}

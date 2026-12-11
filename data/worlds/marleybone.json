@@ -1,0 +1,878 @@
+{
+ "worldSlug": "marleybone",
+ "worldName": null,
+ "source": "https://spiraltracker.com/marleybone (web.archive.org snapshot, retrieved 2026-12-11)",
+ "quests": [
+  {
+   "id": 1,
+   "name": "Sarcophagus Search",
+   "area": "Royal Museum",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 170
+  },
+  {
+   "id": 2,
+   "name": "Not So Fast\u00e2\u0080\u00a6",
+   "area": "Digmoore Station",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 170
+  },
+  {
+   "id": 3,
+   "name": "A Cat-tastrophy",
+   "area": "Digmoore Station",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 170
+  },
+  {
+   "id": 4,
+   "name": "Back Up for Bones",
+   "area": "Hyde Park",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 170
+  },
+  {
+   "id": 5,
+   "name": "Garden Secret",
+   "area": "Hyde Park",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 850
+  },
+  {
+   "id": 6,
+   "name": "House Hunt",
+   "area": "Hyde Park",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 850
+  },
+  {
+   "id": 7,
+   "name": "Springing the Snitch",
+   "area": "Hyde Park",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 1090
+  },
+  {
+   "id": 8,
+   "name": "The Right Tools",
+   "area": "Hyde Park",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 55,
+   "xp": 865
+  },
+  {
+   "id": 9,
+   "name": "Open Says Me",
+   "area": "Hyde Park",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 116,
+   "xp": 1140
+  },
+  {
+   "id": 10,
+   "name": "Out of Control",
+   "area": "Chelsea Court",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 180
+  },
+  {
+   "id": 11,
+   "name": "For Whom the Bell Tolls",
+   "area": "Chelsea Court",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 58,
+   "xp": 365
+  },
+  {
+   "id": 12,
+   "name": "A Guide\u00e2\u0080\u00a6",
+   "area": "Chelsea Court",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 180
+  },
+  {
+   "id": 13,
+   "name": "Keeper of Secrets",
+   "area": "Chelsea Court",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 58,
+   "xp": 1140
+  },
+  {
+   "id": 14,
+   "name": "The Only One Left",
+   "area": "Chelsea Court",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 60,
+   "xp": 1200
+  },
+  {
+   "id": 15,
+   "name": "Sweet Success",
+   "area": "Chelsea Court",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 60,
+   "xp": 195
+  },
+  {
+   "id": 16,
+   "name": "Password, Please!",
+   "area": "Chelsea Court",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 60,
+   "xp": 1200
+  },
+  {
+   "id": 17,
+   "name": "Collar Me Impressed",
+   "area": "Chelsea Court",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 126,
+   "xp": 205
+  },
+  {
+   "id": 18,
+   "name": "A Private Meeting",
+   "area": "Chelsea Court",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 60,
+   "xp": 385
+  },
+  {
+   "id": 19,
+   "name": "Ticket to the Ironworks",
+   "area": "Ironworks",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": null,
+   "xp": null
+  },
+  {
+   "id": 20,
+   "name": "Internal Investigation",
+   "area": "Ironworks",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 63,
+   "xp": 205
+  },
+  {
+   "id": 21,
+   "name": "No Entry",
+   "area": "Ironworks",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "instance": true,
+   "gold": 63,
+   "xp": 1005
+  },
+  {
+   "id": 22,
+   "name": "Gate Crashers",
+   "area": "Ironworks",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 63,
+   "xp": 1360
+  },
+  {
+   "id": 23,
+   "name": "Purloin the Plans",
+   "area": "The Ironworks",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 63,
+   "xp": 400
+  },
+  {
+   "id": 24,
+   "name": "Bully the Boss",
+   "area": "Ironworks",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 0,
+   "xp": 435
+  },
+  {
+   "id": 25,
+   "name": "Knock on Wood",
+   "area": "The Ironworks",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 136,
+   "xp": 1430
+  },
+  {
+   "id": 26,
+   "name": "Ring the Alarm",
+   "area": "Newgate Prison",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 136,
+   "xp": 230
+  },
+  {
+   "id": 27,
+   "name": "Prison Break",
+   "area": "Newgate Prison",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 68,
+   "xp": 230
+  },
+  {
+   "id": 28,
+   "name": "Stop that Cat!",
+   "area": "Newgate Prison",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 400
+  },
+  {
+   "id": 29,
+   "name": "Scratching Post",
+   "area": "Knight\u00e2\u0080\u0099s Court",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 63,
+   "xp": 220
+  },
+  {
+   "id": 30,
+   "name": "Wildcat Woes",
+   "area": "Knight\u00e2\u0080\u0099s Court",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 68,
+   "xp": 1430
+  },
+  {
+   "id": 31,
+   "name": "Cat Scratch Fever",
+   "area": "Knight\u00e2\u0080\u0099s Court",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 68,
+   "xp": 970
+  },
+  {
+   "id": 32,
+   "name": "Investigation\u00e2\u0080\u00a6",
+   "area": "Knight\u00e2\u0080\u0099s Court",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 68,
+   "xp": 230
+  },
+  {
+   "id": 33,
+   "name": "Location, Location\u00e2\u0080\u00a6",
+   "area": "Knight\u00e2\u0080\u0099s Court",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 68,
+   "xp": 230
+  },
+  {
+   "id": 34,
+   "name": "Gimme a Hand",
+   "area": "Knight\u00e2\u0080\u0099s Court",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 1150
+  },
+  {
+   "id": 35,
+   "name": "Cross Examination",
+   "area": "Knight\u00e2\u0080\u0099s Court",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 230
+  },
+  {
+   "id": 36,
+   "name": "Doctor of Deception",
+   "area": "Knight\u00e2\u0080\u0099s Court",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 1435
+  },
+  {
+   "id": 37,
+   "name": "Case Closed!",
+   "area": "Knight\u00e2\u0080\u0099s Court",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 150,
+   "xp": 230
+  },
+  {
+   "id": 38,
+   "name": "Weird Science",
+   "area": "Katzenstein\u00e2\u0080\u0099s Lab",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 75,
+   "xp": 1435
+  },
+  {
+   "id": 39,
+   "name": "The Right Combination",
+   "area": "Katzenstein's Lab",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 75,
+   "xp": 1480
+  },
+  {
+   "id": 40,
+   "name": "Locked Door",
+   "area": "Katzenstein's Lab",
+   "steps": [
+    {
+     "type": "puzzle"
+    }
+   ],
+   "instance": true,
+   "gold": 75,
+   "xp": 1480
+  },
+  {
+   "id": 41,
+   "name": "Gate Is Enough",
+   "area": "Katzenstein\u00e2\u0080\u0099s Lab",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 80,
+   "xp": 1520
+  },
+  {
+   "id": 42,
+   "name": "The Second Door",
+   "area": "Katzenstein's Lab",
+   "steps": [
+    {
+     "type": "puzzle"
+    }
+   ],
+   "instance": true,
+   "gold": 10,
+   "xp": null
+  },
+  {
+   "id": 43,
+   "name": "If You Build It...",
+   "area": "Katzenstein's Lab",
+   "steps": [
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 75,
+   "xp": 475
+  },
+  {
+   "id": 44,
+   "name": "It\u00e2\u0080\u0099s Alive!",
+   "area": "Katzenstein's Lab",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": 160,
+   "xp": 485
+  },
+  {
+   "id": 45,
+   "name": "Fetch Bones!",
+   "area": "Scotland Yard Roof",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 160,
+   "xp": 245
+  },
+  {
+   "id": 46,
+   "name": "Stolen Away",
+   "area": "Royal Museum",
+   "steps": [
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "instance": true,
+   "gold": null,
+   "xp": 245
+  },
+  {
+   "id": 47,
+   "name": "Metal Madness",
+   "area": "Royal Museum",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "instance": true,
+   "gold": 75,
+   "xp": 1480
+  },
+  {
+   "id": 48,
+   "name": "Weights and Measures",
+   "area": "Royal Museum",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": null,
+   "xp": 245
+  },
+  {
+   "id": 49,
+   "name": "More Metal Madness",
+   "area": "Royal Museum",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "instance": true,
+   "gold": 80,
+   "xp": 1520
+  },
+  {
+   "id": 50,
+   "name": "The Last Meow",
+   "area": "Royal Museum",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "instance": true,
+   "gold": 88,
+   "xp": 1640
+  },
+  {
+   "id": 51,
+   "name": "Stealthy Stuff",
+   "area": "Royal Museum",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "puzzle"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 83,
+   "xp": 255
+  }
+ ]
+}

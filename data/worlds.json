@@ -1,0 +1,177 @@
+[
+ {
+  "slug": "wizardcity",
+  "name": "Wizard City",
+  "arc": "Arc I",
+  "kind": "main",
+  "quests": 38
+ },
+ {
+  "slug": "krokotopia",
+  "name": "Krokotopia",
+  "arc": "Arc I",
+  "kind": "main",
+  "quests": 65
+ },
+ {
+  "slug": "marleybone",
+  "name": "Marleybone",
+  "arc": "Arc I",
+  "kind": "main",
+  "quests": 51
+ },
+ {
+  "slug": "mooshu",
+  "name": "MooShu",
+  "arc": "Arc I",
+  "kind": "main",
+  "quests": 91
+ },
+ {
+  "slug": "dragonspyre",
+  "name": "Dragonspyre",
+  "arc": "Arc I",
+  "kind": "main",
+  "quests": 107
+ },
+ {
+  "slug": "aquila",
+  "name": "Aquila",
+  "arc": "Arc I Side Worlds",
+  "kind": "side",
+  "quests": 13
+ },
+ {
+  "slug": "grizzleheim",
+  "name": "Grizzleheim",
+  "arc": "Arc I Side Worlds",
+  "kind": "side",
+  "quests": 68
+ },
+ {
+  "slug": "wintertusk",
+  "name": "Wintertusk",
+  "arc": "Arc I Side Worlds",
+  "kind": "side",
+  "quests": 51
+ },
+ {
+  "slug": "wysteria",
+  "name": "Wysteria",
+  "arc": "Arc I Side Worlds",
+  "kind": "side",
+  "quests": 38
+ },
+ {
+  "slug": "celestia",
+  "name": "Celestia",
+  "arc": "Arc II",
+  "kind": "main",
+  "quests": 102
+ },
+ {
+  "slug": "zafaria",
+  "name": "Zafaria",
+  "arc": "Arc II",
+  "kind": "main",
+  "quests": 149
+ },
+ {
+  "slug": "avalon",
+  "name": "Avalon",
+  "arc": "Arc II",
+  "kind": "main",
+  "quests": 161
+ },
+ {
+  "slug": "azteca",
+  "name": "Azteca",
+  "arc": "Arc II",
+  "kind": "main",
+  "quests": 197
+ },
+ {
+  "slug": "khrysalis",
+  "name": "Khrysalis",
+  "arc": "Arc II",
+  "kind": "main",
+  "quests": 280
+ },
+ {
+  "slug": "polaris",
+  "name": "Polaris",
+  "arc": "Arc III",
+  "kind": "main",
+  "quests": 98
+ },
+ {
+  "slug": "mirage",
+  "name": "Mirage",
+  "arc": "Arc III",
+  "kind": "main",
+  "quests": 116
+ },
+ {
+  "slug": "empyrea",
+  "name": "Empyrea",
+  "arc": "Arc III",
+  "kind": "main",
+  "quests": 159
+ },
+ {
+  "slug": "catacombs",
+  "name": "Catacombs",
+  "arc": "Arc III Side World",
+  "kind": "side",
+  "quests": 19
+ },
+ {
+  "slug": "karamelle",
+  "name": "Karamelle",
+  "arc": "Arc IV",
+  "kind": "main",
+  "quests": 88
+ },
+ {
+  "slug": "lemuria",
+  "name": "Lemuria",
+  "arc": "Arc IV",
+  "kind": "main",
+  "quests": 101
+ },
+ {
+  "slug": "novus",
+  "name": "Novus",
+  "arc": "Arc IV",
+  "kind": "main",
+  "quests": 89
+ },
+ {
+  "slug": "wallaru",
+  "name": "Wallaru",
+  "arc": "Arc IV",
+  "kind": "main",
+  "quests": 83
+ },
+ {
+  "slug": "selenopolis",
+  "name": "Selenopolis",
+  "arc": "Arc IV",
+  "kind": "main",
+  "quests": 33
+ },
+ {
+  "slug": "darkmoor",
+  "name": "Darkmoor",
+  "arc": "Arc V",
+  "kind": "main",
+  "quests": 78
+ },
+ {
+  "slug": "ahmarra",
+  "name": "Ahmarra",
+  "arc": "Arc V",
+  "kind": "main",
+  "quests": 114
+ }
+]

@@ -1,0 +1,2152 @@
+{
+ "worldSlug": "lemuria",
+ "worldName": null,
+ "source": "https://spiraltracker.com/lemuria (web.archive.org snapshot, retrieved 2026-12-11)",
+ "quests": [
+  {
+   "id": 1,
+   "name": "Old is New Again",
+   "area": "Arcanum / Caravan / Alkali Barrows / Thieves' Den",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 500,
+   "xp": 40000
+  },
+  {
+   "id": 2,
+   "name": "La Mort Et Lemuria",
+   "area": "Ravenwood / Regents Square / Walruskberg / Forlorn Tayg",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 500,
+   "xp": 40000
+  },
+  {
+   "id": 3,
+   "name": "Metaphor All",
+   "area": "Ravenwood / Regents Square / Walruskberg / Forlorn Tayg",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    }
+   ],
+   "instance": true,
+   "gold": 1,
+   "xp": 1
+  },
+  {
+   "id": 4,
+   "name": "The Mountain of Badness",
+   "area": "Ravenwood / Regents Square / Walruskberg / Forlorn Tayg",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    }
+   ],
+   "instance": true,
+   "gold": 1200,
+   "xp": 12000
+  },
+  {
+   "id": 5,
+   "name": "Say The Magic Words",
+   "area": "Arcanum",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1425,
+   "xp": 153140
+  },
+  {
+   "id": 6,
+   "name": "The Lost Word",
+   "area": "Arcanum",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 2150,
+   "xp": 217620
+  },
+  {
+   "id": 7,
+   "name": "Small World After All",
+   "area": "Arcanum",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1100,
+   "xp": 112840
+  },
+  {
+   "id": 8,
+   "name": "Lemur, Le Merrier",
+   "area": "Arcanum",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 650,
+   "xp": 56420
+  },
+  {
+   "id": 9,
+   "name": "Lord of the Ringtails",
+   "area": "Telos",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1050,
+   "xp": 96720
+  },
+  {
+   "id": 10,
+   "name": "Sancless Job",
+   "area": "Telos",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2325,
+   "xp": 225680
+  },
+  {
+   "id": 11,
+   "name": "Where the Wildlands Are",
+   "area": "Wildlands",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 825,
+   "xp": 80600
+  },
+  {
+   "id": 12,
+   "name": "Looney Attunes",
+   "area": "Wildlands",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "gold": 1150,
+   "xp": 120900
+  },
+  {
+   "id": 13,
+   "name": "As Daseined",
+   "area": "Wildlands",
+   "steps": [
+    {
+     "type": "photomancy"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 56420
+  },
+  {
+   "id": 14,
+   "name": "Tour De Telos",
+   "area": "Wildlands",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1075,
+   "xp": 96720
+  },
+  {
+   "id": 15,
+   "name": "Grease a Few Hooves",
+   "area": "Wildlands",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1925,
+   "xp": 193440
+  },
+  {
+   "id": 16,
+   "name": "Welcome to Bearadise",
+   "area": "Ursai Village / Wildlands",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1725,
+   "xp": 145080
+  },
+  {
+   "id": 17,
+   "name": "Bear Necessities",
+   "area": "Ursai Village / Wildlands",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1500,
+   "xp": 185380
+  },
+  {
+   "id": 18,
+   "name": "Killapedeing Me Softly",
+   "area": "Ursai Village / Wildlands",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1925,
+   "xp": 169260
+  },
+  {
+   "id": 19,
+   "name": "Word, Sound & Power",
+   "area": "Ursai Village / Wildlands",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1450,
+   "xp": 145080
+  },
+  {
+   "id": 20,
+   "name": "Writ At Large",
+   "area": "Ursai Village / Wildlands",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1075,
+   "xp": 112840
+  },
+  {
+   "id": 21,
+   "name": "Real Lies",
+   "area": "Ursai Village / Wildlands",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1875,
+   "xp": 169260
+  },
+  {
+   "id": 22,
+   "name": "Tosh,Oh!",
+   "area": "Ursai Village",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1075,
+   "xp": 112840
+  },
+  {
+   "id": 23,
+   "name": "Gotta Go Up To Get Down",
+   "area": "Ursai Village",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 1875,
+   "xp": 169260
+  },
+  {
+   "id": 24,
+   "name": "The Chicken's Coup",
+   "area": "Ursai Village",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1050,
+   "xp": 96720
+  },
+  {
+   "id": 25,
+   "name": "Killawhat Now?",
+   "area": "Ursai Village",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 1875,
+   "xp": 84630
+  },
+  {
+   "id": 26,
+   "name": "Existence Redefined",
+   "area": "Ursai Village",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 950,
+   "xp": 120900
+  },
+  {
+   "id": 27,
+   "name": "Bald-Faced Truth",
+   "area": "Ursai Village",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 425,
+   "xp": 40300
+  },
+  {
+   "id": 28,
+   "name": "From One Darkness To The Next",
+   "area": "Telos / Wildlands",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1100,
+   "xp": 112840
+  },
+  {
+   "id": 29,
+   "name": "No Crane, No Gain",
+   "area": "Telos / Wildlands",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1025,
+   "xp": 104780
+  },
+  {
+   "id": 30,
+   "name": "Night Forest Of The Living Dead",
+   "area": "Night Forest",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1550,
+   "xp": 161200
+  },
+  {
+   "id": 31,
+   "name": "Gasp! Malughast!",
+   "area": "Night Forest",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1250,
+   "xp": 120900
+  },
+  {
+   "id": 32,
+   "name": "Savage Taunts Of Solomon Crane",
+   "area": "Night Forest",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "pet"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1100,
+   "xp": 112840
+  },
+  {
+   "id": 33,
+   "name": "Scion, Sci-Off",
+   "area": "Night Forest",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2025,
+   "xp": 209560
+  },
+  {
+   "id": 34,
+   "name": "A Fool's Rules",
+   "area": "Night Forest",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1050,
+   "xp": 96720
+  },
+  {
+   "id": 35,
+   "name": "Super Ghosts And Ghouls",
+   "area": "Night Forest",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1250,
+   "xp": 112840
+  },
+  {
+   "id": 36,
+   "name": "Banishment Hammer",
+   "area": "Night Forest",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 600,
+   "xp": 72540
+  },
+  {
+   "id": 37,
+   "name": "Straight To The Wildlands",
+   "area": "Wildlands",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 800,
+   "xp": 88660
+  },
+  {
+   "id": 38,
+   "name": "Night Forest's Watch",
+   "area": "Night Forest",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 800,
+   "xp": 88660
+  },
+  {
+   "id": 39,
+   "name": "Apothecary Now",
+   "area": "Night Forest",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "collect"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1100,
+   "xp": 104780
+  },
+  {
+   "id": 40,
+   "name": "Worth 1000 Woes",
+   "area": "Night Forest",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "photomancy"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "photomancy"
+    },
+    {
+     "type": "photomancy"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1775,
+   "xp": 201500
+  },
+  {
+   "id": 41,
+   "name": "Ghast Of Us",
+   "area": "Night Forest",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1000,
+   "xp": 128960
+  },
+  {
+   "id": 42,
+   "name": "Solomon Joins The Party",
+   "area": "Night Forest",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 425,
+   "xp": 40300
+  },
+  {
+   "id": 43,
+   "name": "Being in the World",
+   "area": "Badlands",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1100,
+   "xp": 112840
+  },
+  {
+   "id": 44,
+   "name": "The Duck Of Bronze",
+   "area": "Badlands",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1350,
+   "xp": 137020
+  },
+  {
+   "id": 45,
+   "name": "Duck Savage Unbound!",
+   "area": "Badlands",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 200,
+   "xp": 40300
+  },
+  {
+   "id": 46,
+   "name": "Onward!",
+   "area": "Badlands",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 225,
+   "xp": 40300
+  },
+  {
+   "id": 47,
+   "name": "The Lost Realm Of Mandoria",
+   "area": "Mandoria",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1700,
+   "xp": 169260
+  },
+  {
+   "id": 48,
+   "name": "The Search Continues",
+   "area": "Mandoria",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 850,
+   "xp": 96720
+  },
+  {
+   "id": 49,
+   "name": "Meet The Manders",
+   "area": "Mandoria",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 875,
+   "xp": 88860
+  },
+  {
+   "id": 50,
+   "name": "Mothly Hospitality",
+   "area": "Mandoria",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1750,
+   "xp": 314340
+  },
+  {
+   "id": 51,
+   "name": "Palace of Malice",
+   "area": "Mandoria",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 1250,
+   "xp": 112840
+  },
+  {
+   "id": 52,
+   "name": "The Dungeons of Moth-Amon",
+   "area": "Mandoria",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 1250,
+   "xp": 169260
+  },
+  {
+   "id": 53,
+   "name": "Mandar The Superstitious",
+   "area": "Mandoria",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1025,
+   "xp": 104780
+  },
+  {
+   "id": 54,
+   "name": "Savage Science",
+   "area": "Mandoria",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1350,
+   "xp": 127020
+  },
+  {
+   "id": 55,
+   "name": "Mandar the Swordsmander",
+   "area": "Mandoria",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1700,
+   "xp": 153140
+  },
+  {
+   "id": 56,
+   "name": "The Sword Of He-Mander",
+   "area": "Mandoria",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    }
+   ],
+   "instance": true,
+   "gold": 1875,
+   "xp": 169260
+  },
+  {
+   "id": 57,
+   "name": "Mandar The Boarbarian",
+   "area": "Mandoria",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1875,
+   "xp": 177320
+  },
+  {
+   "id": 58,
+   "name": "Boarish Hospitality",
+   "area": "Mandoria",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    }
+   ],
+   "instance": true,
+   "gold": 1875,
+   "xp": 169260
+  },
+  {
+   "id": 59,
+   "name": "The Fane Of The Ancient One",
+   "area": "Mandoria",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 2200,
+   "xp": 233740
+  },
+  {
+   "id": 60,
+   "name": "The Final Test",
+   "area": "Mandoria",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1250,
+   "xp": 112840
+  },
+  {
+   "id": 61,
+   "name": "Another Stone Down",
+   "area": "Telos / Badlands",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 675,
+   "xp": 72540
+  },
+  {
+   "id": 62,
+   "name": "Skyfallen",
+   "area": "Telos / Badlands",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 475,
+   "xp": 72540
+  },
+  {
+   "id": 63,
+   "name": "Emergency Repairs",
+   "area": "Telos / Badlands",
+   "steps": [
+    {
+     "type": "collect"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1550,
+   "xp": 161200
+  },
+  {
+   "id": 64,
+   "name": "Welcome To The Sky",
+   "area": "Sky City",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 625,
+   "xp": 80600
+  },
+  {
+   "id": 65,
+   "name": "The Tour You Know",
+   "area": "Sky City",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 3050,
+   "xp": 298220
+  },
+  {
+   "id": 66,
+   "name": "A Warm Welcome?",
+   "area": "Sky City",
+   "steps": [
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 625,
+   "xp": 56420
+  },
+  {
+   "id": 67,
+   "name": "The Secret Struggle",
+   "area": "Sky City",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1950,
+   "xp": 185380
+  },
+  {
+   "id": 68,
+   "name": "Mongonium Heist",
+   "area": "Sky City",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 1875,
+   "xp": 169260
+  },
+  {
+   "id": 69,
+   "name": "To The Rescue!",
+   "area": "Sky City",
+   "steps": [
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1725,
+   "xp": 161200
+  },
+  {
+   "id": 70,
+   "name": "There Goes The Neighborhood\u00e2\u0080\u00a6 Watch",
+   "area": "Sky City",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    }
+   ],
+   "instance": true,
+   "gold": 1875,
+   "xp": 169260
+  },
+  {
+   "id": 71,
+   "name": "As The Mana Flows",
+   "area": "Sky City",
+   "steps": [
+    {
+     "type": "photomancy"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 450,
+   "xp": 56420
+  },
+  {
+   "id": 72,
+   "name": "To Save Sky City!",
+   "area": "Sky City",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1750,
+   "xp": 153140
+  },
+  {
+   "id": 73,
+   "name": "Morg Showdown!",
+   "area": "Sky City",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "cheat"
+    }
+   ],
+   "instance": true,
+   "gold": 1475,
+   "xp": 169260
+  },
+  {
+   "id": 74,
+   "name": "Down to Earth Again",
+   "area": "Sky City",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 875,
+   "xp": 96720
+  },
+  {
+   "id": 75,
+   "name": "Heap of Trouble",
+   "area": "Heap",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 825,
+   "xp": 88660
+  },
+  {
+   "id": 76,
+   "name": "Irregular Occurrence",
+   "area": "Heap",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 825,
+   "xp": 80600
+  },
+  {
+   "id": 77,
+   "name": "Pips Aplenty",
+   "area": "Heap",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1025,
+   "xp": 104780
+  },
+  {
+   "id": 78,
+   "name": "Crime and Punishment",
+   "area": "Heap",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1875,
+   "xp": 185380
+  },
+  {
+   "id": 79,
+   "name": "Prune Disgrace",
+   "area": "Heap",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1050,
+   "xp": 112840
+  },
+  {
+   "id": 80,
+   "name": "Prune's Day",
+   "area": "Heap",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 625,
+   "xp": 96720
+  },
+  {
+   "id": 81,
+   "name": "Dinner is for Closers",
+   "area": "Heap",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 1050,
+   "xp": 96720
+  },
+  {
+   "id": 82,
+   "name": "Lock-Up, Up and Away!",
+   "area": "Heap",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 1650,
+   "xp": 153140
+  },
+  {
+   "id": 83,
+   "name": "Nose for Clues",
+   "area": "Heap",
+   "steps": [
+    {
+     "type": "pet"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1075,
+   "xp": 88660
+  },
+  {
+   "id": 84,
+   "name": "Don't Fear Prim Reaper",
+   "area": "Heap",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 875,
+   "xp": 72540
+  },
+  {
+   "id": 85,
+   "name": "Charity for Clarity",
+   "area": "Wildlands",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "d_and_c"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1700,
+   "xp": 177320
+  },
+  {
+   "id": 86,
+   "name": "The Buzzing Brain",
+   "area": "Heap",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "photomancy"
+    },
+    {
+     "type": "photomancy"
+    },
+    {
+     "type": "photomancy"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 2000,
+   "xp": 217620
+  },
+  {
+   "id": 87,
+   "name": "Worst Criminal Ever",
+   "area": "Heap",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1050,
+   "xp": 96720
+  },
+  {
+   "id": 88,
+   "name": "Detective Mission",
+   "area": "Heap",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "interact"
+    }
+   ],
+   "gold": 2450,
+   "xp": 225680
+  },
+  {
+   "id": 89,
+   "name": "The Dark is Eyeing",
+   "area": "Heap",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    }
+   ],
+   "instance": true,
+   "gold": 1025,
+   "xp": 96720
+  },
+  {
+   "id": 90,
+   "name": "Lion's Care",
+   "area": "Heap",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1700,
+   "xp": 153140
+  },
+  {
+   "id": 91,
+   "name": "Mind Sweeper",
+   "area": "Heap",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    }
+   ],
+   "instance": true,
+   "gold": 1025,
+   "xp": 96720
+  },
+  {
+   "id": 92,
+   "name": "Peace Meal",
+   "area": "Heap",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 625,
+   "xp": 64480
+  },
+  {
+   "id": 93,
+   "name": "The More You Hero",
+   "area": "Telos",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "mob"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1475,
+   "xp": 161200
+  },
+  {
+   "id": 94,
+   "name": "Amazing Bass",
+   "area": "Telos",
+   "steps": [
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 825,
+   "xp": 80600
+  },
+  {
+   "id": 95,
+   "name": "Buck, Bantam, Bass",
+   "area": "Telos",
+   "steps": [
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    }
+   ],
+   "instance": true,
+   "gold": 1650,
+   "xp": 153140
+  },
+  {
+   "id": 96,
+   "name": "For Whom the Treble Tolls",
+   "area": "Telos",
+   "steps": [
+    {
+     "type": "explore"
+    }
+   ],
+   "gold": 825,
+   "xp": 80600
+  },
+  {
+   "id": 97,
+   "name": "Treble Alliance",
+   "area": "Telos",
+   "steps": [
+    {
+     "type": "mob"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "elite"
+    }
+   ],
+   "instance": true,
+   "gold": 1650,
+   "xp": 153140
+  },
+  {
+   "id": 98,
+   "name": "Do Or Scion",
+   "area": "Telos",
+   "steps": [
+    {
+     "type": "explore"
+    },
+    {
+     "type": "boss"
+    },
+    {
+     "type": "explore"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1050,
+   "xp": 96720
+  },
+  {
+   "id": 99,
+   "name": "To Err Is Hero",
+   "area": "Telos",
+   "steps": [
+    {
+     "type": "interact"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 1050,
+   "xp": 96720
+  },
+  {
+   "id": 100,
+   "name": "To Forgive, Dasein",
+   "area": "Telos",
+   "steps": [
+    {
+     "type": "challenge_boss"
+    }
+   ],
+   "instance": true,
+   "gold": 400,
+   "xp": 40300
+  },
+  {
+   "id": 101,
+   "name": "The Next Thing",
+   "area": "Telos",
+   "steps": [
+    {
+     "type": "talk"
+    },
+    {
+     "type": "talk"
+    }
+   ],
+   "gold": 650,
+   "xp": 80600
+  }
+ ]
+}
