@@ -6,7 +6,7 @@
   {
    "id": 1,
    "name": "Magic: The Archmastering",
-   "area": "Wizard City",
+   "area": "The Commons",
    "steps": [
     {
      "type": "explore"
@@ -27,7 +27,7 @@
   {
    "id": 2,
    "name": "Balestrom's Burden",
-   "area": "Wizard City",
+   "area": "Unicorn Way",
    "steps": [
     {
      "type": "talk"
@@ -39,7 +39,7 @@
   {
    "id": 3,
    "name": "Whodda Plunkett?",
-   "area": "Regent's Square",
+   "area": "Ravenwood",
    "steps": [
     {
      "type": "explore"
@@ -87,7 +87,7 @@
   {
    "id": 5,
    "name": "A Learn of the Wheel",
-   "area": "Selenopolis",
+   "area": "The Oasis",
    "steps": [
     {
      "type": "explore"
@@ -111,7 +111,7 @@
   {
    "id": 6,
    "name": "Door to the Stars",
-   "area": "Survey Camp",
+   "area": "The Commons",
    "steps": [
     {
      "type": "talk"
@@ -129,7 +129,7 @@
   {
    "id": 7,
    "name": "Deeper and Deeper",
-   "area": "Survey Camp",
+   "area": "Celestia Base Camp",
    "steps": [
     {
      "type": "talk"
@@ -249,7 +249,7 @@
   {
    "id": 14,
    "name": "Whole Lotta Grotto",
-   "area": "The Grotto",
+   "area": "Survey Camp",
    "steps": [
     {
      "type": "talk"
@@ -372,7 +372,7 @@
   {
    "id": 21,
    "name": "Johnny-on-the-Spot",
-   "area": "The Grotto",
+   "area": "Survey Camp",
    "steps": [
     {
      "type": "talk"
@@ -390,7 +390,7 @@
   {
    "id": 22,
    "name": "Just Popping In",
-   "area": "District of the Stars",
+   "area": "Celestia Base Camp",
    "steps": [
     {
      "type": "talk"
@@ -616,7 +616,7 @@
   {
    "id": 35,
    "name": "On the Waterfront",
-   "area": "The Floating Land",
+   "area": "District of the Stars",
    "steps": [
     {
      "type": "talk"
@@ -628,7 +628,7 @@
   {
    "id": 36,
    "name": "Spirit of the Sea",
-   "area": "The Floating Land",
+   "area": "Celestia Base Camp",
    "steps": [
     {
      "type": "mob"
@@ -829,7 +829,7 @@
   {
    "id": 48,
    "name": "To Stormriven!",
-   "area": "Stormriven",
+   "area": "The Floating Land",
    "steps": [
     {
      "type": "talk"
@@ -841,7 +841,7 @@
   {
    "id": 49,
    "name": "It's the Plumber",
-   "area": "Stormriven",
+   "area": "Celestia Base Camp",
    "steps": [
     {
      "type": "collect"
@@ -964,7 +964,7 @@
   {
    "id": 56,
    "name": "Storm Shards",
-   "area": "Stormriven Hall",
+   "area": "Stormriven",
    "steps": [
     {
      "type": "d_and_c"
@@ -1015,7 +1015,7 @@
   {
    "id": 58,
    "name": "An Old Sea Chantry",
-   "area": "District of the Stars",
+   "area": "Stormriven Hall",
    "steps": [
     {
      "type": "talk"
@@ -1027,7 +1027,7 @@
   {
    "id": 59,
    "name": "In For Repairs",
-   "area": "District of the Stars",
+   "area": "Stormriven",
    "steps": [
     {
      "type": "interact"
@@ -1057,7 +1057,7 @@
   {
    "id": 61,
    "name": "Dark Side of the Moon",
-   "area": "The Portico",
+   "area": "District of the Stars",
    "steps": [
     {
      "type": "explore"
@@ -1116,7 +1116,7 @@
   {
    "id": 63,
    "name": "Destination: Moon",
-   "area": "Celestia Base Camp",
+   "area": "The Portico",
    "steps": [
     {
      "type": "interact"
@@ -1131,7 +1131,7 @@
   {
    "id": 64,
    "name": "Scientific Method",
-   "area": "Science Center",
+   "area": "Celestia Base Camp",
    "steps": [
     {
      "type": "talk"
@@ -1143,7 +1143,7 @@
   {
    "id": 65,
    "name": "Steamed Up",
-   "area": "Science Center",
+   "area": "Celestia Base Camp",
    "steps": [
     {
      "type": "mob"
@@ -1389,7 +1389,7 @@
   {
    "id": 78,
    "name": "To the Solarium!",
-   "area": "Crustacean Empire",
+   "area": "Science Center",
    "steps": [
     {
      "type": "explore"
@@ -1404,7 +1404,7 @@
   {
    "id": 79,
    "name": "Something's Fishy",
-   "area": "Crustacean Empire",
+   "area": "Celestia Base Camp",
    "steps": [
     {
      "type": "mob"
@@ -1671,7 +1671,7 @@
   {
    "id": 95,
    "name": "The Sun of All Fears",
-   "area": "Celestia Base Camp",
+   "area": "Crustacean Empire",
    "steps": [
     {
      "type": "explore"
@@ -1684,7 +1684,7 @@
   {
    "id": 96,
    "name": "Tears of the Sun",
-   "area": "The Chancel",
+   "area": "Celestia Base Camp",
    "steps": [
     {
      "type": "explore"
@@ -1770,7 +1770,7 @@
   {
    "id": 101,
    "name": "Trial of the Spheres",
-   "area": "Trial of the Spheres",
+   "area": "Celestia Base Camp",
    "steps": [
     {
      "type": "puzzle"
@@ -1801,7 +1801,7 @@
   {
    "id": 102,
    "name": "Through This Door\u00e2\u0080\u00a6",
-   "area": "Sanctum of the Sun",
+   "area": "Trial of the Spheres",
    "steps": [
     {
      "type": "talk"

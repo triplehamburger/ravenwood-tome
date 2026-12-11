@@ -6,7 +6,7 @@
   {
    "id": 1,
    "name": "A Whole New World",
-   "area": "Royal Hall",
+   "area": "The Commons",
    "steps": [
     {
      "type": "explore"
@@ -28,7 +28,7 @@
   {
    "id": 2,
    "name": "Digging in the Dirt",
-   "area": "Royal Hall",
+   "area": "The Oasis",
    "steps": [
     {
      "type": "talk"
@@ -41,7 +41,7 @@
   {
    "id": 3,
    "name": "Make Some Rubbings",
-   "area": "Royal Hall",
+   "area": "Altar of Kings",
    "steps": [
     {
      "type": "explore"
@@ -73,7 +73,7 @@
   {
    "id": 5,
    "name": "The Final Rubbing",
-   "area": "Royal Hall",
+   "area": "Altar of Kings",
    "steps": [
     {
      "type": "boss"
@@ -89,7 +89,7 @@
   {
    "id": 6,
    "name": "Speak to the Assistant",
-   "area": "Royal Hall",
+   "area": "Altar of Kings",
    "steps": [
     {
      "type": "talk"
@@ -163,7 +163,7 @@
   {
    "id": 11,
    "name": "Assault on the Palace",
-   "area": "Palace of Fire",
+   "area": "Altar of Kings",
    "steps": [
     {
      "type": "talk"
@@ -257,7 +257,7 @@
   {
    "id": 16,
    "name": "Into the Map Room",
-   "area": "Palace of Fire",
+   "area": "Altar of Kings",
    "steps": [
     {
      "type": "talk"
@@ -270,7 +270,7 @@
   {
    "id": 17,
    "name": "Serpent Staff",
-   "area": "Palace of Fire",
+   "area": "Throne Room of Fire",
    "steps": [
     {
      "type": "talk"
@@ -292,7 +292,7 @@
   {
    "id": 18,
    "name": "Eye of Krok",
-   "area": "Palace of Fire",
+   "area": "Throne Room of Fire",
    "steps": [
     {
      "type": "talk"
@@ -314,7 +314,7 @@
   {
    "id": 19,
    "name": "Use the Map Room",
-   "area": "Palace of Fire",
+   "area": "Throne Room of Fire",
    "steps": [
     {
      "type": "talk"
@@ -333,7 +333,7 @@
   {
    "id": 20,
    "name": "Permission to Enter",
-   "area": "Palace of Fire",
+   "area": "Altar of Kings",
    "steps": [
     {
      "type": "talk"
@@ -346,7 +346,7 @@
   {
    "id": 21,
    "name": "Fangdango",
-   "area": "Palace of Fire",
+   "area": "The Oasis",
    "steps": [
     {
      "type": "talk"
@@ -359,7 +359,7 @@
   {
    "id": 22,
    "name": "Order at Last",
-   "area": "Hall of Champions",
+   "area": "Krokosphinx",
    "steps": [
     {
      "type": "talk"
@@ -372,7 +372,7 @@
   {
    "id": 23,
    "name": "The Great General",
-   "area": "Hall of Champions",
+   "area": "Entrance Hall",
    "steps": [
     {
      "type": "talk"
@@ -574,7 +574,7 @@
   {
    "id": 36,
    "name": "Quest for the Warrior",
-   "area": "Grand Arena",
+   "area": "Entrance Hall",
    "steps": [
     {
      "type": "talk"
@@ -760,7 +760,7 @@
   {
    "id": 48,
    "name": "Return to Shalek",
-   "area": "Entrance Hall",
+   "area": "Grand Arena",
    "steps": [
     {
      "type": "talk"
@@ -786,7 +786,7 @@
   {
    "id": 50,
    "name": "Breaking the Vault",
-   "area": "Entrance Hall",
+   "area": "The Vault of Ice",
    "steps": [
     {
      "type": "boss"
@@ -839,7 +839,7 @@
   {
    "id": 52,
    "name": "Guardians at the Gate",
-   "area": "Entrance Hall",
+   "area": "Emperor's Retreat",
    "steps": [
     {
      "type": "talk"
@@ -867,7 +867,7 @@
   {
    "id": 53,
    "name": "New Allies",
-   "area": "Entrance Hall",
+   "area": "Emperor's Retreat",
    "steps": [
     {
      "type": "talk"
@@ -908,7 +908,7 @@
   {
    "id": 55,
    "name": "The Right Combination",
-   "area": "Entrance Hall",
+   "area": "Emperor's Retreat",
    "steps": [
     {
      "type": "talk"
@@ -940,7 +940,7 @@
   {
    "id": 57,
    "name": "Tomb of Storms",
-   "area": "Tomb of Storms",
+   "area": "Entrance Hall",
    "steps": [
     {
      "type": "talk"
@@ -956,7 +956,7 @@
   {
    "id": 58,
    "name": "De-Cipher the Ahnics",
-   "area": "Tomb of Storms",
+   "area": "The Oasis",
    "steps": [
     {
      "type": "boss"
@@ -972,7 +972,7 @@
   {
    "id": 59,
    "name": "De-Cipher the Djeserits",
-   "area": "Tomb of Storms",
+   "area": "Well of Spirits",
    "steps": [
     {
      "type": "boss"
@@ -988,7 +988,7 @@
   {
    "id": 60,
    "name": "The Key to the Temple",
-   "area": "Tomb of Storms",
+   "area": "Well of Spirits",
    "steps": [
     {
      "type": "boss"
@@ -1013,7 +1013,7 @@
   {
    "id": 61,
    "name": "Temple Dweller",
-   "area": "Tomb of Storms",
+   "area": "Well of Spirits",
    "steps": [
     {
      "type": "explore"
@@ -1026,7 +1026,7 @@
   {
    "id": 62,
    "name": "Test of Strength",
-   "area": "Tomb of Storms",
+   "area": "Well of Spirits",
    "steps": [
     {
      "type": "talk"
@@ -1051,7 +1051,7 @@
   {
    "id": 63,
    "name": "Get Smart",
-   "area": "Tomb of Storms",
+   "area": "Temple of Storms",
    "steps": [
     {
      "type": "talk"
@@ -1076,7 +1076,7 @@
   {
    "id": 64,
    "name": "Triumphant Return",
-   "area": "Tomb of Storms",
+   "area": "Temple of Storms",
    "steps": [
     {
      "type": "talk"
@@ -1089,7 +1089,7 @@
   {
    "id": 65,
    "name": "Missing Souls",
-   "area": "Tomb of Storms",
+   "area": "Well of Spirits",
    "steps": [
     {
      "type": "talk"

@@ -6,7 +6,7 @@
   {
    "id": 1,
    "name": "This Little Light of Mine",
-   "area": "MooShu",
+   "area": "The Commons",
    "steps": [
     {
      "type": "talk"
@@ -18,7 +18,7 @@
   {
    "id": 2,
    "name": "Positively Absolutely",
-   "area": "MooShu",
+   "area": "Jade Palace",
    "steps": [
     {
      "type": "explore"
@@ -39,7 +39,7 @@
   {
    "id": 3,
    "name": "Light Shine Down",
-   "area": "Wizard City",
+   "area": "Jade Palace",
    "steps": [
     {
      "type": "talk"
@@ -51,7 +51,7 @@
   {
    "id": 4,
    "name": "Signs and Portents",
-   "area": "Wizard City",
+   "area": "The Commons",
    "steps": [
     {
      "type": "explore"
@@ -63,7 +63,7 @@
   {
    "id": 5,
    "name": "Who Knows?",
-   "area": "Caliburn",
+   "area": "The Commons",
    "steps": [
     {
      "type": "talk"
@@ -75,7 +75,7 @@
   {
    "id": 6,
    "name": "Steamed Crab",
-   "area": "High Road",
+   "area": "Caliburn",
    "steps": [
     {
      "type": "d_and_c"
@@ -93,7 +93,7 @@
   {
    "id": 7,
    "name": "Crab Leg",
-   "area": "High Road",
+   "area": "Caliburn",
    "steps": [
     {
      "type": "talk"
@@ -180,7 +180,7 @@
   {
    "id": 13,
    "name": "Fields of Gold",
-   "area": "High Road",
+   "area": "Caliburn",
    "steps": [
     {
      "type": "talk"
@@ -192,7 +192,7 @@
   {
    "id": 14,
    "name": "Fields of Barley",
-   "area": "High Road",
+   "area": "Caliburn",
    "steps": [
     {
      "type": "collect"
@@ -207,7 +207,7 @@
   {
    "id": 15,
    "name": "Sumner's Tale",
-   "area": "High Road",
+   "area": "Caliburn",
    "steps": [
     {
      "type": "talk"
@@ -286,7 +286,7 @@
   {
    "id": 20,
    "name": "A Brave and Noble Thing",
-   "area": "High Road",
+   "area": "Caliburn",
    "steps": [
     {
      "type": "talk"
@@ -298,7 +298,7 @@
   {
    "id": 21,
    "name": "Arrow to the Face",
-   "area": "High Road",
+   "area": "Caliburn",
    "steps": [
     {
      "type": "d_and_c"
@@ -319,7 +319,7 @@
   {
    "id": 22,
    "name": "To Bravely Go",
-   "area": "High Road",
+   "area": "Caliburn",
    "steps": [
     {
      "type": "talk"
@@ -331,7 +331,7 @@
   {
    "id": 23,
    "name": "Fool's Knight",
-   "area": "Caer Lyon",
+   "area": "Caliburn",
    "steps": [
     {
      "type": "talk"
@@ -571,7 +571,7 @@
   {
    "id": 38,
    "name": "Into the Wild",
-   "area": "The Wild",
+   "area": "Caer Lyon",
    "steps": [
     {
      "type": "talk"
@@ -809,7 +809,7 @@
   {
    "id": 53,
    "name": "Lost the Music",
-   "area": "Caer Lyon",
+   "area": "Caliburn",
    "steps": [
     {
      "type": "d_and_c"
@@ -860,7 +860,7 @@
   {
    "id": 56,
    "name": "Show Me the Way",
-   "area": "Abbey Road",
+   "area": "Caer Lyon",
    "steps": [
     {
      "type": "talk"
@@ -872,7 +872,7 @@
   {
    "id": 57,
    "name": "Burning Iron",
-   "area": "Abbey Road",
+   "area": "Caer Lyon",
    "steps": [
     {
      "type": "interact"
@@ -923,7 +923,7 @@
   {
    "id": 60,
    "name": "The Parting Glass",
-   "area": "Abbey Road",
+   "area": "The Wild",
    "steps": [
     {
      "type": "talk"
@@ -935,7 +935,7 @@
   {
    "id": 61,
    "name": "Warbird",
-   "area": "Abbey Road",
+   "area": "The Wild",
    "steps": [
     {
      "type": "interact"
@@ -950,7 +950,7 @@
   {
    "id": 62,
    "name": "On a Steel Mount I Ride",
-   "area": "Caer Lyon",
+   "area": "Abbey Road",
    "steps": [
     {
      "type": "talk"
@@ -995,7 +995,7 @@
   {
    "id": 65,
    "name": "Bye Bye Bad Man",
-   "area": "The Wild",
+   "area": "Caer Lyon",
    "steps": [
     {
      "type": "talk"
@@ -1007,7 +1007,7 @@
   {
    "id": 66,
    "name": "Worst Day Since Yesterday",
-   "area": "The Wild",
+   "area": "Caer Lyon",
    "steps": [
     {
      "type": "mob"
@@ -1109,7 +1109,7 @@
   {
    "id": 73,
    "name": "'Twas Brillig",
-   "area": "The Wild",
+   "area": "Caliburn",
    "steps": [
     {
      "type": "explore"
@@ -1130,7 +1130,7 @@
   {
    "id": 74,
    "name": "O Frabjous Day",
-   "area": "The Wild",
+   "area": "Caer Lyon",
    "steps": [
     {
      "type": "talk"
@@ -1142,7 +1142,7 @@
   {
    "id": 75,
    "name": "Beneath the Haunted Moon",
-   "area": "The Wild",
+   "area": "Caliburn",
    "steps": [
     {
      "type": "interact"
@@ -1157,7 +1157,7 @@
   {
    "id": 76,
    "name": "Wyrd to Your Mother",
-   "area": "The Wyrd",
+   "area": "The Wild",
    "steps": [
     {
      "type": "explore"
@@ -1175,7 +1175,7 @@
   {
    "id": 77,
    "name": "Speed of Darkness",
-   "area": "The Wyrd",
+   "area": "The Wild",
    "steps": [
     {
      "type": "explore"
@@ -1479,7 +1479,7 @@
   {
    "id": 95,
    "name": "And They Do Live Well",
-   "area": "Dun Dara",
+   "area": "The Wyrd",
    "steps": [
     {
      "type": "explore"
@@ -1494,7 +1494,7 @@
   {
    "id": 96,
    "name": "Queen of Light Took Her Bow",
-   "area": "Dun Dara",
+   "area": "The Wyrd",
    "steps": [
     {
      "type": "talk"
@@ -1506,7 +1506,7 @@
   {
    "id": 97,
    "name": "Walk the Night Alone",
-   "area": "Dun Dara",
+   "area": "The Wyrd",
    "steps": [
     {
      "type": "explore"
@@ -1743,7 +1743,7 @@
   {
    "id": 111,
    "name": "Ten Years Gone",
-   "area": "Abbey Road",
+   "area": "Dun Dara",
    "steps": [
     {
      "type": "talk"
@@ -1755,7 +1755,7 @@
   {
    "id": 112,
    "name": "Smog and Stone",
-   "area": "Abbey Road",
+   "area": "Dun Dara",
    "steps": [
     {
      "type": "explore"
@@ -1776,7 +1776,7 @@
   {
    "id": 113,
    "name": "Stone Smith",
-   "area": "Abbey Road",
+   "area": "Dun Dara",
    "steps": [
     {
      "type": "talk"
@@ -1833,7 +1833,7 @@
   {
    "id": 117,
    "name": "Throw Down the Gauntlet",
-   "area": "Outer Yard",
+   "area": "Abbey Road",
    "steps": [
     {
      "type": "explore"
@@ -1854,7 +1854,7 @@
   {
    "id": 118,
    "name": "Constant and True",
-   "area": "Outer Yard",
+   "area": "Abbey Road",
    "steps": [
     {
      "type": "explore"
@@ -1875,7 +1875,7 @@
   {
    "id": 119,
    "name": "Wisdom of Owls",
-   "area": "Outer Yard",
+   "area": "Abbey Road",
    "steps": [
     {
      "type": "talk"
@@ -2061,7 +2061,7 @@
   {
    "id": 131,
    "name": "Step Down",
-   "area": "Lake Shore",
+   "area": "Outer Yard",
    "steps": [
     {
      "type": "explore"
@@ -2076,7 +2076,7 @@
   {
    "id": 132,
    "name": "The Razor's Edge",
-   "area": "Lake Shore",
+   "area": "Outer Yard",
    "steps": [
     {
      "type": "explore"
@@ -2091,7 +2091,7 @@
   {
    "id": 133,
    "name": "The Simplest Answer",
-   "area": "Lake Shore",
+   "area": "Outer Yard",
    "steps": [
     {
      "type": "d_and_c"
@@ -2226,7 +2226,7 @@
   {
    "id": 140,
    "name": "Down in the Depths",
-   "area": "Deepwater",
+   "area": "Lake Shore",
    "steps": [
     {
      "type": "interact"
@@ -2244,7 +2244,7 @@
   {
    "id": 141,
    "name": "Get a Piece of the Rock",
-   "area": "Deepwater",
+   "area": "Lake Shore",
    "steps": [
     {
      "type": "explore"
@@ -2265,7 +2265,7 @@
   {
    "id": 142,
    "name": "A Piece of Mine",
-   "area": "Deepwater",
+   "area": "Lake Shore",
    "steps": [
     {
      "type": "explore"
@@ -2328,7 +2328,7 @@
   {
    "id": 145,
    "name": "Come A'Knocking at My Door",
-   "area": "The Catacombs",
+   "area": "Deepwater",
    "steps": [
     {
      "type": "interact"
@@ -2346,7 +2346,7 @@
   {
    "id": 146,
    "name": "Fear of the Dark",
-   "area": "The Catacombs",
+   "area": "Deepwater",
    "steps": [
     {
      "type": "d_and_c"
@@ -2361,7 +2361,7 @@
   {
    "id": 147,
    "name": "Revelations",
-   "area": "The Catacombs",
+   "area": "Deepwater",
    "steps": [
     {
      "type": "explore"
@@ -2379,7 +2379,7 @@
   {
    "id": 148,
    "name": "Running Free",
-   "area": "The Catacombs",
+   "area": "Catacombs",
    "steps": [
     {
      "type": "explore"
@@ -2394,7 +2394,7 @@
   {
    "id": 149,
    "name": "Another Life",
-   "area": "The Catacombs",
+   "area": "Catacombs",
    "steps": [
     {
      "type": "explore"
@@ -2415,7 +2415,7 @@
   {
    "id": 150,
    "name": "Drifter",
-   "area": "The Catacombs",
+   "area": "Catacombs",
    "steps": [
     {
      "type": "talk"
@@ -2427,7 +2427,7 @@
   {
    "id": 151,
    "name": "Hallowed Be Thy Name",
-   "area": "The Catacombs",
+   "area": "Catacombs",
    "steps": [
     {
      "type": "d_and_c"
@@ -2442,7 +2442,7 @@
   {
    "id": 152,
    "name": "Strange World",
-   "area": "The Catacombs",
+   "area": "Catacombs",
    "steps": [
     {
      "type": "interact"
@@ -2457,7 +2457,7 @@
   {
    "id": 153,
    "name": "Run Silent Run Deep",
-   "area": "Crystal Caves",
+   "area": "Catacombs",
    "steps": [
     {
      "type": "elite"
@@ -2475,7 +2475,7 @@
   {
    "id": 154,
    "name": "D\u00c3\u00a9j\u00c3\u00a0 Vu",
-   "area": "Crystal Caves",
+   "area": "Catacombs",
    "steps": [
     {
      "type": "explore"

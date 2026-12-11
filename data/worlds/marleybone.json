@@ -6,7 +6,7 @@
   {
    "id": 1,
    "name": "Sarcophagus Search",
-   "area": "Royal Museum",
+   "area": "Regent's Square",
    "steps": [
     {
      "type": "talk"
@@ -18,7 +18,7 @@
   {
    "id": 2,
    "name": "Not So Fast\u00e2\u0080\u00a6",
-   "area": "Digmoore Station",
+   "area": "Royal Museum",
    "steps": [
     {
      "type": "talk"
@@ -42,7 +42,7 @@
   {
    "id": 4,
    "name": "Back Up for Bones",
-   "area": "Hyde Park",
+   "area": "Digmoore Station",
    "steps": [
     {
      "type": "talk"
@@ -147,7 +147,7 @@
   {
    "id": 10,
    "name": "Out of Control",
-   "area": "Chelsea Court",
+   "area": "Digmoore Station",
    "steps": [
     {
      "type": "talk"
@@ -261,7 +261,7 @@
   {
    "id": 18,
    "name": "A Private Meeting",
-   "area": "Chelsea Court",
+   "area": "Digmoore Station",
    "steps": [
     {
      "type": "explore"
@@ -276,7 +276,7 @@
   {
    "id": 19,
    "name": "Ticket to the Ironworks",
-   "area": "Ironworks",
+   "area": "Digmoore Station",
    "steps": [
     {
      "type": "explore"
@@ -288,7 +288,7 @@
   {
    "id": 20,
    "name": "Internal Investigation",
-   "area": "Ironworks",
+   "area": "Digmoore Station",
    "steps": [
     {
      "type": "talk"
@@ -300,7 +300,7 @@
   {
    "id": 21,
    "name": "No Entry",
-   "area": "Ironworks",
+   "area": "The Ironworks",
    "steps": [
     {
      "type": "talk"
@@ -322,7 +322,7 @@
   {
    "id": 22,
    "name": "Gate Crashers",
-   "area": "Ironworks",
+   "area": "The Ironworks",
    "steps": [
     {
      "type": "talk"
@@ -360,7 +360,7 @@
   {
    "id": 24,
    "name": "Bully the Boss",
-   "area": "Ironworks",
+   "area": "The Ironworks",
    "steps": [
     {
      "type": "talk"
@@ -407,7 +407,7 @@
   {
    "id": 26,
    "name": "Ring the Alarm",
-   "area": "Newgate Prison",
+   "area": "Digmoore Station",
    "steps": [
     {
      "type": "talk"
@@ -419,7 +419,7 @@
   {
    "id": 27,
    "name": "Prison Break",
-   "area": "Newgate Prison",
+   "area": "Digmoore Station",
    "steps": [
     {
      "type": "talk"
@@ -431,7 +431,7 @@
   {
    "id": 28,
    "name": "Stop that Cat!",
-   "area": "Newgate Prison",
+   "area": "Scotland Yard Roof",
    "steps": [
     {
      "type": "explore"
@@ -461,7 +461,7 @@
   {
    "id": 29,
    "name": "Scratching Post",
-   "area": "Knight\u00e2\u0080\u0099s Court",
+   "area": "Newgate Prison",
    "steps": [
     {
      "type": "talk"
@@ -473,7 +473,7 @@
   {
    "id": 30,
    "name": "Wildcat Woes",
-   "area": "Knight\u00e2\u0080\u0099s Court",
+   "area": "Scotland Yard Roof",
    "steps": [
     {
      "type": "talk"
@@ -491,7 +491,7 @@
   {
    "id": 31,
    "name": "Cat Scratch Fever",
-   "area": "Knight\u00e2\u0080\u0099s Court",
+   "area": "Knight's Court",
    "steps": [
     {
      "type": "mob"
@@ -506,7 +506,7 @@
   {
    "id": 32,
    "name": "Investigation\u00e2\u0080\u00a6",
-   "area": "Knight\u00e2\u0080\u0099s Court",
+   "area": "Knight's Court",
    "steps": [
     {
      "type": "talk"
@@ -521,7 +521,7 @@
   {
    "id": 33,
    "name": "Location, Location\u00e2\u0080\u00a6",
-   "area": "Knight\u00e2\u0080\u0099s Court",
+   "area": "Knight's Court",
    "steps": [
     {
      "type": "talk"
@@ -536,7 +536,7 @@
   {
    "id": 34,
    "name": "Gimme a Hand",
-   "area": "Knight\u00e2\u0080\u0099s Court",
+   "area": "Knight's Court",
    "steps": [
     {
      "type": "explore"
@@ -554,7 +554,7 @@
   {
    "id": 35,
    "name": "Cross Examination",
-   "area": "Knight\u00e2\u0080\u0099s Court",
+   "area": "Knight's Court",
    "steps": [
     {
      "type": "talk"
@@ -569,7 +569,7 @@
   {
    "id": 36,
    "name": "Doctor of Deception",
-   "area": "Knight\u00e2\u0080\u0099s Court",
+   "area": "Knight's Court",
    "steps": [
     {
      "type": "explore"
@@ -587,7 +587,7 @@
   {
    "id": 37,
    "name": "Case Closed!",
-   "area": "Knight\u00e2\u0080\u0099s Court",
+   "area": "Knight's Court",
    "steps": [
     {
      "type": "talk"
@@ -599,7 +599,7 @@
   {
    "id": 38,
    "name": "Weird Science",
-   "area": "Katzenstein\u00e2\u0080\u0099s Lab",
+   "area": "Knight's Court",
    "steps": [
     {
      "type": "talk"
@@ -611,7 +611,7 @@
   {
    "id": 39,
    "name": "The Right Combination",
-   "area": "Katzenstein's Lab",
+   "area": "Scotland Yard Roof",
    "steps": [
     {
      "type": "talk"
@@ -640,7 +640,7 @@
   {
    "id": 41,
    "name": "Gate Is Enough",
-   "area": "Katzenstein\u00e2\u0080\u0099s Lab",
+   "area": "Katzenstein's Lab",
    "steps": [
     {
      "type": "talk"
@@ -713,7 +713,7 @@
   {
    "id": 45,
    "name": "Fetch Bones!",
-   "area": "Scotland Yard Roof",
+   "area": "Katzenstein's Lab",
    "steps": [
     {
      "type": "talk"
@@ -725,7 +725,7 @@
   {
    "id": 46,
    "name": "Stolen Away",
-   "area": "Royal Museum",
+   "area": "Scotland Yard Roof",
    "steps": [
     {
      "type": "boss"
@@ -741,7 +741,7 @@
   {
    "id": 47,
    "name": "Metal Madness",
-   "area": "Royal Museum",
+   "area": "Scotland Yard Roof",
    "steps": [
     {
      "type": "talk"

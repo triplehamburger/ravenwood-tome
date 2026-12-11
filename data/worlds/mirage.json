@@ -6,7 +6,7 @@
   {
    "id": 1,
    "name": "Post-Polaris Prognosis",
-   "area": "The Arcanum",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "talk"
@@ -60,7 +60,7 @@
   {
    "id": 3,
    "name": "Return from Ravenwood",
-   "area": "The Arcanum",
+   "area": "The Commons",
    "steps": [
     {
      "type": "talk"
@@ -105,7 +105,7 @@
   {
    "id": 5,
    "name": "Shifting Sands",
-   "area": "The Arcanum",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "interact"
@@ -334,7 +334,7 @@
   {
    "id": 20,
    "name": "Darkness in the Desert",
-   "area": "Alkali Barrows",
+   "area": "Caravan",
    "steps": [
     {
      "type": "talk"
@@ -346,7 +346,7 @@
   {
    "id": 21,
    "name": "Alkali Barrows",
-   "area": "Alkali Barrows",
+   "area": "Caravan",
    "steps": [
     {
      "type": "explore"
@@ -361,7 +361,7 @@
   {
    "id": 22,
    "name": "The Renegade Durvish",
-   "area": "Alkali Barrows",
+   "area": "Caravan",
    "steps": [
     {
      "type": "d_and_c"
@@ -520,7 +520,7 @@
   {
    "id": 31,
    "name": "Assistance from Aggrobah",
-   "area": "Aggrobah",
+   "area": "Alkali Barrows",
    "steps": [
     {
      "type": "explore"
@@ -541,7 +541,7 @@
   {
    "id": 32,
    "name": "City of Thieves",
-   "area": "Aggrobah",
+   "area": "Caravan",
    "steps": [
     {
      "type": "explore"
@@ -821,7 +821,7 @@
   {
    "id": 47,
    "name": "House Qhats",
-   "area": "Caterwaul Canyons",
+   "area": "Aggrobah",
    "steps": [
     {
      "type": "talk"
@@ -836,7 +836,7 @@
   {
    "id": 48,
    "name": "House Under Siege",
-   "area": "Caterwaul Canyons",
+   "area": "Aggrobah",
    "steps": [
     {
      "type": "talk"
@@ -854,7 +854,7 @@
   {
    "id": 49,
    "name": "The Count's Claim",
-   "area": "Caterwaul Canyons",
+   "area": "Aggrobah",
    "steps": [
     {
      "type": "talk"
@@ -872,7 +872,7 @@
   {
    "id": 50,
    "name": "The Chosen One",
-   "area": "Caterwaul Canyons",
+   "area": "Aggrobah",
    "steps": [
     {
      "type": "explore"
@@ -887,7 +887,7 @@
   {
    "id": 51,
    "name": "Trial of the Sand Wurms",
-   "area": "Caterwaul Canyons",
+   "area": "Aggrobah",
    "steps": [
     {
      "type": "d_and_c"
@@ -899,7 +899,7 @@
   {
    "id": 52,
    "name": "Cavern of the Wurm",
-   "area": "Caterwaul Canyons",
+   "area": "Aggrobah",
    "steps": [
     {
      "type": "mob"
@@ -1049,7 +1049,7 @@
   {
    "id": 59,
    "name": "A Growing Alliance",
-   "area": "Rubal Wastes",
+   "area": "Caterwaul Canyons",
    "steps": [
     {
      "type": "explore"
@@ -1064,7 +1064,7 @@
   {
    "id": 60,
    "name": "House Calixco",
-   "area": "Rubal Wastes",
+   "area": "Caterwaul Canyons",
    "steps": [
     {
      "type": "d_and_c"
@@ -1082,7 +1082,7 @@
   {
    "id": 61,
    "name": "The Mad Baron",
-   "area": "Rubal Wastes",
+   "area": "Chronoverge",
    "steps": [
     {
      "type": "explore"
@@ -1100,7 +1100,7 @@
   {
    "id": 62,
    "name": "Mission Impossible",
-   "area": "Rubal Wastes",
+   "area": "Caterwaul Canyons",
    "steps": [
     {
      "type": "cheat"
@@ -1122,7 +1122,7 @@
   {
    "id": 63,
    "name": "Secret of the Snakes",
-   "area": "Rubal Wastes",
+   "area": "Caterwaul Canyons",
    "steps": [
     {
      "type": "talk"
@@ -1143,7 +1143,7 @@
   {
    "id": 64,
    "name": "Into Istanboa",
-   "area": "Istanboa",
+   "area": "Caterwaul Canyons",
    "steps": [
     {
      "type": "talk"
@@ -1170,7 +1170,7 @@
   {
    "id": 65,
    "name": "Renegade Reptile",
-   "area": "Istanboa",
+   "area": "Rubal Wastes",
    "steps": [
     {
      "type": "talk"
@@ -1188,7 +1188,7 @@
   {
    "id": 66,
    "name": "Atrocious Architect",
-   "area": "Istanboa",
+   "area": "Rubal Wastes",
    "steps": [
     {
      "type": "explore"
@@ -1206,7 +1206,7 @@
   {
    "id": 67,
    "name": "Construction Junction",
-   "area": "Istanboa",
+   "area": "Rubal Wastes",
    "steps": [
     {
      "type": "mob"
@@ -1230,7 +1230,7 @@
   {
    "id": 68,
    "name": "Istanboa Was Catstantinople",
-   "area": "Istanboa",
+   "area": "Rubal Wastes",
    "steps": [
     {
      "type": "elite"
@@ -1252,7 +1252,7 @@
   {
    "id": 69,
    "name": "Hairkonnen Heiress",
-   "area": "Istanboa",
+   "area": "Rubal Wastes",
    "steps": [
     {
      "type": "explore"
@@ -1334,7 +1334,7 @@
   {
    "id": 73,
    "name": "The Baron's Last Stand",
-   "area": "Rubal Wastes",
+   "area": "Istanboa",
    "steps": [
     {
      "type": "mob"
@@ -1356,7 +1356,7 @@
   {
    "id": 74,
    "name": "Journey to Yakhal Mountain",
-   "area": "Yakhal Mountain",
+   "area": "Istanboa",
    "steps": [
     {
      "type": "explore"
@@ -1371,7 +1371,7 @@
   {
    "id": 75,
    "name": "Sayameez, If You Please",
-   "area": "Yakhal Mountain",
+   "area": "Istanboa",
    "steps": [
     {
      "type": "talk"
@@ -1389,7 +1389,7 @@
   {
    "id": 76,
    "name": "Rebels with a Cause",
-   "area": "Yakhal Mountain",
+   "area": "Istanboa",
    "steps": [
     {
      "type": "d_and_c"
@@ -1410,7 +1410,7 @@
   {
    "id": 77,
    "name": "The Ice Kennels",
-   "area": "Yakhal Mountain",
+   "area": "Rubal Wastes",
    "steps": [
     {
      "type": "talk"
@@ -1428,7 +1428,7 @@
   {
    "id": 78,
    "name": "The Rebel Rouser",
-   "area": "Yakhal Mountain",
+   "area": "Rubal Wastes",
    "steps": [
     {
      "type": "elite"
@@ -1450,7 +1450,7 @@
   {
    "id": 79,
    "name": "The Legend of Babble",
-   "area": "Yakhal Mountain",
+   "area": "Rubal Wastes",
    "steps": [
     {
      "type": "explore"
@@ -1495,7 +1495,7 @@
   {
    "id": 82,
    "name": "Halls of Confusion",
-   "area": "Rubal Wastes",
+   "area": "Yakhal Mountain",
    "steps": [
     {
      "type": "cheat"
@@ -1557,7 +1557,7 @@
   {
    "id": 85,
    "name": "The Aggrobah Alliance",
-   "area": "Aggrobah",
+   "area": "Rubal Wastes",
    "steps": [
     {
      "type": "talk"
@@ -1569,7 +1569,7 @@
   {
    "id": 86,
    "name": "Enemy at the Gate",
-   "area": "Aggrobah",
+   "area": "Rubal Wastes",
    "steps": [
     {
      "type": "cheat"
@@ -1584,7 +1584,7 @@
   {
    "id": 87,
    "name": "Thuggie Surprise",
-   "area": "Aggrobah",
+   "area": "Rubal Wastes",
    "steps": [
     {
      "type": "explore"
@@ -1602,7 +1602,7 @@
   {
    "id": 88,
    "name": "Monkey Business",
-   "area": "Aggrobah",
+   "area": "Rubal Wastes",
    "steps": [
     {
      "type": "explore"
@@ -1620,7 +1620,7 @@
   {
    "id": 89,
    "name": "Devinn the Drifter",
-   "area": "Caterwaul Canyons",
+   "area": "Yakhal Mountain",
    "steps": [
     {
      "type": "d_and_c"
@@ -1635,7 +1635,7 @@
   {
    "id": 90,
    "name": "Devinn's Dance Squad",
-   "area": "Caterwaul Canyons",
+   "area": "Yakhal Mountain",
    "steps": [
     {
      "type": "interact"
@@ -1653,7 +1653,7 @@
   {
    "id": 91,
    "name": "Just Dance",
-   "area": "Thieves Den",
+   "area": "Aggrobah",
    "steps": [
     {
      "type": "explore"
@@ -1671,7 +1671,7 @@
   {
    "id": 92,
    "name": "The Underden",
-   "area": "Thieves' Den",
+   "area": "Aggrobah",
    "steps": [
     {
      "type": "mob"
@@ -1696,7 +1696,7 @@
   {
    "id": 93,
    "name": "The Fortee Thieves",
-   "area": "Thieves Den",
+   "area": "Aggrobah",
    "steps": [
     {
      "type": "d_and_c"
@@ -1711,7 +1711,7 @@
   {
    "id": 94,
    "name": "Ali Baboon's Last Stand",
-   "area": "Thieves' Den",
+   "area": "Caterwaul Canyons",
    "steps": [
     {
      "type": "boss"
@@ -1730,7 +1730,7 @@
   {
    "id": 95,
    "name": "Rescuing Istar",
-   "area": "Thieves Den",
+   "area": "Caterwaul Canyons",
    "steps": [
     {
      "type": "explore"
@@ -1748,7 +1748,7 @@
   {
    "id": 96,
    "name": "The Djinn Conspiracy",
-   "area": "Caravan",
+   "area": "Thieves' Den",
    "steps": [
     {
      "type": "explore"
@@ -1763,7 +1763,7 @@
   {
    "id": 97,
    "name": "The Eerem Tablet",
-   "area": "Istanboa",
+   "area": "Thieves' Den",
    "steps": [
     {
      "type": "elite"
@@ -1791,7 +1791,7 @@
   {
    "id": 98,
    "name": "Home Within a Home",
-   "area": "Caravan",
+   "area": "Thieves' Den",
    "steps": [
     {
      "type": "talk"
@@ -1809,7 +1809,7 @@
   {
    "id": 99,
    "name": "Eerkala's Secret",
-   "area": "Eerem Palace",
+   "area": "Thieves' Den",
    "steps": [
     {
      "type": "d_and_c"
@@ -1836,7 +1836,7 @@
   {
    "id": 100,
    "name": "Seeking Hope",
-   "area": "Caravan",
+   "area": "Thieves' Den",
    "steps": [
     {
      "type": "talk"
@@ -1848,7 +1848,7 @@
   {
    "id": 101,
    "name": "Dispatch from Wizard City",
-   "area": "Wizard City",
+   "area": "Aggrobah",
    "steps": [
     {
      "type": "talk"
@@ -1860,7 +1860,7 @@
   {
    "id": 102,
    "name": "The Cabal's Code",
-   "area": "Wizard City",
+   "area": "Caravan",
    "steps": [
     {
      "type": "talk"
@@ -1878,7 +1878,7 @@
   {
    "id": 103,
    "name": "Darkkettle's Dark Business",
-   "area": "The Commons",
+   "area": "Caravan",
    "steps": [
     {
      "type": "explore"
@@ -1899,7 +1899,7 @@
   {
    "id": 104,
    "name": "Trial of the Understudy",
-   "area": "Arcanum",
+   "area": "Eerem Palace",
    "steps": [
     {
      "type": "talk"
@@ -1917,7 +1917,7 @@
   {
    "id": 105,
    "name": "History of the Cabal",
-   "area": "Arcanum",
+   "area": "Eerem Palace",
    "steps": [
     {
      "type": "explore"
@@ -1950,7 +1950,7 @@
   {
    "id": 107,
    "name": "Against Time",
-   "area": "Caterwaul Canyons",
+   "area": "The Commons",
    "steps": [
     {
      "type": "talk"
@@ -1962,7 +1962,7 @@
   {
    "id": 108,
    "name": "Zruvan Grotto",
-   "area": "Caravan",
+   "area": "The Commons",
    "steps": [
     {
      "type": "explore"
@@ -2002,7 +2002,7 @@
   {
    "id": 109,
    "name": "Slipping Time",
-   "area": "Caravan",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "talk"
@@ -2014,7 +2014,7 @@
   {
    "id": 110,
    "name": "Just Like Old Times",
-   "area": "Chronoverge",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "explore"
@@ -2032,7 +2032,7 @@
   {
    "id": 111,
    "name": "Confronting the Cabal",
-   "area": "Chronoverge",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "elite"
@@ -2054,7 +2054,7 @@
   {
    "id": 112,
    "name": "The Sands of Time",
-   "area": "Chronoverge",
+   "area": "Caravan",
    "steps": [
     {
      "type": "explore"
@@ -2087,7 +2087,7 @@
   {
    "id": 113,
    "name": "Showdown with Spider",
-   "area": "Chronoverge",
+   "area": "Caravan",
    "steps": [
     {
      "type": "interact"
@@ -2102,7 +2102,7 @@
   {
    "id": 114,
    "name": "Grandfather Spider",
-   "area": "Chronoverge",
+   "area": "Caravan",
    "steps": [
     {
      "type": "talk"
@@ -2121,7 +2121,7 @@
   {
    "id": 115,
    "name": "The Sands Restored",
-   "area": "Chronoverge",
+   "area": "Caterwaul Canyons",
    "steps": [
     {
      "type": "explore"
@@ -2136,7 +2136,7 @@
   {
    "id": 116,
    "name": "Lost and Found",
-   "area": "Ravenwood",
+   "area": "Caravan",
    "steps": [
     {
      "type": "talk"

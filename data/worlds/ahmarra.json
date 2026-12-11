@@ -48,7 +48,7 @@
   {
    "id": 3,
    "name": "Fog of Lore",
-   "area": "Old Ones Memories",
+   "area": "Dasein Estate",
    "steps": [
     {
      "type": "mob"
@@ -73,7 +73,7 @@
   {
    "id": 4,
    "name": "Chaos in Her Wake",
-   "area": "Bale Flotilla",
+   "area": "Dasein Estate",
    "steps": [
     {
      "type": "explore"
@@ -181,7 +181,7 @@
   {
    "id": 8,
    "name": "Here There Be Monsters",
-   "area": "Dangerous Whirlpool",
+   "area": "Bale Flotilla",
    "steps": [
     {
      "type": "explore"
@@ -281,7 +281,7 @@
   {
    "id": 12,
    "name": "Join the Dance",
-   "area": "Mock Turtle's Mock-Up",
+   "area": "Bale Flotilla",
    "steps": [
     {
      "type": "boss"
@@ -324,7 +324,7 @@
   {
    "id": 14,
    "name": "The Sinking City",
-   "area": "Western Sea",
+   "area": "Bale Flotilla",
    "steps": [
     {
      "type": "interact"
@@ -339,7 +339,7 @@
   {
    "id": 15,
    "name": "Theodolite Up My Life",
-   "area": "Flooded City",
+   "area": "Bale Flotilla",
    "steps": [
     {
      "type": "interact"
@@ -369,7 +369,7 @@
   {
    "id": 16,
    "name": "Edam Eb Tsum Secifircas",
-   "area": "Flooded City",
+   "area": "Bale Flotilla",
    "steps": [
     {
      "type": "explore"
@@ -387,7 +387,7 @@
   {
    "id": 17,
    "name": "Wonderful World of Words",
-   "area": "Flooded City",
+   "area": "Western Sea",
    "steps": [
     {
      "type": "explore"
@@ -549,7 +549,7 @@
   {
    "id": 23,
    "name": "Eep From the Deep",
-   "area": "Drowned Passage",
+   "area": "Flooded City",
    "steps": [
     {
      "type": "mob"
@@ -571,7 +571,7 @@
   {
    "id": 24,
    "name": "Wrath of the Deep",
-   "area": "Ritual of Sacrifice",
+   "area": "Flooded City",
    "steps": [
     {
      "type": "mob"
@@ -680,7 +680,7 @@
   {
    "id": 29,
    "name": "Oli Olo Toxin Spree!",
-   "area": "Final Tear",
+   "area": "Flooded City",
    "steps": [
     {
      "type": "explore"
@@ -732,7 +732,7 @@
   {
    "id": 31,
    "name": "Opening Gambit",
-   "area": "Western Sea",
+   "area": "Flooded City",
    "steps": [
     {
      "type": "talk"
@@ -759,7 +759,7 @@
   {
    "id": 32,
    "name": "Shadows of Shellion",
-   "area": "Island of the Storm",
+   "area": "Flooded City",
    "steps": [
     {
      "type": "shadow_photomancy"
@@ -783,7 +783,7 @@
   {
    "id": 33,
    "name": "Lightning in a Barrel",
-   "area": "Island of the Storm",
+   "area": "Flooded City",
    "steps": [
     {
      "type": "collect"
@@ -813,7 +813,7 @@
   {
    "id": 34,
    "name": "Never Say Dais",
-   "area": "Island of the Storm",
+   "area": "Flooded City",
    "steps": [
     {
      "type": "explore"
@@ -837,7 +837,7 @@
   {
    "id": 35,
    "name": "Wraith & Peace",
-   "area": "Island of the Storm",
+   "area": "Flooded City",
    "steps": [
     {
      "type": "explore"
@@ -870,7 +870,7 @@
   {
    "id": 36,
    "name": "A Lesson in Suffering",
-   "area": "Island of the Storm",
+   "area": "Flooded City",
    "steps": [
     {
      "type": "explore"
@@ -885,7 +885,7 @@
   {
    "id": 37,
    "name": "On the Origins of Evil",
-   "area": "Storm Manipulator",
+   "area": "Western Sea",
    "steps": [
     {
      "type": "elite"
@@ -955,7 +955,7 @@
   {
    "id": 40,
    "name": "Fuel for the Pyre",
-   "area": "Battery Farm",
+   "area": "Island of the Storm",
    "steps": [
     {
      "type": "explore"
@@ -1002,7 +1002,7 @@
   {
    "id": 43,
    "name": "Fighters on the Storm",
-   "area": "Storm Wall",
+   "area": "Island of the Storm",
    "steps": [
     {
      "type": "boss"
@@ -1027,7 +1027,7 @@
   {
    "id": 44,
    "name": "How the West Was Lost",
-   "area": "Western Sea",
+   "area": "Island of the Storm",
    "steps": [
     {
      "type": "talk"
@@ -1039,7 +1039,7 @@
   {
    "id": 45,
    "name": "Pirate Ship Combat",
-   "area": "Shellion Fleet",
+   "area": "Island of the Storm",
    "steps": [
     {
      "type": "mob"
@@ -1079,7 +1079,7 @@
   {
    "id": 46,
    "name": "The Petrified Forest",
-   "area": "Primal Archipelago",
+   "area": "Island of the Storm",
    "steps": [
     {
      "type": "explore"
@@ -1094,7 +1094,7 @@
   {
    "id": 47,
    "name": "Where For Art Thou, Bartleby?",
-   "area": "Primal Archipelago",
+   "area": "Island of the Storm",
    "steps": [
     {
      "type": "interact"
@@ -1112,7 +1112,7 @@
   {
    "id": 48,
    "name": "It's a Life... Tree!",
-   "area": "Primal Archipelago",
+   "area": "Island of the Storm",
    "steps": [
     {
      "type": "explore"
@@ -1133,7 +1133,7 @@
   {
    "id": 49,
    "name": "Terra Firma",
-   "area": "Primal Archipelago",
+   "area": "Island of the Storm",
    "steps": [
     {
      "type": "interact"
@@ -1157,7 +1157,7 @@
   {
    "id": 50,
    "name": "Collinear Move",
-   "area": "Primal Archipelago",
+   "area": "Island of the Storm",
    "steps": [
     {
      "type": "explore"
@@ -1193,7 +1193,7 @@
   {
    "id": 51,
    "name": "The Birds!",
-   "area": "Primal Archipelago",
+   "area": "Island of the Storm",
    "steps": [
     {
      "type": "explore"
@@ -1208,7 +1208,7 @@
   {
    "id": 52,
    "name": "Bye, Bye, Bird Clan",
-   "area": "Bird Shrine",
+   "area": "Island of the Storm",
    "steps": [
     {
      "type": "explore"
@@ -1236,7 +1236,7 @@
   {
    "id": 53,
    "name": "Of Tree We Sing",
-   "area": "Primal Archipelago",
+   "area": "Western Sea",
    "steps": [
     {
      "type": "explore"
@@ -1263,7 +1263,7 @@
   {
    "id": 54,
    "name": "Ain't It Grand?",
-   "area": "Primal Archipelago",
+   "area": "Western Sea",
    "steps": [
     {
      "type": "talk"
@@ -1284,7 +1284,7 @@
   {
    "id": 55,
    "name": "History101",
-   "area": "Primal Archipelago",
+   "area": "Western Sea",
    "steps": [
     {
      "type": "explore"
@@ -1335,7 +1335,7 @@
   {
    "id": 58,
    "name": "Flood Watch",
-   "area": "Drowned Hive",
+   "area": "Primal Archipelago",
    "steps": [
     {
      "type": "explore"
@@ -1429,7 +1429,7 @@
   {
    "id": 62,
    "name": "The Fault in the Stars",
-   "area": "Bale Flotilla",
+   "area": "Primal Archipelago",
    "steps": [
     {
      "type": "talk"
@@ -1459,7 +1459,7 @@
   {
    "id": 63,
    "name": "Star Seeking",
-   "area": "Eastern Sea",
+   "area": "Bird Shrine",
    "steps": [
     {
      "type": "shadow_photomancy"
@@ -1480,7 +1480,7 @@
   {
    "id": 64,
    "name": "The Nameless City",
-   "area": "Forbidden City",
+   "area": "Primal Archipelago",
    "steps": [
     {
      "type": "explore"
@@ -1504,7 +1504,7 @@
   {
    "id": 65,
    "name": "The Shadow Out of Time",
-   "area": "Akashic City (Blue)",
+   "area": "Primal Archipelago",
    "steps": [
     {
      "type": "interact"
@@ -1519,7 +1519,7 @@
   {
    "id": 66,
    "name": "Memory",
-   "area": "Forbidden City",
+   "area": "Primal Archipelago",
    "steps": [
     {
      "type": "myth_photomancy"
@@ -1558,7 +1558,7 @@
   {
    "id": 67,
    "name": "The Very Odd Folk",
-   "area": "Forbidden City",
+   "area": "Primal Archipelago",
    "steps": [
     {
      "type": "talk"
@@ -1573,7 +1573,7 @@
   {
    "id": 68,
    "name": "Dreams in the Eldritch House",
-   "area": "Bombshell Stockpile",
+   "area": "Primal Archipelago",
    "steps": [
     {
      "type": "mob"
@@ -1598,7 +1598,7 @@
   {
    "id": 69,
    "name": "The Era of Ascension",
-   "area": "Akashic City (Yellow)",
+   "area": "Primal Archipelago",
    "steps": [
     {
      "type": "talk"
@@ -1619,7 +1619,7 @@
   {
    "id": 70,
    "name": "The Alchemist",
-   "area": "Akashic City (Yellow)",
+   "area": "Primal Archipelago",
    "steps": [
     {
      "type": "talk"
@@ -1634,7 +1634,7 @@
   {
    "id": 71,
    "name": "The Lurking Fear",
-   "area": "Loveshack",
+   "area": "Primal Archipelago",
    "steps": [
     {
      "type": "explore"
@@ -1656,7 +1656,7 @@
   {
    "id": 72,
    "name": "The Unnameable",
-   "area": "Akashic City (Yellow)",
+   "area": "Primal Archipelago",
    "steps": [
     {
      "type": "explore"
@@ -1668,7 +1668,7 @@
   {
    "id": 73,
    "name": "The Books",
-   "area": "Akashic City (Yellow)",
+   "area": "Primal Archipelago",
    "steps": [
     {
      "type": "explore"
@@ -1692,7 +1692,7 @@
   {
    "id": 74,
    "name": "The Picture in the House",
-   "area": "Akashic City (Yellow)",
+   "area": "Bale Flotilla",
    "steps": [
     {
      "type": "interact"
@@ -1719,7 +1719,7 @@
   {
    "id": 75,
    "name": "The Evil Eldritchman",
-   "area": "Akashic City (Yellow)",
+   "area": "Eastern Sea",
    "steps": [
     {
      "type": "explore"
@@ -1740,7 +1740,7 @@
   {
    "id": 76,
    "name": "The Era of Prosperity",
-   "area": "Akashic City (Blue)",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "talk"
@@ -1767,7 +1767,7 @@
   {
    "id": 77,
    "name": "From Beyond",
-   "area": "Akashic City (Blue)",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "explore"
@@ -1791,7 +1791,7 @@
   {
    "id": 78,
    "name": "The King in Yellow",
-   "area": "Akashic City (Blue)",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "explore"
@@ -1818,7 +1818,7 @@
   {
    "id": 79,
    "name": "The Outsider",
-   "area": "Akashic City (Blue)",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "explore"
@@ -1839,7 +1839,7 @@
   {
    "id": 80,
    "name": "A Reminiscence of Zander",
-   "area": "Zander's Akasha",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "cheat"
@@ -1864,7 +1864,7 @@
   {
    "id": 81,
    "name": "The Late Eldritch and Their Facilities",
-   "area": "Akashic City (Blue)",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "puzzle"
@@ -1879,7 +1879,7 @@
   {
    "id": 82,
    "name": "The Downfall Era",
-   "area": "Akashic City (White)",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "talk"
@@ -1906,7 +1906,7 @@
   {
    "id": 83,
    "name": "Ex Oblivione",
-   "area": "Akashic City (White)",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "mob"
@@ -1927,7 +1927,7 @@
   {
    "id": 84,
    "name": "The Doom That Came to Ahmarra",
-   "area": "Akashic City (White)",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "explore"
@@ -1945,7 +1945,7 @@
   {
    "id": 85,
    "name": "The Shunned House",
-   "area": "Weapons Stockpile",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "elite"
@@ -1967,7 +1967,7 @@
   {
    "id": 86,
    "name": "The Terrible Old Man",
-   "area": "Akashic City (Yellow)",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "talk"
@@ -1994,7 +1994,7 @@
   {
    "id": 87,
    "name": "Beyond the Wall of Sleep",
-   "area": "Akashic City (White)",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "explore"
@@ -2006,7 +2006,7 @@
   {
    "id": 88,
    "name": "The Temple",
-   "area": "(Needs Dungeon Name)",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "elite"
@@ -2079,7 +2079,7 @@
   {
    "id": 91,
    "name": "The Statement of the Wizard",
-   "area": "Akashic City Usu",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "explore"
@@ -2130,7 +2130,7 @@
   {
    "id": 92,
    "name": "Jelly School",
-   "area": "Eastern Sea",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "talk"
@@ -2154,7 +2154,7 @@
   {
    "id": 93,
    "name": "Finding... Someone",
-   "area": "Eastern Sea",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "explore"
@@ -2175,7 +2175,7 @@
   {
    "id": 94,
    "name": "Sinking Feeling",
-   "area": "Eastern Sea",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "explore"
@@ -2187,7 +2187,7 @@
   {
    "id": 95,
    "name": "Untangling Nauts",
-   "area": "Nautilizer",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "elite"
@@ -2206,7 +2206,7 @@
   {
    "id": 96,
    "name": "In the Dark, They Wait",
-   "area": "Dark Water Trench",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "explore"
@@ -2218,7 +2218,7 @@
   {
    "id": 97,
    "name": "Animals Crossing",
-   "area": "Dark Water Trench",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "explore"
@@ -2230,7 +2230,7 @@
   {
    "id": 98,
    "name": "The Worms Crawl in...",
-   "area": "Trench Crossing",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "interact"
@@ -2258,7 +2258,7 @@
   {
    "id": 99,
    "name": "Ghosts of the Storm",
-   "area": "Dark Water Trench",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "explore"
@@ -2273,7 +2273,7 @@
   {
    "id": 100,
    "name": "Poe & Foe",
-   "area": "Underwater Crevice",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "interact"
@@ -2287,7 +2287,7 @@
   {
    "id": 101,
    "name": "The Beast Below",
-   "area": "Underwater Vortex",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "interact"
@@ -2301,7 +2301,7 @@
   {
    "id": 102,
    "name": "Tidal Whiplash",
-   "area": "Dark Water Trench",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "shadow_photomancy"
@@ -2316,7 +2316,7 @@
   {
    "id": 103,
    "name": "Mael-Ohm",
-   "area": "Skall of Faith",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "interact"
@@ -2344,7 +2344,7 @@
   {
    "id": 104,
    "name": "Depth Charge!",
-   "area": "Dark Water Trench",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "cantrip"
@@ -2371,7 +2371,7 @@
   {
    "id": 105,
    "name": "The Laws of Distraction",
-   "area": "Dark Water Trench",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "d_and_c"
@@ -2386,7 +2386,7 @@
   {
    "id": 106,
    "name": "Kap's Last Scrape",
-   "area": "Dark Water Trench",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "explore"
@@ -2398,7 +2398,7 @@
   {
    "id": 107,
    "name": "Kapden Crunch",
-   "area": "Skall of War",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "interact"
@@ -2412,7 +2412,7 @@
   {
    "id": 108,
    "name": "Crossing Over",
-   "area": "Dark Water Trench",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "explore"
@@ -2424,7 +2424,7 @@
   {
    "id": 109,
    "name": "...The Worms Crawl Out",
-   "area": "Second Crossing",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "interact"
@@ -2452,7 +2452,7 @@
   {
    "id": 110,
    "name": "Eternal Judgement",
-   "area": "Dark Water Trench",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "talk"
@@ -2482,7 +2482,7 @@
   {
    "id": 111,
    "name": "Final Judgment",
-   "area": "Skall of Judgement",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "interact"
@@ -2496,7 +2496,7 @@
   {
    "id": 112,
    "name": "Checkmate",
-   "area": "Eastern Sea",
+   "area": "Forbidden City",
    "steps": [
     {
      "type": "explore"
@@ -2514,7 +2514,7 @@
   {
    "id": 113,
    "name": "Bloop vs. Sinek",
-   "area": "Monster Chasm",
+   "area": "Akashic City Usu",
    "steps": [
     {
      "type": "mob"
@@ -2545,7 +2545,7 @@
   {
    "id": 114,
    "name": "Requiem",
-   "area": "Arcanum",
+   "area": "Eastern Sea",
    "steps": [
     {
      "type": "explore"

@@ -6,7 +6,7 @@
   {
    "id": 1,
    "name": "Old is New Again",
-   "area": "Arcanum / Caravan / Alkali Barrows / Thieves' Den",
+   "area": "The Arcanum",
    "steps": [
     {
      "type": "talk"
@@ -54,7 +54,7 @@
   {
    "id": 2,
    "name": "La Mort Et Lemuria",
-   "area": "Ravenwood / Regents Square / Walruskberg / Forlorn Tayg",
+   "area": "Ravenwood",
    "steps": [
     {
      "type": "talk"
@@ -72,7 +72,7 @@
   {
    "id": 3,
    "name": "Metaphor All",
-   "area": "Ravenwood / Regents Square / Walruskberg / Forlorn Tayg",
+   "area": "Ravenwood",
    "steps": [
     {
      "type": "explore"
@@ -94,7 +94,7 @@
   {
    "id": 4,
    "name": "The Mountain of Badness",
-   "area": "Ravenwood / Regents Square / Walruskberg / Forlorn Tayg",
+   "area": "Ravenwood",
    "steps": [
     {
      "type": "explore"
@@ -119,7 +119,7 @@
   {
    "id": 5,
    "name": "Say The Magic Words",
-   "area": "Arcanum",
+   "area": "Ravenwood",
    "steps": [
     {
      "type": "talk"
@@ -137,7 +137,7 @@
   {
    "id": 6,
    "name": "The Lost Word",
-   "area": "Arcanum",
+   "area": "Ravenwood",
    "steps": [
     {
      "type": "explore"
@@ -171,7 +171,7 @@
   {
    "id": 7,
    "name": "Small World After All",
-   "area": "Arcanum",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "talk"
@@ -195,7 +195,7 @@
   {
    "id": 8,
    "name": "Lemur, Le Merrier",
-   "area": "Arcanum",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "talk"
@@ -213,7 +213,7 @@
   {
    "id": 9,
    "name": "Lord of the Ringtails",
-   "area": "Telos",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "explore"
@@ -234,7 +234,7 @@
   {
    "id": 10,
    "name": "Sancless Job",
-   "area": "Telos",
+   "area": "Arcanum",
    "steps": [
     {
      "type": "explore"
@@ -267,7 +267,7 @@
   {
    "id": 11,
    "name": "Where the Wildlands Are",
-   "area": "Wildlands",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "explore"
@@ -285,7 +285,7 @@
   {
    "id": 12,
    "name": "Looney Attunes",
-   "area": "Wildlands",
+   "area": "Telos",
    "steps": [
     {
      "type": "explore"
@@ -309,7 +309,7 @@
   {
    "id": 13,
    "name": "As Daseined",
-   "area": "Wildlands",
+   "area": "Telos",
    "steps": [
     {
      "type": "photomancy"
@@ -327,7 +327,7 @@
   {
    "id": 14,
    "name": "Tour De Telos",
-   "area": "Wildlands",
+   "area": "Telos",
    "steps": [
     {
      "type": "interact"
@@ -384,7 +384,7 @@
   {
    "id": 16,
    "name": "Welcome to Bearadise",
-   "area": "Ursai Village / Wildlands",
+   "area": "Wildlands",
    "steps": [
     {
      "type": "explore"
@@ -408,7 +408,7 @@
   {
    "id": 17,
    "name": "Bear Necessities",
-   "area": "Ursai Village / Wildlands",
+   "area": "Telos",
    "steps": [
     {
      "type": "talk"
@@ -438,7 +438,7 @@
   {
    "id": 18,
    "name": "Killapedeing Me Softly",
-   "area": "Ursai Village / Wildlands",
+   "area": "Wildlands",
    "steps": [
     {
      "type": "d_and_c"
@@ -462,7 +462,7 @@
   {
    "id": 19,
    "name": "Word, Sound & Power",
-   "area": "Ursai Village / Wildlands",
+   "area": "Ursai Village",
    "steps": [
     {
      "type": "talk"
@@ -486,7 +486,7 @@
   {
    "id": 20,
    "name": "Writ At Large",
-   "area": "Ursai Village / Wildlands",
+   "area": "Ursai Village",
    "steps": [
     {
      "type": "interact"
@@ -501,7 +501,7 @@
   {
    "id": 21,
    "name": "Real Lies",
-   "area": "Ursai Village / Wildlands",
+   "area": "Ursai Village",
    "steps": [
     {
      "type": "mob"
@@ -648,7 +648,7 @@
   {
    "id": 28,
    "name": "From One Darkness To The Next",
-   "area": "Telos / Wildlands",
+   "area": "Ursai Village",
    "steps": [
     {
      "type": "interact"
@@ -669,7 +669,7 @@
   {
    "id": 29,
    "name": "No Crane, No Gain",
-   "area": "Telos / Wildlands",
+   "area": "Ursai Village",
    "steps": [
     {
      "type": "mob"
@@ -690,7 +690,7 @@
   {
    "id": 30,
    "name": "Night Forest Of The Living Dead",
-   "area": "Night Forest",
+   "area": "Ursai Village",
    "steps": [
     {
      "type": "talk"
@@ -711,7 +711,7 @@
   {
    "id": 31,
    "name": "Gasp! Malughast!",
-   "area": "Night Forest",
+   "area": "Ursai Village",
    "steps": [
     {
      "type": "talk"
@@ -735,7 +735,7 @@
   {
    "id": 32,
    "name": "Savage Taunts Of Solomon Crane",
-   "area": "Night Forest",
+   "area": "Ursai Village",
    "steps": [
     {
      "type": "explore"
@@ -759,7 +759,7 @@
   {
    "id": 33,
    "name": "Scion, Sci-Off",
-   "area": "Night Forest",
+   "area": "Ursai Village",
    "steps": [
     {
      "type": "interact"
@@ -792,7 +792,7 @@
   {
    "id": 34,
    "name": "A Fool's Rules",
-   "area": "Night Forest",
+   "area": "Telos",
    "steps": [
     {
      "type": "explore"
@@ -807,7 +807,7 @@
   {
    "id": 35,
    "name": "Super Ghosts And Ghouls",
-   "area": "Night Forest",
+   "area": "Wildlands",
    "steps": [
     {
      "type": "explore"
@@ -844,7 +844,7 @@
   {
    "id": 37,
    "name": "Straight To The Wildlands",
-   "area": "Wildlands",
+   "area": "Night Forest",
    "steps": [
     {
      "type": "mob"
@@ -964,7 +964,7 @@
   {
    "id": 43,
    "name": "Being in the World",
-   "area": "Badlands",
+   "area": "Night Forest",
    "steps": [
     {
      "type": "interact"
@@ -988,7 +988,7 @@
   {
    "id": 44,
    "name": "The Duck Of Bronze",
-   "area": "Badlands",
+   "area": "Wildlands",
    "steps": [
     {
      "type": "collect"
@@ -1009,7 +1009,7 @@
   {
    "id": 45,
    "name": "Duck Savage Unbound!",
-   "area": "Badlands",
+   "area": "Wildlands",
    "steps": [
     {
      "type": "explore"
@@ -1024,7 +1024,7 @@
   {
    "id": 46,
    "name": "Onward!",
-   "area": "Badlands",
+   "area": "Night Forest",
    "steps": [
     {
      "type": "explore"
@@ -1039,7 +1039,7 @@
   {
    "id": 47,
    "name": "The Lost Realm Of Mandoria",
-   "area": "Mandoria",
+   "area": "Night Forest",
    "steps": [
     {
      "type": "mob"
@@ -1066,7 +1066,7 @@
   {
    "id": 48,
    "name": "The Search Continues",
-   "area": "Mandoria",
+   "area": "Night Forest",
    "steps": [
     {
      "type": "explore"
@@ -1078,7 +1078,7 @@
   {
    "id": 49,
    "name": "Meet The Manders",
-   "area": "Mandoria",
+   "area": "Night Forest",
    "steps": [
     {
      "type": "interact"
@@ -1094,7 +1094,7 @@
   {
    "id": 50,
    "name": "Mothly Hospitality",
-   "area": "Mandoria",
+   "area": "Telos",
    "steps": [
     {
      "type": "interact"
@@ -1115,7 +1115,7 @@
   {
    "id": 51,
    "name": "Palace of Malice",
-   "area": "Mandoria",
+   "area": "Badlands",
    "steps": [
     {
      "type": "explore"
@@ -1137,7 +1137,7 @@
   {
    "id": 52,
    "name": "The Dungeons of Moth-Amon",
-   "area": "Mandoria",
+   "area": "Badlands",
    "steps": [
     {
      "type": "explore"
@@ -1165,7 +1165,7 @@
   {
    "id": 53,
    "name": "Mandar The Superstitious",
-   "area": "Mandoria",
+   "area": "Badlands",
    "steps": [
     {
      "type": "explore"
@@ -1330,7 +1330,7 @@
   {
    "id": 61,
    "name": "Another Stone Down",
-   "area": "Telos / Badlands",
+   "area": "Mandoria",
    "steps": [
     {
      "type": "interact"
@@ -1348,7 +1348,7 @@
   {
    "id": 62,
    "name": "Skyfallen",
-   "area": "Telos / Badlands",
+   "area": "Mandoria",
    "steps": [
     {
      "type": "explore"
@@ -1366,7 +1366,7 @@
   {
    "id": 63,
    "name": "Emergency Repairs",
-   "area": "Telos / Badlands",
+   "area": "Mandoria",
    "steps": [
     {
      "type": "collect"
@@ -1390,7 +1390,7 @@
   {
    "id": 64,
    "name": "Welcome To The Sky",
-   "area": "Sky City",
+   "area": "Mandoria",
    "steps": [
     {
      "type": "talk"
@@ -1408,7 +1408,7 @@
   {
    "id": 65,
    "name": "The Tour You Know",
-   "area": "Sky City",
+   "area": "Mandoria",
    "steps": [
     {
      "type": "explore"
@@ -1447,7 +1447,7 @@
   {
    "id": 66,
    "name": "A Warm Welcome?",
-   "area": "Sky City",
+   "area": "Mandoria",
    "steps": [
     {
      "type": "mob"
@@ -1460,7 +1460,7 @@
   {
    "id": 67,
    "name": "The Secret Struggle",
-   "area": "Sky City",
+   "area": "Mandoria",
    "steps": [
     {
      "type": "explore"
@@ -1478,7 +1478,7 @@
   {
    "id": 68,
    "name": "Mongonium Heist",
-   "area": "Sky City",
+   "area": "Mandoria",
    "steps": [
     {
      "type": "mob"
@@ -1503,7 +1503,7 @@
   {
    "id": 69,
    "name": "To The Rescue!",
-   "area": "Sky City",
+   "area": "Mandoria",
    "steps": [
     {
      "type": "d_and_c"
@@ -1518,7 +1518,7 @@
   {
    "id": 70,
    "name": "There Goes The Neighborhood\u00e2\u0080\u00a6 Watch",
-   "area": "Sky City",
+   "area": "Mandoria",
    "steps": [
     {
      "type": "mob"
@@ -1543,7 +1543,7 @@
   {
    "id": 71,
    "name": "As The Mana Flows",
-   "area": "Sky City",
+   "area": "Mandoria",
    "steps": [
     {
      "type": "photomancy"
@@ -1558,7 +1558,7 @@
   {
    "id": 72,
    "name": "To Save Sky City!",
-   "area": "Sky City",
+   "area": "Mandoria",
    "steps": [
     {
      "type": "interact"
@@ -1576,7 +1576,7 @@
   {
    "id": 73,
    "name": "Morg Showdown!",
-   "area": "Sky City",
+   "area": "Mandoria",
    "steps": [
     {
      "type": "elite"
@@ -1601,7 +1601,7 @@
   {
    "id": 74,
    "name": "Down to Earth Again",
-   "area": "Sky City",
+   "area": "Mandoria",
    "steps": [
     {
      "type": "explore"
@@ -1619,7 +1619,7 @@
   {
    "id": 75,
    "name": "Heap of Trouble",
-   "area": "Heap",
+   "area": "Telos",
    "steps": [
     {
      "type": "interact"
@@ -1640,7 +1640,7 @@
   {
    "id": 76,
    "name": "Irregular Occurrence",
-   "area": "Heap",
+   "area": "Badlands",
    "steps": [
     {
      "type": "explore"
@@ -1658,7 +1658,7 @@
   {
    "id": 77,
    "name": "Pips Aplenty",
-   "area": "Heap",
+   "area": "Sky City",
    "steps": [
     {
      "type": "explore"
@@ -1679,7 +1679,7 @@
   {
    "id": 78,
    "name": "Crime and Punishment",
-   "area": "Heap",
+   "area": "Sky City",
    "steps": [
     {
      "type": "talk"
@@ -1709,7 +1709,7 @@
   {
    "id": 79,
    "name": "Prune Disgrace",
-   "area": "Heap",
+   "area": "Sky City",
    "steps": [
     {
      "type": "explore"
@@ -1721,7 +1721,7 @@
   {
    "id": 80,
    "name": "Prune's Day",
-   "area": "Heap",
+   "area": "Sky City",
    "steps": [
     {
      "type": "mob"
@@ -1740,7 +1740,7 @@
   {
    "id": 81,
    "name": "Dinner is for Closers",
-   "area": "Heap",
+   "area": "Sky City",
    "steps": [
     {
      "type": "explore"
@@ -1752,7 +1752,7 @@
   {
    "id": 82,
    "name": "Lock-Up, Up and Away!",
-   "area": "Heap",
+   "area": "Sky City",
    "steps": [
     {
      "type": "mob"
@@ -1777,7 +1777,7 @@
   {
    "id": 83,
    "name": "Nose for Clues",
-   "area": "Heap",
+   "area": "Sky City",
    "steps": [
     {
      "type": "pet"
@@ -1795,7 +1795,7 @@
   {
    "id": 84,
    "name": "Don't Fear Prim Reaper",
-   "area": "Heap",
+   "area": "Sky City",
    "steps": [
     {
      "type": "explore"
@@ -1816,7 +1816,7 @@
   {
    "id": 85,
    "name": "Charity for Clarity",
-   "area": "Wildlands",
+   "area": "Sky City",
    "steps": [
     {
      "type": "interact"
@@ -1843,7 +1843,7 @@
   {
    "id": 86,
    "name": "The Buzzing Brain",
-   "area": "Heap",
+   "area": "Sky City",
    "steps": [
     {
      "type": "explore"
@@ -1879,7 +1879,7 @@
   {
    "id": 87,
    "name": "Worst Criminal Ever",
-   "area": "Heap",
+   "area": "Sky City",
    "steps": [
     {
      "type": "explore"
@@ -1897,7 +1897,7 @@
   {
    "id": 88,
    "name": "Detective Mission",
-   "area": "Heap",
+   "area": "Sky City",
    "steps": [
     {
      "type": "explore"
@@ -1912,7 +1912,7 @@
   {
    "id": 89,
    "name": "The Dark is Eyeing",
-   "area": "Heap",
+   "area": "Sky City",
    "steps": [
     {
      "type": "mob"
@@ -1931,7 +1931,7 @@
   {
    "id": 90,
    "name": "Lion's Care",
-   "area": "Heap",
+   "area": "Sky City",
    "steps": [
     {
      "type": "explore"
@@ -1949,7 +1949,7 @@
   {
    "id": 91,
    "name": "Mind Sweeper",
-   "area": "Heap",
+   "area": "Sky City",
    "steps": [
     {
      "type": "elite"
@@ -1968,7 +1968,7 @@
   {
    "id": 92,
    "name": "Peace Meal",
-   "area": "Heap",
+   "area": "Telos",
    "steps": [
     {
      "type": "talk"
@@ -1986,7 +1986,7 @@
   {
    "id": 93,
    "name": "The More You Hero",
-   "area": "Telos",
+   "area": "Heap",
    "steps": [
     {
      "type": "interact"
@@ -2013,7 +2013,7 @@
   {
    "id": 94,
    "name": "Amazing Bass",
-   "area": "Telos",
+   "area": "Heap",
    "steps": [
     {
      "type": "talk"
@@ -2025,7 +2025,7 @@
   {
    "id": 95,
    "name": "Buck, Bantam, Bass",
-   "area": "Telos",
+   "area": "Heap",
    "steps": [
     {
      "type": "elite"
@@ -2050,7 +2050,7 @@
   {
    "id": 96,
    "name": "For Whom the Treble Tolls",
-   "area": "Telos",
+   "area": "Heap",
    "steps": [
     {
      "type": "explore"
@@ -2062,7 +2062,7 @@
   {
    "id": 97,
    "name": "Treble Alliance",
-   "area": "Telos",
+   "area": "Heap",
    "steps": [
     {
      "type": "mob"
@@ -2087,7 +2087,7 @@
   {
    "id": 98,
    "name": "Do Or Scion",
-   "area": "Telos",
+   "area": "Heap",
    "steps": [
     {
      "type": "explore"
@@ -2108,7 +2108,7 @@
   {
    "id": 99,
    "name": "To Err Is Hero",
-   "area": "Telos",
+   "area": "Heap",
    "steps": [
     {
      "type": "interact"
@@ -2123,7 +2123,7 @@
   {
    "id": 100,
    "name": "To Forgive, Dasein",
-   "area": "Telos",
+   "area": "Heap",
    "steps": [
     {
      "type": "challenge_boss"
@@ -2136,7 +2136,7 @@
   {
    "id": 101,
    "name": "The Next Thing",
-   "area": "Telos",
+   "area": "Heap",
    "steps": [
     {
      "type": "talk"

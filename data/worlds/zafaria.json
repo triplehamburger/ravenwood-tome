@@ -19,7 +19,7 @@
   {
    "id": 2,
    "name": "Natural Born Pyromancer",
-   "area": "Baobab Crossroads",
+   "area": "Ravenwood",
    "steps": [
     {
      "type": "talk"
@@ -31,7 +31,7 @@
   {
    "id": 3,
    "name": "Missing Class",
-   "area": "Baobab Crossroads",
+   "area": "Golem Court",
    "steps": [
     {
      "type": "talk"
@@ -107,7 +107,7 @@
   {
    "id": 9,
    "name": "Meet the Elephants",
-   "area": "Baobab Crown",
+   "area": "Baobab Crossroads",
    "steps": [
     {
      "type": "talk"
@@ -221,7 +221,7 @@
   {
    "id": 17,
    "name": "Into the Lion\u00e2\u0080\u0099s Jaws",
-   "area": "Baobab Crown",
+   "area": "Baobab Crossroads",
    "steps": [
     {
      "type": "talk"
@@ -233,7 +233,7 @@
   {
    "id": 18,
    "name": "In The Grass",
-   "area": "Savannah",
+   "area": "Baobab Crossroads",
    "steps": [
     {
      "type": "talk"
@@ -530,7 +530,7 @@
   {
    "id": 38,
    "name": "Fruit of Life",
-   "area": "Savannah",
+   "area": "Baobab Crossroads",
    "steps": [
     {
      "type": "interact"
@@ -548,7 +548,7 @@
   {
    "id": 39,
    "name": "Lioness Sleeps Tonight",
-   "area": "Savannah",
+   "area": "Baobab Crossroads",
    "steps": [
     {
      "type": "elite"
@@ -581,7 +581,7 @@
   {
    "id": 41,
    "name": "Book of Babalawo",
-   "area": "Savannah",
+   "area": "Baobab Crossroads",
    "steps": [
     {
      "type": "talk"
@@ -599,7 +599,7 @@
   {
    "id": 42,
    "name": "Local Treasures",
-   "area": "Savannah",
+   "area": "Baobab Crossroads",
    "steps": [
     {
      "type": "talk"
@@ -623,7 +623,7 @@
   {
    "id": 43,
    "name": "Off the Boil",
-   "area": "Savannah",
+   "area": "Baobab Crossroads",
    "steps": [
     {
      "type": "interact"
@@ -741,7 +741,7 @@
   {
    "id": 50,
    "name": "Coming to Zamunda",
-   "area": "Zamunda Outskirts",
+   "area": "Savannah",
    "steps": [
     {
      "type": "talk"
@@ -756,7 +756,7 @@
   {
    "id": 51,
    "name": "The Road to Zamunda",
-   "area": "Zamunda Outskirts",
+   "area": "Savannah",
    "steps": [
     {
      "type": "talk"
@@ -771,7 +771,7 @@
   {
    "id": 52,
    "name": "Chaos Rains",
-   "area": "Zamunda Outskirts",
+   "area": "Savannah",
    "steps": [
     {
      "type": "interact"
@@ -840,7 +840,7 @@
   {
    "id": 56,
    "name": "Muster the Troops",
-   "area": "Zamunda Outskirts",
+   "area": "Zamunda",
    "steps": [
     {
      "type": "interact"
@@ -948,7 +948,7 @@
   {
    "id": 62,
    "name": "Master of the River",
-   "area": "Zamunda",
+   "area": "Zamunda Outskirts",
    "steps": [
     {
      "type": "d_and_c"
@@ -963,7 +963,7 @@
   {
    "id": 63,
    "name": "Water Beats Fire",
-   "area": "Zamunda",
+   "area": "Zamunda Outskirts",
    "steps": [
     {
      "type": "mob"
@@ -981,7 +981,7 @@
   {
    "id": 64,
    "name": "Back on the Trail",
-   "area": "Zamunda",
+   "area": "Zamunda Outskirts",
    "steps": [
     {
      "type": "explore"
@@ -999,7 +999,7 @@
   {
    "id": 65,
    "name": "Snake in the Grass",
-   "area": "Zamunda",
+   "area": "Zamunda Outskirts",
    "steps": [
     {
      "type": "interact"
@@ -1191,7 +1191,7 @@
   {
    "id": 76,
    "name": "Lawn Ornament",
-   "area": "Zamunda",
+   "area": "Baobab Market",
    "steps": [
     {
      "type": "talk"
@@ -1209,7 +1209,7 @@
   {
    "id": 77,
    "name": "Give It Away Now",
-   "area": "Zamunda",
+   "area": "Savannah",
    "steps": [
     {
      "type": "interact"
@@ -1224,7 +1224,7 @@
   {
    "id": 78,
    "name": "Still Broke",
-   "area": "Zamunda",
+   "area": "Savannah",
    "steps": [
     {
      "type": "talk"
@@ -1245,7 +1245,7 @@
   {
    "id": 79,
    "name": "Drum Run",
-   "area": "Stone Town",
+   "area": "Baobab Market",
    "steps": [
     {
      "type": "interact"
@@ -1260,7 +1260,7 @@
   {
    "id": 80,
    "name": "On the Docks",
-   "area": "Stone Town",
+   "area": "Baobab Market",
    "steps": [
     {
      "type": "talk"
@@ -1515,7 +1515,7 @@
   {
    "id": 98,
    "name": "Fastest Hunk of Junk",
-   "area": "Waterfront",
+   "area": "Stone Town",
    "steps": [
     {
      "type": "explore"
@@ -1530,7 +1530,7 @@
   {
    "id": 99,
    "name": "Trail of the Trickster",
-   "area": "Waterfront",
+   "area": "Stone Town",
    "steps": [
     {
      "type": "mob"
@@ -1620,7 +1620,7 @@
   {
    "id": 104,
    "name": "Arrest That Man",
-   "area": "Waterfront",
+   "area": "Stone Town",
    "steps": [
     {
      "type": "explore"
@@ -1632,7 +1632,7 @@
   {
    "id": 105,
    "name": "Catching Shadows",
-   "area": "Waterfront",
+   "area": "Stone Town",
    "steps": [
     {
      "type": "interact"
@@ -1647,7 +1647,7 @@
   {
    "id": 106,
    "name": "Mission Impossible",
-   "area": "Waterfront",
+   "area": "Stone Town",
    "steps": [
     {
      "type": "d_and_c"
@@ -1747,7 +1747,7 @@
   {
    "id": 111,
    "name": "Hannibal\u00e2\u0080\u0099s Queen",
-   "area": "Waterfront",
+   "area": "Stone Town",
    "steps": [
     {
      "type": "talk"
@@ -1759,7 +1759,7 @@
   {
    "id": 112,
    "name": "You Can Jive",
-   "area": "Waterfront",
+   "area": "Stone Town",
    "steps": [
     {
      "type": "talk"
@@ -1772,7 +1772,7 @@
   {
    "id": 113,
    "name": "Dancing Queen",
-   "area": "Drum Jungle",
+   "area": "Stone Town",
    "steps": [
     {
      "type": "explore"
@@ -1787,7 +1787,7 @@
   {
    "id": 114,
    "name": "Lost in the Jungle",
-   "area": "Drum Jungle",
+   "area": "Waterfront",
    "steps": [
     {
      "type": "explore"
@@ -2102,7 +2102,7 @@
   {
    "id": 132,
    "name": "I Can See Clearly Now",
-   "area": "Elephant Graveyard",
+   "area": "Drum Jungle",
    "steps": [
     {
      "type": "interact"
@@ -2117,7 +2117,7 @@
   {
    "id": 133,
    "name": "Drum House",
-   "area": "Elephant Graveyard",
+   "area": "Drum Jungle",
    "steps": [
     {
      "type": "interact"
@@ -2391,7 +2391,7 @@
   {
    "id": 147,
    "name": "Wizard in the Mirror",
-   "area": "Mirror Lake",
+   "area": "Baobab Crown",
    "steps": [
     {
      "type": "explore"
@@ -2431,7 +2431,7 @@
   {
    "id": 148,
    "name": "Chasing Shadows",
-   "area": "Mirror Lake",
+   "area": "Baobab Crossroads",
    "steps": [
     {
      "type": "talk"

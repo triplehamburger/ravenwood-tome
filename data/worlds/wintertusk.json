@@ -6,7 +6,7 @@
   {
    "id": 1,
    "name": "Cold News",
-   "area": "Northguard",
+   "area": "The Commons",
    "steps": [
     {
      "type": "talk"
@@ -273,7 +273,7 @@
   {
    "id": 16,
    "name": "Austrilund Weekend",
-   "area": "Austrilund",
+   "area": "Hrundle Fjord",
    "steps": [
     {
      "type": "talk"
@@ -443,7 +443,7 @@
   {
    "id": 24,
    "name": "Into the Vestrilund",
-   "area": "Vestrilund",
+   "area": "Hrundle Fjord",
    "steps": [
     {
      "type": "talk"
@@ -633,7 +633,7 @@
   {
    "id": 34,
    "name": "Su Su Sudrilund",
-   "area": "Sudrilund",
+   "area": "Hrundle Fjord",
    "steps": [
     {
      "type": "talk"
@@ -776,7 +776,7 @@
   {
    "id": 40,
    "name": "Nordrilund Exposure",
-   "area": "Nordrilund",
+   "area": "Hrundle Fjord",
    "steps": [
     {
      "type": "talk"
@@ -867,7 +867,7 @@
   {
    "id": 44,
    "name": "Bones of the Earth",
-   "area": "Nordrilund",
+   "area": "Hrundle Fjord",
    "steps": [
     {
      "type": "explore"
@@ -879,7 +879,7 @@
   {
    "id": 45,
    "name": "Take the Low Road",
-   "area": "Nordrilund",
+   "area": "Nastrond",
    "steps": [
     {
      "type": "talk"
@@ -898,7 +898,7 @@
   {
    "id": 46,
    "name": "Hammer Don't Hurt 'Em",
-   "area": "Nordrilund",
+   "area": "Nastrond",
    "steps": [
     {
      "type": "talk"
@@ -923,7 +923,7 @@
   {
    "id": 47,
    "name": "Bridge to Nowhere",
-   "area": "Nordrilund",
+   "area": "Nastrond",
    "steps": [
     {
      "type": "talk"
@@ -948,7 +948,7 @@
   {
    "id": 48,
    "name": "A Hello to Arms",
-   "area": "Nordrilund",
+   "area": "Nastrond",
    "steps": [
     {
      "type": "talk"
@@ -967,7 +967,7 @@
   {
    "id": 49,
    "name": "The Magic Flute",
-   "area": "Nordrilund",
+   "area": "Nastrond",
    "steps": [
     {
      "type": "talk"
@@ -1023,7 +1023,7 @@
   {
    "id": 51,
    "name": "Winter News",
-   "area": "Nordrilund",
+   "area": "Hrundle Fjord",
    "steps": [
     {
      "type": "talk"

@@ -6,7 +6,7 @@
   {
    "id": 1,
    "name": "A Rough Start",
-   "area": "Arcanum",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "talk"
@@ -18,7 +18,7 @@
   {
    "id": 2,
    "name": "Broken Things",
-   "area": "Arcanum",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "explore"
@@ -49,7 +49,7 @@
   {
    "id": 3,
    "name": "Life & Lumies",
-   "area": "Lower Decks",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "talk"
@@ -91,7 +91,7 @@
   {
    "id": 4,
    "name": "Panopt-Outicon",
-   "area": "Arcanum",
+   "area": "Lower Decks",
    "steps": [
     {
      "type": "explore"
@@ -118,7 +118,7 @@
   {
    "id": 5,
    "name": "Bomb with the Wind",
-   "area": "Lower Decks",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "interact"
@@ -161,7 +161,7 @@
   {
    "id": 7,
    "name": "Plan B",
-   "area": "Arcanum",
+   "area": "Lower Decks",
    "steps": [
     {
      "type": "talk"
@@ -201,7 +201,7 @@
   {
    "id": 9,
    "name": "Into Darkness",
-   "area": "Arcanum",
+   "area": "Lower Decks",
    "steps": [
     {
      "type": "talk"
@@ -231,7 +231,7 @@
   {
    "id": 10,
    "name": "The More You Tarot",
-   "area": "Outsiders Camp",
+   "area": "Lower Decks",
    "steps": [
     {
      "type": "explore"
@@ -252,7 +252,7 @@
   {
    "id": 11,
    "name": "The You You Are",
-   "area": "Outsiders Camp",
+   "area": "Lower Decks",
    "steps": [
     {
      "type": "explore"
@@ -292,7 +292,7 @@
   {
    "id": 12,
    "name": "Inn and Out",
-   "area": "Graveholm",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "explore"
@@ -313,7 +313,7 @@
   {
    "id": 13,
    "name": "Dog Days",
-   "area": "Graveholm",
+   "area": "Outsiders Camp",
    "steps": [
     {
      "type": "talk"
@@ -340,7 +340,7 @@
   {
    "id": 14,
    "name": "Catching Strays",
-   "area": "Graveholm",
+   "area": "Outsiders Camp",
    "steps": [
     {
      "type": "explore"
@@ -358,7 +358,7 @@
   {
    "id": 15,
    "name": "The Sword and the Stone",
-   "area": "Graveholm",
+   "area": "Outsiders Camp",
    "steps": [
     {
      "type": "cheat"
@@ -576,7 +576,7 @@
   {
    "id": 24,
    "name": "To the Mortal Plain!",
-   "area": "Outsiders Camp",
+   "area": "Graveholm",
    "steps": [
     {
      "type": "interact"
@@ -597,7 +597,7 @@
   {
    "id": 25,
    "name": "Angry Mobs",
-   "area": "Mortal Plain",
+   "area": "Graveholm",
    "steps": [
     {
      "type": "mob"
@@ -612,7 +612,7 @@
   {
    "id": 26,
    "name": "Village Sheeple",
-   "area": "Mortal Plain",
+   "area": "Graveholm",
    "steps": [
     {
      "type": "talk"
@@ -624,7 +624,7 @@
   {
    "id": 27,
    "name": "My Enemy's Enemy",
-   "area": "Mortal Plain",
+   "area": "Graveholm",
    "steps": [
     {
      "type": "elite"
@@ -642,7 +642,7 @@
   {
    "id": 28,
    "name": "Missing List of Missing",
-   "area": "Mortal Plain",
+   "area": "Graveholm",
    "steps": [
     {
      "type": "talk"
@@ -663,7 +663,7 @@
   {
    "id": 29,
    "name": "The Recent Victim",
-   "area": "Mortal Plain",
+   "area": "Graveholm",
    "steps": [
     {
      "type": "explore"
@@ -702,7 +702,7 @@
   {
    "id": 30,
    "name": "The Future Victim?",
-   "area": "Mortal Plain",
+   "area": "Outsiders Camp",
    "steps": [
     {
      "type": "talk"
@@ -924,7 +924,7 @@
   {
    "id": 40,
    "name": "Night of the Wolves",
-   "area": "Outsiders Camp",
+   "area": "Mortal Plain",
    "steps": [
     {
      "type": "interact"
@@ -939,7 +939,7 @@
   {
    "id": 41,
    "name": "Blades of Gray",
-   "area": "Graveholm",
+   "area": "Mortal Plain",
    "steps": [
     {
      "type": "mob"
@@ -960,7 +960,7 @@
   {
    "id": 42,
    "name": "Into the Howling Lands",
-   "area": "Outsiders Camp",
+   "area": "Mortal Plain",
    "steps": [
     {
      "type": "interact"
@@ -978,7 +978,7 @@
   {
    "id": 43,
    "name": "Talking About Bruno",
-   "area": "Howling Lands",
+   "area": "Mortal Plain",
    "steps": [
     {
      "type": "explore"
@@ -990,7 +990,7 @@
   {
    "id": 44,
    "name": "Were-Bear Picnic",
-   "area": "Howling Lands",
+   "area": "Mortal Plain",
    "steps": [
     {
      "type": "elite"
@@ -1015,7 +1015,7 @@
   {
    "id": 45,
    "name": "There Won't Be Blood",
-   "area": "Howling Lands",
+   "area": "Mortal Plain",
    "steps": [
     {
      "type": "explore"
@@ -1033,7 +1033,7 @@
   {
    "id": 46,
    "name": "Seeking Glory",
-   "area": "Howling Lands",
+   "area": "Mortal Plain",
    "steps": [
     {
      "type": "collect"
@@ -1048,7 +1048,7 @@
   {
    "id": 47,
    "name": "Dog Fighting",
-   "area": "Howling Lands",
+   "area": "Mortal Plain",
    "steps": [
     {
      "type": "explore"
@@ -1072,7 +1072,7 @@
   {
    "id": 48,
    "name": "The Beasts Within",
-   "area": "Howling Lands",
+   "area": "Mortal Plain",
    "steps": [
     {
      "type": "cheat"
@@ -1087,7 +1087,7 @@
   {
    "id": 49,
    "name": "Branching Dialogue",
-   "area": "Howling Lands",
+   "area": "Mortal Plain",
    "steps": [
     {
      "type": "collect"
@@ -1108,7 +1108,7 @@
   {
    "id": 50,
    "name": "The Fourth Man",
-   "area": "Howling Lands",
+   "area": "Outsiders Camp",
    "steps": [
     {
      "type": "boss"
@@ -1123,7 +1123,7 @@
   {
    "id": 51,
    "name": "Wolfman Has Cards",
-   "area": "Howling Lands",
+   "area": "Graveholm",
    "steps": [
     {
      "type": "explore"
@@ -1135,7 +1135,7 @@
   {
    "id": 52,
    "name": "Were-Dunnit",
-   "area": "Howling Lands",
+   "area": "Outsiders Camp",
    "steps": [
     {
      "type": "collect"
@@ -1159,7 +1159,7 @@
   {
    "id": 53,
    "name": "To the Black Lagoon!",
-   "area": "Outsiders Camp",
+   "area": "Howling Lands",
    "steps": [
     {
      "type": "talk"
@@ -1177,7 +1177,7 @@
   {
    "id": 54,
    "name": "We Don't Need No Inculcation",
-   "area": "Black Lagoon",
+   "area": "Howling Lands",
    "steps": [
     {
      "type": "talk"
@@ -1195,7 +1195,7 @@
   {
    "id": 55,
    "name": "Scho No Mo'",
-   "area": "Black Lagoon",
+   "area": "Howling Lands",
    "steps": [
     {
      "type": "mob"
@@ -1213,7 +1213,7 @@
   {
    "id": 56,
    "name": "Substance of Shadow",
-   "area": "Black Lagoon",
+   "area": "Howling Lands",
    "steps": [
     {
      "type": "talk"
@@ -1234,7 +1234,7 @@
   {
    "id": 57,
    "name": "First, It Knocks",
-   "area": "Black Lagoon",
+   "area": "Howling Lands",
    "steps": [
     {
      "type": "explore"
@@ -1258,7 +1258,7 @@
   {
    "id": 58,
    "name": "Second, It Lies",
-   "area": "Black Lagoon",
+   "area": "Howling Lands",
    "steps": [
     {
      "type": "explore"
@@ -1282,7 +1282,7 @@
   {
    "id": 59,
    "name": "Third, It Devours",
-   "area": "Black Lagoon",
+   "area": "Howling Lands",
    "steps": [
     {
      "type": "explore"
@@ -1309,7 +1309,7 @@
   {
    "id": 60,
    "name": "The Sound of Malice",
-   "area": "Black Lagoon",
+   "area": "Howling Lands",
    "steps": [
     {
      "type": "explore"
@@ -1330,7 +1330,7 @@
   {
    "id": 61,
    "name": "Icks From the Pit",
-   "area": "Black Lagoon",
+   "area": "Howling Lands",
    "steps": [
     {
      "type": "talk"
@@ -1342,7 +1342,7 @@
   {
    "id": 62,
    "name": "Dreadtime Story",
-   "area": "Black Lagoon",
+   "area": "Howling Lands",
    "steps": [
     {
      "type": "mob"
@@ -1373,7 +1373,7 @@
   {
    "id": 63,
    "name": "Pay It Swordward",
-   "area": "Black Lagoon",
+   "area": "Howling Lands",
    "steps": [
     {
      "type": "talk"
@@ -1406,7 +1406,7 @@
   {
    "id": 64,
    "name": "The Vile Cup",
-   "area": "Black Lagoon",
+   "area": "Howling Lands",
    "steps": [
     {
      "type": "explore"
@@ -1430,7 +1430,7 @@
   {
    "id": 65,
    "name": "Student Protest",
-   "area": "Black Lagoon",
+   "area": "Outsiders Camp",
    "steps": [
     {
      "type": "explore"
@@ -1514,7 +1514,7 @@
   {
    "id": 68,
    "name": "To the Grave!",
-   "area": "Outsiders Camp",
+   "area": "Black Lagoon",
    "steps": [
     {
      "type": "talk"
@@ -1532,7 +1532,7 @@
   {
    "id": 69,
    "name": "Parliament Parler",
-   "area": "Graveholm",
+   "area": "Black Lagoon",
    "steps": [
     {
      "type": "interact"
@@ -1547,7 +1547,7 @@
   {
    "id": 70,
    "name": "Gray Robber",
-   "area": "Graveholm",
+   "area": "Black Lagoon",
    "steps": [
     {
      "type": "mob"
@@ -1578,7 +1578,7 @@
   {
    "id": 71,
    "name": "One Last Trip...",
-   "area": "Outsiders Camp",
+   "area": "Black Lagoon",
    "steps": [
     {
      "type": "interact"
@@ -1614,7 +1614,7 @@
   {
    "id": 73,
    "name": "Scholduggery",
-   "area": "Scholomance",
+   "area": "Black Lagoon",
    "steps": [
     {
      "type": "explore"
@@ -1629,7 +1629,7 @@
   {
    "id": 74,
    "name": "The Way Things Weren't",
-   "area": "Scholomance",
+   "area": "Black Lagoon",
    "steps": [
     {
      "type": "mob"
@@ -1654,7 +1654,7 @@
   {
    "id": 75,
    "name": "The Delusion of Choice",
-   "area": "Scholomance",
+   "area": "Black Lagoon",
    "steps": [
     {
      "type": "explore"
@@ -1675,7 +1675,7 @@
   {
    "id": 76,
    "name": "The Databrain That Wouldn't Die",
-   "area": "Scholomance",
+   "area": "Black Lagoon",
    "steps": [
     {
      "type": "explore"
@@ -1687,7 +1687,7 @@
   {
    "id": 77,
    "name": "Scholhouse Rock",
-   "area": "Scholomance",
+   "area": "Black Lagoon",
    "steps": [
     {
      "type": "cheat"
@@ -1718,7 +1718,7 @@
   {
    "id": 78,
    "name": "The Wrong of Creation",
-   "area": "Scholomance",
+   "area": "Black Lagoon",
    "steps": [
     {
      "type": "talk"

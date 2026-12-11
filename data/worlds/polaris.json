@@ -6,7 +6,7 @@
   {
    "id": 1,
    "name": "Head of the Class",
-   "area": "Wizard City",
+   "area": "The Commons",
    "steps": [
     {
      "type": "talk"
@@ -18,7 +18,7 @@
   {
    "id": 2,
    "name": "Pomp and Circumstance",
-   "area": "Wizard City",
+   "area": "The Commons",
    "steps": [
     {
      "type": "interact"
@@ -39,7 +39,7 @@
   {
    "id": 3,
    "name": "Tree Talk",
-   "area": "Wizard City",
+   "area": "Ravenwood",
    "steps": [
     {
      "type": "talk"
@@ -54,7 +54,7 @@
   {
    "id": 4,
    "name": "Where Land Meets the Sky",
-   "area": "Wizard City",
+   "area": "The Commons",
    "steps": [
     {
      "type": "talk"
@@ -66,7 +66,7 @@
   {
    "id": 5,
    "name": "Polaris Bound",
-   "area": "Walruskberg",
+   "area": "Ravenwood",
    "steps": [
     {
      "type": "explore"
@@ -132,7 +132,7 @@
   {
    "id": 9,
    "name": "Fishy Business",
-   "area": "Walruskberg",
+   "area": "Walruskberg Harbor",
    "steps": [
     {
      "type": "interact"
@@ -159,7 +159,7 @@
   {
    "id": 10,
    "name": "Poisson Party",
-   "area": "Walruskberg",
+   "area": "Walruskberg Harbor",
    "steps": [
     {
      "type": "explore"
@@ -171,7 +171,7 @@
   {
    "id": 11,
    "name": "Sea Chicken",
-   "area": "Walruskberg",
+   "area": "Walruskberg Harbor",
    "steps": [
     {
      "type": "talk"
@@ -208,7 +208,7 @@
   {
    "id": 12,
    "name": "Revolution Without a Leader",
-   "area": "Walruskberg",
+   "area": "Walruskberg Harbor",
    "steps": [
     {
      "type": "talk"
@@ -220,7 +220,7 @@
   {
    "id": 13,
    "name": "Private Dancer",
-   "area": "Walruskberg",
+   "area": "Walruskberg Harbor",
    "steps": [
     {
      "type": "talk"
@@ -381,7 +381,7 @@
   {
    "id": 20,
    "name": "The Imperial Palace",
-   "area": "Walruskberg",
+   "area": "Walruskberg Harbor",
    "steps": [
     {
      "type": "elite"
@@ -400,7 +400,7 @@
   {
    "id": 21,
    "name": "Into the Bleaks",
-   "area": "Forlorn Tayg",
+   "area": "Walruskberg",
    "steps": [
     {
      "type": "explore"
@@ -415,7 +415,7 @@
   {
    "id": 22,
    "name": "Hazards of the Road",
-   "area": "Forlorn Tayg",
+   "area": "Walruskberg",
    "steps": [
     {
      "type": "talk"
@@ -427,7 +427,7 @@
   {
    "id": 23,
    "name": "Highway Bullies",
-   "area": "Forlorn Tayg",
+   "area": "Walruskberg",
    "steps": [
     {
      "type": "d_and_c"
@@ -442,7 +442,7 @@
   {
    "id": 24,
    "name": "A Hand for a Handmaiden",
-   "area": "Forlorn Tayg",
+   "area": "Walruskberg",
    "steps": [
     {
      "type": "explore"
@@ -588,7 +588,7 @@
   {
    "id": 33,
    "name": "The Witch's Daughter",
-   "area": "River of Frozen Tears",
+   "area": "Forlorn Tayg",
    "steps": [
     {
      "type": "talk"
@@ -600,7 +600,7 @@
   {
    "id": 34,
    "name": "River of Frozen Tears",
-   "area": "River of Frozen Tears",
+   "area": "Forlorn Tayg",
    "steps": [
     {
      "type": "explore"
@@ -615,7 +615,7 @@
   {
    "id": 35,
    "name": "Don't Tease the Yeti",
-   "area": "River of Frozen Tears",
+   "area": "Forlorn Tayg",
    "steps": [
     {
      "type": "d_and_c"
@@ -630,7 +630,7 @@
   {
    "id": 36,
    "name": "The Other Yeti",
-   "area": "River of Frozen Tears",
+   "area": "Forlorn Tayg",
    "steps": [
     {
      "type": "explore"
@@ -654,7 +654,7 @@
   {
    "id": 37,
    "name": "Icefall",
-   "area": "River of Frozen Tears",
+   "area": "Forlorn Tayg",
    "steps": [
     {
      "type": "explore"
@@ -672,7 +672,7 @@
   {
    "id": 38,
    "name": "Sunless Shrine",
-   "area": "River of Frozen Tears",
+   "area": "Forlorn Tayg",
    "steps": [
     {
      "type": "explore"
@@ -775,7 +775,7 @@
   {
    "id": 44,
    "name": "Infiltrating Urville",
-   "area": "Urville Station",
+   "area": "River of Frozen Tears",
    "steps": [
     {
      "type": "talk"
@@ -787,7 +787,7 @@
   {
    "id": 45,
    "name": "The One Who Sees",
-   "area": "Urville Station",
+   "area": "River of Frozen Tears",
    "steps": [
     {
      "type": "explore"
@@ -802,7 +802,7 @@
   {
    "id": 46,
    "name": "Nostradonimus",
-   "area": "Urville Station",
+   "area": "River of Frozen Tears",
    "steps": [
     {
      "type": "elite"
@@ -817,7 +817,7 @@
   {
    "id": 47,
    "name": "A New Vision",
-   "area": "Urville Station",
+   "area": "River of Frozen Tears",
    "steps": [
     {
      "type": "talk"
@@ -829,7 +829,7 @@
   {
    "id": 48,
    "name": "Darling Clementine",
-   "area": "Urville Station",
+   "area": "River of Frozen Tears",
    "steps": [
     {
      "type": "explore"
@@ -936,7 +936,7 @@
   {
    "id": 55,
    "name": "Ivan's Charge",
-   "area": "Frigid Maw",
+   "area": "Urville Station",
    "steps": [
     {
      "type": "explore"
@@ -957,7 +957,7 @@
   {
    "id": 56,
    "name": "Into the Maw",
-   "area": "Frigid Maw",
+   "area": "Urville Station",
    "steps": [
     {
      "type": "explore"
@@ -972,7 +972,7 @@
   {
    "id": 57,
    "name": "The Pebble Trough",
-   "area": "Frigid Maw",
+   "area": "Urville Station",
    "steps": [
     {
      "type": "mob"
@@ -990,7 +990,7 @@
   {
    "id": 58,
    "name": "Secrets of the Mine",
-   "area": "Frigid Maw",
+   "area": "Urville Station",
    "steps": [
     {
      "type": "explore"
@@ -1005,7 +1005,7 @@
   {
    "id": 59,
    "name": "Charm of the Mine",
-   "area": "Frigid Maw",
+   "area": "Urville Station",
    "steps": [
     {
      "type": "explore"
@@ -1017,7 +1017,7 @@
   {
    "id": 60,
    "name": "Lair of the Pit Boss",
-   "area": "Frigid Maw",
+   "area": "Urville Station",
    "steps": [
     {
      "type": "boss"
@@ -1042,7 +1042,7 @@
   {
    "id": 61,
    "name": "Borealis Majoris",
-   "area": "Frigid Maw",
+   "area": "Urville Station",
    "steps": [
     {
      "type": "explore"
@@ -1084,7 +1084,7 @@
   {
    "id": 64,
    "name": "Back to the Witch's House",
-   "area": "The Arcanum",
+   "area": "Frigid Maw",
    "steps": [
     {
      "type": "talk"
@@ -1096,7 +1096,7 @@
   {
    "id": 65,
    "name": "The Arcanum",
-   "area": "The Arcanum",
+   "area": "Frigid Maw",
    "steps": [
     {
      "type": "explore"
@@ -1111,7 +1111,7 @@
   {
    "id": 66,
    "name": "Polaris in Perspective",
-   "area": "The Arcanum",
+   "area": "Frigid Maw",
    "steps": [
     {
      "type": "talk"
@@ -1123,7 +1123,7 @@
   {
    "id": 67,
    "name": "Arcanum Initiation",
-   "area": "The Arcanum",
+   "area": "Frigid Maw",
    "steps": [
     {
      "type": "explore"
@@ -1141,7 +1141,7 @@
   {
    "id": 68,
    "name": "Chasing a Shadow",
-   "area": "Avalon",
+   "area": "Frigid Maw",
    "steps": [
     {
      "type": "talk"
@@ -1153,7 +1153,7 @@
   {
    "id": 69,
    "name": "Morganthe's Legacy",
-   "area": "Avalon",
+   "area": "Frigid Maw",
    "steps": [
     {
      "type": "explore"
@@ -1171,7 +1171,7 @@
   {
    "id": 70,
    "name": "The Truth About Old Cob",
-   "area": "The Arcanum",
+   "area": "Frigid Maw",
    "steps": [
     {
      "type": "talk"
@@ -1183,7 +1183,7 @@
   {
    "id": 71,
    "name": "The Myth Scholar",
-   "area": "The Arcanum",
+   "area": "Frigid Maw",
    "steps": [
     {
      "type": "talk"
@@ -1195,7 +1195,7 @@
   {
    "id": 72,
    "name": "Spider's Spawn",
-   "area": "The Arcanum",
+   "area": "Urville Station",
    "steps": [
     {
      "type": "talk"
@@ -1207,7 +1207,7 @@
   {
    "id": 73,
    "name": "Knowledge and Information",
-   "area": "The Arcanum",
+   "area": "Urville Station",
    "steps": [
     {
      "type": "talk"
@@ -1219,7 +1219,7 @@
   {
    "id": 74,
    "name": "Ancient Insights",
-   "area": "Zafaria",
+   "area": "Forlorn Tayg",
    "steps": [
     {
      "type": "talk"
@@ -1231,7 +1231,7 @@
   {
    "id": 75,
    "name": "Cave of Bad Seeds",
-   "area": "Zafaria",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "boss"
@@ -1249,7 +1249,7 @@
   {
    "id": 76,
    "name": "Rasputin the Rat",
-   "area": "The Arcanum",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "talk"
@@ -1261,7 +1261,7 @@
   {
    "id": 77,
    "name": "Gemstone Secrets",
-   "area": "The Arcanum",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "talk"
@@ -1276,7 +1276,7 @@
   {
    "id": 78,
    "name": "The Desert Star",
-   "area": "Celestia",
+   "area": "Caliburn",
    "steps": [
     {
      "type": "explore"
@@ -1300,7 +1300,7 @@
   {
    "id": 79,
    "name": "The Auroracle's Riddle",
-   "area": "The Arcanum",
+   "area": "Caer Lyon",
    "steps": [
     {
      "type": "talk"
@@ -1312,7 +1312,7 @@
   {
    "id": 80,
    "name": "Sundering of Land and Sky",
-   "area": "Polaris",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "explore"
@@ -1351,7 +1351,7 @@
   {
    "id": 81,
    "name": "Story of the Sky Anchor",
-   "area": "The Arcanum",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "talk"
@@ -1363,7 +1363,7 @@
   {
    "id": 82,
    "name": "Hunting a Rat",
-   "area": "Fornlorn Tayg",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "talk"
@@ -1375,7 +1375,7 @@
   {
    "id": 83,
    "name": "Back to Walruskberg",
-   "area": "Walruskberg",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "talk"
@@ -1387,7 +1387,7 @@
   {
    "id": 84,
    "name": "The Empress and the Rat",
-   "area": "Walruskberg",
+   "area": "Savannah",
    "steps": [
     {
      "type": "talk"
@@ -1402,7 +1402,7 @@
   {
    "id": 85,
    "name": "The Kataba Iceblock",
-   "area": "Kataba Iceblock",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "interact"
@@ -1417,7 +1417,7 @@
   {
    "id": 86,
    "name": "Yummy Sushi",
-   "area": "Kataba Iceblock",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "interact"
@@ -1432,7 +1432,7 @@
   {
    "id": 87,
    "name": "Operation Icebath",
-   "area": "Kataba Iceblock",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "explore"
@@ -1444,7 +1444,7 @@
   {
    "id": 88,
    "name": "Iceblock Infiltration",
-   "area": "Kataba Iceblock",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "talk"
@@ -1481,7 +1481,7 @@
   {
    "id": 89,
    "name": "Rasputin's Surprises",
-   "area": "Kataba Iceblock",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "d_and_c"
@@ -1514,7 +1514,7 @@
   {
    "id": 90,
    "name": "Rise of the Titan",
-   "area": "Kataba Iceblock",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "explore"
@@ -1526,7 +1526,7 @@
   {
    "id": 91,
    "name": "The Titan Forge",
-   "area": "Kataba IceBlock",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "boss"
@@ -1545,7 +1545,7 @@
   {
    "id": 92,
    "name": "Chasing the Rat",
-   "area": "Kataba Iceblock",
+   "area": "Forlorn Tayg",
    "steps": [
     {
      "type": "talk"
@@ -1560,7 +1560,7 @@
   {
    "id": 93,
    "name": "Voyage of the Kalypso",
-   "area": "Kataba Iceblock",
+   "area": "Walruskberg",
    "steps": [
     {
      "type": "interact"
@@ -1585,7 +1585,7 @@
   {
    "id": 94,
    "name": "Climbing the Peaks",
-   "area": "Borealis Peaks",
+   "area": "Walruskberg Harbor",
    "steps": [
     {
      "type": "explore"
@@ -1597,7 +1597,7 @@
   {
    "id": 95,
    "name": "The Jeweled Slopes",
-   "area": "Borealis Peaks",
+   "area": "Kataba IceBlock",
    "steps": [
     {
      "type": "boss"
@@ -1625,7 +1625,7 @@
   {
    "id": 96,
    "name": "Saving the Sky Anchor",
-   "area": "Borealis Peaks",
+   "area": "Kataba IceBlock",
    "steps": [
     {
      "type": "talk"
@@ -1637,7 +1637,7 @@
   {
    "id": 97,
    "name": "Horizon Hold",
-   "area": "Sky Anchor Peak",
+   "area": "Kataba IceBlock",
    "steps": [
     {
      "type": "cheat"
@@ -1649,7 +1649,7 @@
   {
    "id": 98,
    "name": "Back to the Arcanum",
-   "area": "Borealis Peaks",
+   "area": "Kataba IceBlock",
    "steps": [
     {
      "type": "explore"

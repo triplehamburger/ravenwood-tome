@@ -6,7 +6,7 @@
   {
    "id": 1,
    "name": "To the Registrar",
-   "area": "Wizard City",
+   "area": "The Commons",
    "steps": [
     {
      "type": "talk"
@@ -18,7 +18,7 @@
   {
    "id": 2,
    "name": "Exchange Student",
-   "area": "Wizard City",
+   "area": "Ravenwood",
    "steps": [
     {
      "type": "talk"
@@ -126,7 +126,7 @@
   {
    "id": 9,
    "name": "Goblin Up",
-   "area": "Pegasus Place",
+   "area": "Pigswick Academy",
    "steps": [
     {
      "type": "mob"
@@ -141,7 +141,7 @@
   {
    "id": 10,
    "name": "Hey Verne!",
-   "area": "Pegasus Place",
+   "area": "Pigswick Academy",
    "steps": [
     {
      "type": "talk"
@@ -252,7 +252,7 @@
   {
    "id": 18,
    "name": "Return To Verne",
-   "area": "Pegasus Place",
+   "area": "Pigswick Academy",
    "steps": [
     {
      "type": "talk"
@@ -504,7 +504,7 @@
   {
    "id": 33,
    "name": "Green Thumb",
-   "area": "Tanglewood Way",
+   "area": "Pigswick Academy",
    "steps": [
     {
      "type": "explore"

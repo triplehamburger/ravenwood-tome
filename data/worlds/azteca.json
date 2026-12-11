@@ -6,7 +6,7 @@
   {
    "id": 1,
    "name": "First Star I See Tonight",
-   "area": "Ravenwood / Regent's Square",
+   "area": "Ravenwood",
    "steps": [
     {
      "type": "interact"
@@ -27,7 +27,7 @@
   {
    "id": 2,
    "name": "A Little Knowledge",
-   "area": "Ravenwood / Regent's Square",
+   "area": "Royal Museum",
    "steps": [
     {
      "type": "talk"
@@ -42,7 +42,7 @@
   {
    "id": 3,
    "name": "Way of the Dodo",
-   "area": "Ravenwood / Regent's Square",
+   "area": "Royal Museum",
    "steps": [
     {
      "type": "interact"
@@ -57,7 +57,7 @@
   {
    "id": 4,
    "name": "Land Before Time",
-   "area": "Ravenwood / Regent's Square",
+   "area": "Royal Museum",
    "steps": [
     {
      "type": "talk"
@@ -69,7 +69,7 @@
   {
    "id": 5,
    "name": "Life Finds a Way",
-   "area": "The Commons",
+   "area": "Ravenwood",
    "steps": [
     {
      "type": "talk"
@@ -81,7 +81,7 @@
   {
    "id": 6,
    "name": "Million Years in the Making",
-   "area": "The Zocalo",
+   "area": "The Commons",
    "steps": [
     {
      "type": "talk"
@@ -120,7 +120,7 @@
   {
    "id": 9,
    "name": "Toward Shadowed Places",
-   "area": "Three Points",
+   "area": "The Zocalo",
    "steps": [
     {
      "type": "explore"
@@ -135,7 +135,7 @@
   {
    "id": 10,
    "name": "A Stranger in Paradise",
-   "area": "Three Points",
+   "area": "The Zocalo",
    "steps": [
     {
      "type": "talk"
@@ -174,7 +174,7 @@
   {
    "id": 12,
    "name": "Break Stuff",
-   "area": "Cenote",
+   "area": "Three Points",
    "steps": [
     {
      "type": "interact"
@@ -219,7 +219,7 @@
   {
    "id": 15,
    "name": "Back from the Brink",
-   "area": "The Zocalo",
+   "area": "Cenote",
    "steps": [
     {
      "type": "talk"
@@ -243,7 +243,7 @@
   {
    "id": 17,
    "name": "Trouble in Paradise",
-   "area": "Three Points",
+   "area": "The Zocalo",
    "steps": [
     {
      "type": "explore"
@@ -255,7 +255,7 @@
   {
    "id": 18,
    "name": "The Black Sun's Wake",
-   "area": "Three Points",
+   "area": "The Zocalo",
    "steps": [
     {
      "type": "mob"
@@ -280,7 +280,7 @@
   {
    "id": 19,
    "name": "Tides of Dreads",
-   "area": "Three Points",
+   "area": "The Zocalo",
    "steps": [
     {
      "type": "talk"
@@ -292,7 +292,7 @@
   {
    "id": 20,
    "name": "The Highway",
-   "area": "Three Points",
+   "area": "The Zocalo",
    "steps": [
     {
      "type": "talk"
@@ -307,7 +307,7 @@
   {
    "id": 21,
    "name": "Outsider",
-   "area": "Three Points",
+   "area": "The Zocalo",
    "steps": [
     {
      "type": "interact"
@@ -325,7 +325,7 @@
   {
    "id": 22,
    "name": "King of Fang and Claw",
-   "area": "Cenote",
+   "area": "Three Points",
    "steps": [
     {
      "type": "explore"
@@ -340,7 +340,7 @@
   {
    "id": 23,
    "name": "Black Orchid",
-   "area": "Cenote",
+   "area": "Three Points",
    "steps": [
     {
      "type": "mob"
@@ -455,7 +455,7 @@
   {
    "id": 29,
    "name": "Day Watch",
-   "area": "Three Points",
+   "area": "Cenote",
    "steps": [
     {
      "type": "talk"
@@ -467,7 +467,7 @@
   {
    "id": 30,
    "name": "Center of the Sun",
-   "area": "Three Points",
+   "area": "Cenote",
    "steps": [
     {
      "type": "explore"
@@ -479,7 +479,7 @@
   {
    "id": 31,
    "name": "The Clamor and the Chaos",
-   "area": "Three Points",
+   "area": "Cenote",
    "steps": [
     {
      "type": "elite"
@@ -531,7 +531,7 @@
   {
    "id": 34,
    "name": "The Truth May Vary",
-   "area": "Mangrove Marsh",
+   "area": "Three Points",
    "steps": [
     {
      "type": "talk"
@@ -543,7 +543,7 @@
   {
    "id": 35,
    "name": "Screams All Sound the Same",
-   "area": "Mangrove Marsh",
+   "area": "Three Points",
    "steps": [
     {
      "type": "mob"
@@ -564,7 +564,7 @@
   {
    "id": 36,
    "name": "Don't Know If I Am Wrong",
-   "area": "Mangrove Marsh",
+   "area": "Three Points",
    "steps": [
     {
      "type": "mob"
@@ -718,7 +718,7 @@
   {
    "id": 45,
    "name": "My Only Hope",
-   "area": "Saltmeadow Swamp",
+   "area": "Mangrove Marsh",
    "steps": [
     {
      "type": "explore"
@@ -739,7 +739,7 @@
   {
    "id": 46,
    "name": "Rattle and Horn",
-   "area": "Saltmeadow Swamp",
+   "area": "Mangrove Marsh",
    "steps": [
     {
      "type": "explore"
@@ -751,7 +751,7 @@
   {
    "id": 47,
    "name": "Funky Monkey",
-   "area": "Saltmeadow Swamp",
+   "area": "Mangrove Marsh",
    "steps": [
     {
      "type": "mob"
@@ -1019,7 +1019,7 @@
   {
    "id": 63,
    "name": "Under the Spear",
-   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "area": "Saltmeadow Swamp",
    "steps": [
     {
      "type": "talk"
@@ -1031,7 +1031,7 @@
   {
    "id": 64,
    "name": "Shadow of the Past",
-   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "area": "Saltmeadow Swamp",
    "steps": [
     {
      "type": "talk"
@@ -1043,7 +1043,7 @@
   {
    "id": 65,
    "name": "Hungry Like the Lizard",
-   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "area": "Saltmeadow Swamp",
    "steps": [
     {
      "type": "mob"
@@ -1064,7 +1064,7 @@
   {
    "id": 66,
    "name": "Into the Marsh",
-   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "area": "Saltmeadow Swamp",
    "steps": [
     {
      "type": "interact"
@@ -1088,7 +1088,7 @@
   {
    "id": 67,
    "name": "King and Stoneheart",
-   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "area": "Saltmeadow Swamp",
    "steps": [
     {
      "type": "talk"
@@ -1106,7 +1106,7 @@
   {
    "id": 68,
    "name": "Slow and Steady",
-   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "area": "The Zocalo",
    "steps": [
     {
      "type": "talk"
@@ -1118,7 +1118,7 @@
   {
    "id": 69,
    "name": "Carnosaur",
-   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "area": "Three Points",
    "steps": [
     {
      "type": "talk"
@@ -1130,7 +1130,7 @@
   {
    "id": 70,
    "name": "Journey to the Cenote of the Earth",
-   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "area": "Three Points",
    "steps": [
     {
      "type": "mob"
@@ -1154,7 +1154,7 @@
   {
    "id": 71,
    "name": "Grave Concerns",
-   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "area": "Three Points",
    "steps": [
     {
      "type": "talk"
@@ -1166,7 +1166,7 @@
   {
    "id": 72,
    "name": "13 Death",
-   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "area": "Three Points",
    "steps": [
     {
      "type": "d_and_c"
@@ -1190,7 +1190,7 @@
   {
    "id": 73,
    "name": "The Hour of Dark Dawn",
-   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "area": "The Zocalo",
    "steps": [
     {
      "type": "talk"
@@ -1202,7 +1202,7 @@
   {
    "id": 74,
    "name": "Apocalypto Now",
-   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "area": "The Zocalo",
    "steps": [
     {
      "type": "explore"
@@ -1220,7 +1220,7 @@
   {
    "id": 75,
    "name": "Hollow at the Core",
-   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "area": "The Zocalo",
    "steps": [
     {
      "type": "explore"
@@ -1253,7 +1253,7 @@
   {
    "id": 76,
    "name": "King of the Lost",
-   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "area": "The Zocalo",
    "steps": [
     {
      "type": "talk"
@@ -1265,7 +1265,7 @@
   {
    "id": 77,
    "name": "How Do Dinosaurs Fly?",
-   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "area": "The Zocalo",
    "steps": [
     {
      "type": "interact"
@@ -1286,7 +1286,7 @@
   {
    "id": 78,
    "name": "Flying Boats Need Rudders",
-   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "area": "The Zocalo",
    "steps": [
     {
      "type": "talk"
@@ -1298,7 +1298,7 @@
   {
    "id": 79,
    "name": "Welcome to the Monkey House",
-   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "area": "The Zocalo",
    "steps": [
     {
      "type": "d_and_c"
@@ -1313,7 +1313,7 @@
   {
    "id": 80,
    "name": "The Monkey and the Serpent",
-   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "area": "Three Points",
    "steps": [
     {
      "type": "explore"
@@ -1334,7 +1334,7 @@
   {
    "id": 81,
    "name": "Tail Rudder",
-   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "area": "The Zocalo",
    "steps": [
     {
      "type": "interact"
@@ -1349,7 +1349,7 @@
   {
    "id": 82,
    "name": "Secret of the Winds",
-   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "area": "The Zocalo",
    "steps": [
     {
      "type": "boss"
@@ -1370,7 +1370,7 @@
   {
    "id": 83,
    "name": "How Do Dinosaurs Build a Raft",
-   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "area": "Saltmeadow Swamp",
    "steps": [
     {
      "type": "explore"
@@ -1388,7 +1388,7 @@
   {
    "id": 84,
    "name": "Mystics of a Feather",
-   "area": "Cenote / Zocalo / Three Points / Mangrove Marsh / Saltmeadow Swamp",
+   "area": "Saltmeadow Swamp",
    "steps": [
     {
      "type": "talk"
@@ -1400,7 +1400,7 @@
   {
    "id": 85,
    "name": "Fine Furry Friend",
-   "area": "Zultun Dock",
+   "area": "Saltmeadow Swamp",
    "steps": [
     {
      "type": "interact"
@@ -1415,7 +1415,7 @@
   {
    "id": 86,
    "name": "Sideways",
-   "area": "Zultun Dock",
+   "area": "The Zocalo",
    "steps": [
     {
      "type": "elite"
@@ -1430,7 +1430,7 @@
   {
    "id": 87,
    "name": "Feel the Pain",
-   "area": "Zultun Dock",
+   "area": "The Zocalo",
    "steps": [
     {
      "type": "explore"
@@ -1448,7 +1448,7 @@
   {
    "id": 88,
    "name": "Getting Rough",
-   "area": "Zultun Dock",
+   "area": "The Zocalo",
    "steps": [
     {
      "type": "d_and_c"
@@ -1463,7 +1463,7 @@
   {
    "id": 89,
    "name": "Start Choppin",
-   "area": "Zultun Dock",
+   "area": "The Zocalo",
    "steps": [
     {
      "type": "explore"
@@ -1583,7 +1583,7 @@
   {
    "id": 96,
    "name": "Blue Bird Rockies",
-   "area": "Cloudburst Forest",
+   "area": "Zultun Dock",
    "steps": [
     {
      "type": "mob"
@@ -1598,7 +1598,7 @@
   {
    "id": 97,
    "name": "Ain't Goin' Nowhere",
-   "area": "Cloudburst Forest",
+   "area": "Zultun Dock",
    "steps": [
     {
      "type": "explore"
@@ -1619,7 +1619,7 @@
   {
    "id": 98,
    "name": "Don't Be Long",
-   "area": "Cloudburst Forest",
+   "area": "Zultun Dock",
    "steps": [
     {
      "type": "talk"
@@ -1631,7 +1631,7 @@
   {
    "id": 99,
    "name": "Wind Driving In My Face",
-   "area": "Cloudburst Forest",
+   "area": "Zultun Dock",
    "steps": [
     {
      "type": "mob"
@@ -1688,7 +1688,7 @@
   {
    "id": 102,
    "name": "Last Known Surroundings",
-   "area": "Alto Alto",
+   "area": "Cloudburst Forest",
    "steps": [
     {
      "type": "mob"
@@ -1703,7 +1703,7 @@
   {
    "id": 103,
    "name": "Look into the Air",
-   "area": "Alto Alto",
+   "area": "Cloudburst Forest",
    "steps": [
     {
      "type": "collect"
@@ -1718,7 +1718,7 @@
   {
    "id": 104,
    "name": "Give Me a Sign",
-   "area": "Alto Alto",
+   "area": "Cloudburst Forest",
    "steps": [
     {
      "type": "talk"
@@ -1730,7 +1730,7 @@
   {
    "id": 105,
    "name": "Keep Us Together",
-   "area": "Alto Alto",
+   "area": "Cloudburst Forest",
    "steps": [
     {
      "type": "collect"
@@ -1910,7 +1910,7 @@
   {
    "id": 116,
    "name": "Chasing the Sun",
-   "area": "Cloudburst Forest",
+   "area": "Alto Alto",
    "steps": [
     {
      "type": "talk"
@@ -1922,7 +1922,7 @@
   {
    "id": 117,
    "name": "Broken Sun",
-   "area": "Cloudburst Forest",
+   "area": "Alto Alto",
    "steps": [
     {
      "type": "d_and_c"
@@ -1937,7 +1937,7 @@
   {
    "id": 118,
    "name": "Yellow of Sun",
-   "area": "Cloudburst Forest",
+   "area": "Alto Alto",
    "steps": [
     {
      "type": "explore"
@@ -1952,7 +1952,7 @@
   {
    "id": 119,
    "name": "The World Drags Me Down",
-   "area": "Cloudburst Forest",
+   "area": "Alto Alto",
    "steps": [
     {
      "type": "d_and_c"
@@ -1967,7 +1967,7 @@
   {
    "id": 120,
    "name": "Element of Boldness",
-   "area": "Cloudburst Forest",
+   "area": "Alto Alto",
    "steps": [
     {
      "type": "d_and_c"
@@ -2033,7 +2033,7 @@
   {
    "id": 124,
    "name": "The Hand that Feeds",
-   "area": "Cloudburst Forest",
+   "area": "Alto Alto",
    "steps": [
     {
      "type": "d_and_c"
@@ -2096,7 +2096,7 @@
   {
    "id": 128,
    "name": "Lost Key",
-   "area": "Tierra de Brea",
+   "area": "Cloudburst Forest",
    "steps": [
     {
      "type": "mob"
@@ -2111,7 +2111,7 @@
   {
    "id": 129,
    "name": "Tarnished Gold",
-   "area": "Tierra de Brea",
+   "area": "Cloudburst Forest",
    "steps": [
     {
      "type": "explore"
@@ -2132,7 +2132,7 @@
   {
    "id": 130,
    "name": "Children's Lament",
-   "area": "Tierra de Brea",
+   "area": "Cloudburst Forest",
    "steps": [
     {
      "type": "mob"
@@ -2150,7 +2150,7 @@
   {
    "id": 131,
    "name": "Dead Man's Will",
-   "area": "Tierra de Brea",
+   "area": "Cloudburst Forest",
    "steps": [
     {
      "type": "elite"
@@ -2408,7 +2408,7 @@
   {
    "id": 147,
    "name": "Straight and Narrow Track",
-   "area": "Pitch Black Lake",
+   "area": "Tierra de Brea",
    "steps": [
     {
      "type": "d_and_c"
@@ -2423,7 +2423,7 @@
   {
    "id": 148,
    "name": "Six Days at the Bottom",
-   "area": "Pitch Black Lake",
+   "area": "Tierra de Brea",
    "steps": [
     {
      "type": "explore"
@@ -2444,7 +2444,7 @@
   {
    "id": 149,
    "name": "When the Thunder Rolls",
-   "area": "Pitch Black Lake",
+   "area": "Tierra de Brea",
    "steps": [
     {
      "type": "interact"
@@ -2462,7 +2462,7 @@
   {
    "id": 150,
    "name": "Don't Have to Worry",
-   "area": "Pitch Black Lake",
+   "area": "Tierra de Brea",
    "steps": [
     {
      "type": "explore"
@@ -2640,7 +2640,7 @@
   {
    "id": 160,
    "name": "Let the Only Sound Be the Overflow",
-   "area": "Cloudburst Forest",
+   "area": "Pitch Black Lake",
    "steps": [
     {
      "type": "talk"
@@ -2652,7 +2652,7 @@
   {
    "id": 161,
    "name": "World's a Beast of Burden",
-   "area": "Cloudburst Forest",
+   "area": "Pitch Black Lake",
    "steps": [
     {
      "type": "talk"
@@ -2664,7 +2664,7 @@
   {
    "id": 162,
    "name": "Smart Food",
-   "area": "Cloudburst Forest",
+   "area": "Pitch Black Lake",
    "steps": [
     {
      "type": "d_and_c"
@@ -2679,7 +2679,7 @@
   {
    "id": 163,
    "name": "Land that Time Forgot",
-   "area": "Cloudburst Forest",
+   "area": "Pitch Black Lake",
    "steps": [
     {
      "type": "talk"
@@ -2691,7 +2691,7 @@
   {
    "id": 164,
    "name": "Wasn't Born to Follow",
-   "area": "Alto Alto",
+   "area": "Pitch Black Lake",
    "steps": [
     {
      "type": "talk"
@@ -2703,7 +2703,7 @@
   {
    "id": 165,
    "name": "Catastrophe and the Cure",
-   "area": "Alto Alto",
+   "area": "Cloudburst Forest",
    "steps": [
     {
      "type": "d_and_c"
@@ -2718,7 +2718,7 @@
   {
    "id": 166,
    "name": "Chimes of Freedom",
-   "area": "Alto Alto",
+   "area": "Cloudburst Forest",
    "steps": [
     {
      "type": "interact"
@@ -2733,7 +2733,7 @@
   {
    "id": 167,
    "name": "Hickory Wind",
-   "area": "Alto Alto",
+   "area": "Cloudburst Forest",
    "steps": [
     {
      "type": "talk"
@@ -2745,7 +2745,7 @@
   {
    "id": 168,
    "name": "Your Hand in Mine",
-   "area": "Alto Alto",
+   "area": "Cloudburst Forest",
    "steps": [
     {
      "type": "interact"
@@ -2760,7 +2760,7 @@
   {
    "id": 169,
    "name": "Lost Land of the Jaguars",
-   "area": "Floating Mountains",
+   "area": "Alto Alto",
    "steps": [
     {
      "type": "boss"
@@ -2784,7 +2784,7 @@
   {
    "id": 170,
    "name": "Place of the Cactus Stone",
-   "area": "Floating Mountains",
+   "area": "Alto Alto",
    "steps": [
     {
      "type": "interact"
@@ -2802,7 +2802,7 @@
   {
    "id": 171,
    "name": "The Fire and the Fury",
-   "area": "Floating Mountains",
+   "area": "Alto Alto",
    "steps": [
     {
      "type": "explore"
@@ -2826,7 +2826,7 @@
   {
    "id": 172,
    "name": "The Wrong Hands",
-   "area": "Floating Mountains",
+   "area": "Alto Alto",
    "steps": [
     {
      "type": "explore"
@@ -2940,7 +2940,7 @@
   {
    "id": 178,
    "name": "The Walking Dead",
-   "area": "Twin Giants",
+   "area": "Floating Mountains",
    "steps": [
     {
      "type": "elite"
@@ -2955,7 +2955,7 @@
   {
    "id": 179,
    "name": "Glittering Blackness",
-   "area": "Twin Giants",
+   "area": "Floating Mountains",
    "steps": [
     {
      "type": "boss"
@@ -2970,7 +2970,7 @@
   {
    "id": 180,
    "name": "Behind Closed Doors",
-   "area": "Twin Giants",
+   "area": "Floating Mountains",
    "steps": [
     {
      "type": "explore"
@@ -2985,7 +2985,7 @@
   {
    "id": 181,
    "name": "Explosions in the Sky",
-   "area": "Twin Giants",
+   "area": "Floating Mountains",
    "steps": [
     {
      "type": "interact"
@@ -3235,7 +3235,7 @@
   {
    "id": 195,
    "name": "Tall Enough to Meet the Sun",
-   "area": "Twin Giants",
+   "area": "Floating Mountains",
    "steps": [
     {
      "type": "talk"
@@ -3284,7 +3284,7 @@
   {
    "id": 197,
    "name": "Speaker for the Dead",
-   "area": "Wizard City",
+   "area": "Twin Giants",
    "steps": [
     {
      "type": "talk"

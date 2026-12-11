@@ -6,7 +6,7 @@
   {
    "id": 1,
    "name": "Baba Boohooie",
-   "area": "Arcanum",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "talk"
@@ -30,7 +30,7 @@
   {
    "id": 2,
    "name": "Sparck's Ark",
-   "area": "Arcanum",
+   "area": "The Arcanum",
    "steps": [
     {
      "type": "explore"
@@ -51,7 +51,7 @@
   {
    "id": 3,
    "name": "Captain No Captain",
-   "area": "Walruskberg",
+   "area": "The Arcanum",
    "steps": [
     {
      "type": "explore"
@@ -69,7 +69,7 @@
   {
    "id": 4,
    "name": "Swine of the Ancient Mariner",
-   "area": "Azteca / Zocalo",
+   "area": "Walruskberg",
    "steps": [
     {
      "type": "explore"
@@ -96,7 +96,7 @@
   {
    "id": 5,
    "name": "Unstuck Pig",
-   "area": "Arcanum",
+   "area": "The Zocalo",
    "steps": [
     {
      "type": "explore"
@@ -111,7 +111,7 @@
   {
    "id": 6,
    "name": "Shadow Tricks",
-   "area": "Arcanum",
+   "area": "The Arcanum",
    "steps": [
     {
      "type": "talk"
@@ -132,7 +132,7 @@
   {
    "id": 7,
    "name": "Almost Time to Go",
-   "area": "Arcanum",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "talk"
@@ -144,7 +144,7 @@
   {
    "id": 8,
    "name": "Go Time",
-   "area": "Arcanum",
+   "area": "The Arcanum",
    "steps": [
     {
      "type": "explore"
@@ -162,7 +162,7 @@
   {
    "id": 9,
    "name": "To Boldly Crash\u00e2\u0080\u00a6",
-   "area": "Aeriel Shores / Aeriel Jungle",
+   "area": "Aeriel Shores",
    "steps": [
     {
      "type": "talk"
@@ -186,7 +186,7 @@
   {
    "id": 10,
    "name": "Spell-Castaway",
-   "area": "Aeriel Shores / Aeriel Jungle",
+   "area": "Aeriel Shores",
    "steps": [
     {
      "type": "talk"
@@ -198,7 +198,7 @@
   {
    "id": 11,
    "name": "Crusher? We Barely Know Her!",
-   "area": "Aeriel Shores / Aeriel Jungle",
+   "area": "Aeriel Shores",
    "steps": [
     {
      "type": "explore"
@@ -216,7 +216,7 @@
   {
    "id": 12,
    "name": "May the Beastman Win",
-   "area": "Aeriel Shores / Aeriel Jungle",
+   "area": "Aeriel Jungle",
    "steps": [
     {
      "type": "explore"
@@ -243,7 +243,7 @@
   {
    "id": 13,
    "name": "The Raiders Raided",
-   "area": "Aeriel Shores / Aeriel Jungle",
+   "area": "Aeriel Jungle",
    "steps": [
     {
      "type": "interact"
@@ -258,7 +258,7 @@
   {
    "id": 14,
    "name": "Raider Nation",
-   "area": "Aeriel Shores / Aeriel Jungle",
+   "area": "Aeriel Jungle",
    "steps": [
     {
      "type": "explore"
@@ -283,7 +283,7 @@
   {
    "id": 15,
    "name": "Beasty Mountain High",
-   "area": "Aeriel Shores / Aeriel Jungle",
+   "area": "Aeriel Jungle",
    "steps": [
     {
      "type": "talk"
@@ -301,7 +301,7 @@
   {
    "id": 16,
    "name": "Life's a Beast",
-   "area": "Aeriel Shores / Aeriel Jungle",
+   "area": "Aeriel Jungle",
    "steps": [
     {
      "type": "elite"
@@ -326,7 +326,7 @@
   {
    "id": 17,
    "name": "CaleBAM!",
-   "area": "Aeriel Shores / Aeriel Jungle",
+   "area": "Aeriel Jungle",
    "steps": [
     {
      "type": "elite"
@@ -345,7 +345,7 @@
   {
    "id": 18,
    "name": "Khan Found it!",
-   "area": "Aeriel Shores / Aeriel Jungle",
+   "area": "Aeriel Jungle",
    "steps": [
     {
      "type": "talk"
@@ -363,7 +363,7 @@
   {
    "id": 19,
    "name": "Whaeriel?",
-   "area": "Aeriel Shores / Aeriel Jungle",
+   "area": "Aeriel Jungle",
    "steps": [
     {
      "type": "explore"
@@ -378,7 +378,7 @@
   {
    "id": 20,
    "name": "Eyes Are the Prize",
-   "area": "Aeriel Shores / Aeriel Jungle",
+   "area": "Aeriel Jungle",
    "steps": [
     {
      "type": "d_and_c"
@@ -393,7 +393,7 @@
   {
    "id": 21,
    "name": "Web Head",
-   "area": "Aeriel Shores / Aeriel Jungle",
+   "area": "Aeriel Shores",
    "steps": [
     {
      "type": "d_and_c"
@@ -414,7 +414,7 @@
   {
    "id": 22,
    "name": "Incantation Investigation",
-   "area": "Aeriel Shores / Aeriel Jungle",
+   "area": "Aeriel Jungle",
    "steps": [
     {
      "type": "explore"
@@ -435,7 +435,7 @@
   {
    "id": 23,
    "name": "Khan Games",
-   "area": "Aeriel Shores / Aeriel Jungle",
+   "area": "Aeriel Jungle",
    "steps": [
     {
      "type": "explore"
@@ -450,7 +450,7 @@
   {
    "id": 24,
    "name": "The Path of Khan",
-   "area": "Aeriel Shores / Aeriel Jungle",
+   "area": "Aeriel Jungle",
    "steps": [
     {
      "type": "mob"
@@ -469,7 +469,7 @@
   {
    "id": 25,
    "name": "From A to Z",
-   "area": "Aeriel Shores / Aeriel Jungle",
+   "area": "Aeriel Jungle",
    "steps": [
     {
      "type": "talk"
@@ -496,7 +496,7 @@
   {
    "id": 26,
    "name": "Zanadus and Don'ts",
-   "area": "Zanadu + Zanadu Sewers",
+   "area": "Aeriel Jungle",
    "steps": [
     {
      "type": "explore"
@@ -523,7 +523,7 @@
   {
    "id": 27,
    "name": "Out of His Comfort Zone",
-   "area": "Zanadu + Zanadu Sewers",
+   "area": "Aeriel Jungle",
    "steps": [
     {
      "type": "explore"
@@ -550,7 +550,7 @@
   {
    "id": 28,
    "name": "Welcome to the Leisure Dome",
-   "area": "Zanadu + Zanadu Sewers",
+   "area": "Aeriel Jungle",
    "steps": [
     {
      "type": "explore"
@@ -562,7 +562,7 @@
   {
    "id": 29,
    "name": "A Little Khan and Dance",
-   "area": "Zanadu + Zanadu Sewers",
+   "area": "Aeriel Shores",
    "steps": [
     {
      "type": "puzzle"
@@ -575,7 +575,7 @@
   {
    "id": 30,
    "name": "King Khan",
-   "area": "Zanadu + Zanadu Sewers",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "talk"
@@ -590,7 +590,7 @@
   {
    "id": 31,
    "name": "Ruumbaya",
-   "area": "Zanadu + Zanadu Sewers",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "explore"
@@ -620,7 +620,7 @@
   {
    "id": 32,
    "name": "Waiting in the Sky",
-   "area": "Zanadu + Zanadu Sewers",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "talk"
@@ -632,7 +632,7 @@
   {
    "id": 33,
    "name": "It Really is a Silly name",
-   "area": "Zanadu + Zanadu Sewers",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "elite"
@@ -651,7 +651,7 @@
   {
    "id": 34,
    "name": "A Hazy Cosmic Jive",
-   "area": "Zanadu + Zanadu Sewers",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "interact"
@@ -690,7 +690,7 @@
   {
    "id": 35,
    "name": "Negative Reinforcement",
-   "area": "Zanadu + Zanadu Sewers",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "talk"
@@ -705,7 +705,7 @@
   {
    "id": 36,
    "name": "Sparck in Charge",
-   "area": "Zanadu + Zanadu Sewers",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "explore"
@@ -727,7 +727,7 @@
   {
    "id": 37,
    "name": "Rebel Rebel",
-   "area": "Zanadu + Zanadu Sewers",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "talk"
@@ -751,7 +751,7 @@
   {
    "id": 38,
    "name": "The Return of the King",
-   "area": "Zanadu + Zanadu Sewers",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "talk"
@@ -763,7 +763,7 @@
   {
    "id": 39,
    "name": "Such a Krok",
-   "area": "Zanadu + Zanadu Sewers",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "elite"
@@ -785,7 +785,7 @@
   {
    "id": 40,
    "name": "To the Bat's Cave!",
-   "area": "Zanadu + Zanadu Sewers",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "explore"
@@ -806,7 +806,7 @@
   {
    "id": 41,
    "name": "Meeting of the Minds",
-   "area": "Zanadu + Zanadu Sewers",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "elite"
@@ -831,7 +831,7 @@
   {
    "id": 42,
    "name": "A Chain of Ice and Fire",
-   "area": "Zanadu + Zanadu Sewers",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "explore"
@@ -849,7 +849,7 @@
   {
    "id": 43,
    "name": "Avalanche!",
-   "area": "Outer Athanor",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "mob"
@@ -864,7 +864,7 @@
   {
    "id": 44,
    "name": "Dread Shed",
-   "area": "Outer Athanor",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "talk"
@@ -876,7 +876,7 @@
   {
    "id": 45,
    "name": "Steam Wrath",
-   "area": "Outer Athanor",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "interact"
@@ -904,7 +904,7 @@
   {
    "id": 46,
    "name": "Real Politics",
-   "area": "Outer Athanor",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "talk"
@@ -919,7 +919,7 @@
   {
    "id": 47,
    "name": "Afraid of the Dark",
-   "area": "Outer Athanor",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "talk"
@@ -934,7 +934,7 @@
   {
    "id": 48,
    "name": "Lava Trouble",
-   "area": "Outer Athanor",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "talk"
@@ -946,7 +946,7 @@
   {
    "id": 49,
    "name": "A Hot Mess",
-   "area": "Outer Athanor",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "explore"
@@ -959,7 +959,7 @@
   {
    "id": 50,
    "name": "Mean Steam",
-   "area": "Outer Athanor",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "mob"
@@ -976,7 +976,7 @@
   {
    "id": 51,
    "name": "Tunnel Visions",
-   "area": "Outer Athanor",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "talk"
@@ -1077,7 +1077,7 @@
   {
    "id": 56,
    "name": "Simmering Tensions",
-   "area": "Inner Athanor",
+   "area": "Outer Athanor",
    "steps": [
     {
      "type": "interact"
@@ -1098,7 +1098,7 @@
   {
    "id": 57,
    "name": "Inside Voices",
-   "area": "Inner Athanor",
+   "area": "Outer Athanor",
    "steps": [
     {
      "type": "talk"
@@ -1113,7 +1113,7 @@
   {
    "id": 58,
    "name": "Too Hot to Handle",
-   "area": "Inner Athanor",
+   "area": "Outer Athanor",
    "steps": [
     {
      "type": "elite"
@@ -1128,7 +1128,7 @@
   {
    "id": 59,
    "name": "Peace Pipe",
-   "area": "Inner Athanor",
+   "area": "Outer Athanor",
    "steps": [
     {
      "type": "explore"
@@ -1152,7 +1152,7 @@
   {
    "id": 60,
    "name": "Lava at First Sight",
-   "area": "Inner Athanor",
+   "area": "Outer Athanor",
    "steps": [
     {
      "type": "explore"
@@ -1164,7 +1164,7 @@
   {
    "id": 61,
    "name": "Cistern, Turn, Turn",
-   "area": "Inner Athanor",
+   "area": "Outer Athanor",
    "steps": [
     {
      "type": "boss"
@@ -1180,7 +1180,7 @@
   {
    "id": 62,
    "name": "Getting Warmer",
-   "area": "Inner Athanor",
+   "area": "Outer Athanor",
    "steps": [
     {
      "type": "talk"
@@ -1249,7 +1249,7 @@
   {
    "id": 66,
    "name": "Insulation Insurrection",
-   "area": "Inner Athanor",
+   "area": "Outer Athanor",
    "steps": [
     {
      "type": "talk"
@@ -1261,7 +1261,7 @@
   {
    "id": 67,
    "name": "Great Scott, Bat Bots",
-   "area": "Inner Athanor",
+   "area": "Outer Athanor",
    "steps": [
     {
      "type": "elite"
@@ -1280,7 +1280,7 @@
   {
    "id": 68,
    "name": "Full Steam Ahead",
-   "area": "Inner Athanor",
+   "area": "Outer Athanor",
    "steps": [
     {
      "type": "talk"
@@ -1383,7 +1383,7 @@
   {
    "id": 73,
    "name": "Gut Bomb",
-   "area": "Sepidious",
+   "area": "Inner Athanor",
    "steps": [
     {
      "type": "explore"
@@ -1416,7 +1416,7 @@
   {
    "id": 74,
    "name": "Belly Aching",
-   "area": "Sepidious",
+   "area": "Inner Athanor",
    "steps": [
     {
      "type": "d_and_c"
@@ -1434,7 +1434,7 @@
   {
    "id": 75,
    "name": "He's Good for the Heart",
-   "area": "Sepidious",
+   "area": "Inner Athanor",
    "steps": [
     {
      "type": "interact"
@@ -1452,7 +1452,7 @@
   {
    "id": 76,
    "name": "Qhatastrophe",
-   "area": "Sepidious",
+   "area": "Inner Athanor",
    "steps": [
     {
      "type": "elite"
@@ -1477,7 +1477,7 @@
   {
    "id": 77,
    "name": "The Eyes Have it",
-   "area": "Sepidious",
+   "area": "Inner Athanor",
    "steps": [
     {
      "type": "talk"
@@ -1492,7 +1492,7 @@
   {
    "id": 78,
    "name": "Oaky-Doke",
-   "area": "Sepidious",
+   "area": "Outer Athanor",
    "steps": [
     {
      "type": "elite"
@@ -1517,7 +1517,7 @@
   {
    "id": 79,
    "name": "Disappearing Ink",
-   "area": "Sepidious",
+   "area": "Outer Athanor",
    "steps": [
     {
      "type": "talk"
@@ -1538,7 +1538,7 @@
   {
    "id": 80,
    "name": "The Other Side of the Coin",
-   "area": "Sepidious",
+   "area": "Inner Athanor",
    "steps": [
     {
      "type": "elite"
@@ -1554,7 +1554,7 @@
   {
    "id": 81,
    "name": "Eye-Eye, Captain",
-   "area": "Sepidious",
+   "area": "Inner Athanor",
    "steps": [
     {
      "type": "interact"
@@ -1569,7 +1569,7 @@
   {
    "id": 82,
    "name": "Right in the Eye",
-   "area": "Sepidious",
+   "area": "Inner Athanor",
    "steps": [
     {
      "type": "talk"
@@ -1597,7 +1597,7 @@
   {
    "id": 83,
    "name": "Brain Drain",
-   "area": "Sepidious",
+   "area": "Inner Athanor",
    "steps": [
     {
      "type": "talk"
@@ -1621,7 +1621,7 @@
   {
    "id": 84,
    "name": "Massive Headache",
-   "area": "Sepidious",
+   "area": "Inner Athanor",
    "steps": [
     {
      "type": "elite"
@@ -1637,7 +1637,7 @@
   {
    "id": 85,
    "name": "Only Mostly Dead",
-   "area": "Sepidious",
+   "area": "Inner Athanor",
    "steps": [
     {
      "type": "talk"
@@ -1664,7 +1664,7 @@
   {
    "id": 86,
    "name": "Of Note",
-   "area": "The Arcanum / Ravenwood",
+   "area": "Inner Athanor",
    "steps": [
     {
      "type": "explore"
@@ -1688,7 +1688,7 @@
   {
    "id": 87,
    "name": "With all the Dying Trees I Scream",
-   "area": "The Arcanum / Ravenwood",
+   "area": "Aeriel Shores",
    "steps": [
     {
      "type": "talk"
@@ -1703,7 +1703,7 @@
   {
    "id": 88,
    "name": "Finally Growing Into It",
-   "area": "The Arcanum / Ravenwood",
+   "area": "Aeriel Shores",
    "steps": [
     {
      "type": "explore"
@@ -1748,7 +1748,7 @@
   {
    "id": 89,
    "name": "Make Like a Tree and Go",
-   "area": "The Arcanum / Ravenwood",
+   "area": "Sepidious",
    "steps": [
     {
      "type": "talk"
@@ -1760,7 +1760,7 @@
   {
    "id": 90,
    "name": "Empyre-B",
-   "area": "Aeriel Shore & Jungle",
+   "area": "Sepidious",
    "steps": [
     {
      "type": "explore"
@@ -1775,7 +1775,7 @@
   {
    "id": 91,
    "name": "Communications Officer",
-   "area": "Aeriel Shore & Jungle",
+   "area": "Sepidious",
    "steps": [
     {
      "type": "talk"
@@ -1793,7 +1793,7 @@
   {
    "id": 92,
    "name": "Go Full Circle",
-   "area": "Aeriel Shore & Jungle",
+   "area": "Sepidious",
    "steps": [
     {
      "type": "explore"
@@ -1811,7 +1811,7 @@
   {
    "id": 93,
    "name": "Into the Jungle",
-   "area": "Aeriel Shore & Jungle",
+   "area": "Sepidious",
    "steps": [
     {
      "type": "mob"
@@ -1833,7 +1833,7 @@
   {
    "id": 94,
    "name": "To Samsara",
-   "area": "Samsara",
+   "area": "Sepidious",
    "steps": [
     {
      "type": "interact"
@@ -1848,7 +1848,7 @@
   {
    "id": 95,
    "name": "Wheel in the Sky",
-   "area": "Samsara",
+   "area": "Sepidious",
    "steps": [
     {
      "type": "talk"
@@ -1860,7 +1860,7 @@
   {
    "id": 96,
    "name": "Purify Me",
-   "area": "Samsara",
+   "area": "Sepidious",
    "steps": [
     {
      "type": "interact"
@@ -1875,7 +1875,7 @@
   {
    "id": 97,
    "name": "Further to Fly",
-   "area": "Samsara",
+   "area": "Sepidious",
    "steps": [
     {
      "type": "talk"
@@ -1893,7 +1893,7 @@
   {
    "id": 98,
    "name": "The Quest Bears Fruit",
-   "area": "Mandalla / Samsara Village",
+   "area": "Sepidious",
    "steps": [
     {
      "type": "mob"
@@ -1927,7 +1927,7 @@
   {
    "id": 99,
    "name": "Fungus Humungous",
-   "area": "Mandalla / Samsara Village",
+   "area": "Sepidious",
    "steps": [
     {
      "type": "explore"
@@ -1939,7 +1939,7 @@
   {
    "id": 100,
    "name": "The Spore the Merrier",
-   "area": "Mandalla / Samsara Village",
+   "area": "Sepidious",
    "steps": [
     {
      "type": "mob"
@@ -1964,7 +1964,7 @@
   {
    "id": 101,
    "name": "Pretty Darn Quickening",
-   "area": "Mandalla / Samsara Village",
+   "area": "Sepidious",
    "steps": [
     {
      "type": "explore"
@@ -1985,7 +1985,7 @@
   {
    "id": 102,
    "name": "Into the Great Beyond",
-   "area": "Nexus",
+   "area": "Sepidious",
    "steps": [
     {
      "type": "explore"
@@ -2007,7 +2007,7 @@
   {
    "id": 103,
    "name": "Dream Deeper",
-   "area": "Nexus (Reverie)",
+   "area": "Sepidious",
    "steps": [
     {
      "type": "talk"
@@ -2019,7 +2019,7 @@
   {
    "id": 104,
    "name": "Dreams and Nightmares",
-   "area": "Nexus (Reverie)",
+   "area": "Sepidious",
    "steps": [
     {
      "type": "explore"
@@ -2056,7 +2056,7 @@
   {
    "id": 105,
    "name": "'Til Wizard Voices Wake Us",
-   "area": "Nexus (Reverie)",
+   "area": "Sepidious",
    "steps": [
     {
      "type": "explore"
@@ -2071,7 +2071,7 @@
   {
    "id": 106,
    "name": "Zana-Redo",
-   "area": "Nexus (Reverie)",
+   "area": "The Arcanum",
    "steps": [
     {
      "type": "talk"
@@ -2083,7 +2083,7 @@
   {
    "id": 107,
    "name": "Pretty Standard Procedure",
-   "area": "Zanadu",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "talk"
@@ -2107,7 +2107,7 @@
   {
    "id": 108,
    "name": "This Little Light Net of Mine\u00e2\u0080\u00a6",
-   "area": "Zanadu",
+   "area": "Ravenwood",
    "steps": [
     {
      "type": "talk"
@@ -2122,7 +2122,7 @@
   {
    "id": 109,
    "name": "At the End of His Hope",
-   "area": "Zanadu",
+   "area": "Ravenwood",
    "steps": [
     {
      "type": "elite"
@@ -2144,7 +2144,7 @@
   {
    "id": 110,
    "name": "The Voyage Home",
-   "area": "Zanadu",
+   "area": "Ravenwood",
    "steps": [
     {
      "type": "explore"
@@ -2162,7 +2162,7 @@
   {
    "id": 111,
    "name": "Sparck Seconds that Emotion",
-   "area": "Nimbus Citadel",
+   "area": "The Arcanum",
    "steps": [
     {
      "type": "explore"
@@ -2186,7 +2186,7 @@
   {
    "id": 112,
    "name": "A Light Fight",
-   "area": "Nimbus Citadel",
+   "area": "Aeriel Shores",
    "steps": [
     {
      "type": "mob"
@@ -2205,7 +2205,7 @@
   {
    "id": 113,
    "name": "Raven is the Word",
-   "area": "Nimbus Citadel",
+   "area": "Aeriel Shores",
    "steps": [
     {
      "type": "talk"
@@ -2217,7 +2217,7 @@
   {
    "id": 114,
    "name": "The Ultimate Price of Peace",
-   "area": "Nimbus Citadel",
+   "area": "Samsara Village",
    "steps": [
     {
      "type": "explore"
@@ -2239,7 +2239,7 @@
   {
    "id": 115,
    "name": "More Like Scare-o Plains",
-   "area": "Nimbus Citadel",
+   "area": "Samsara Village",
    "steps": [
     {
      "type": "talk"
@@ -2251,7 +2251,7 @@
   {
    "id": 116,
    "name": "Welcome to the Grand Contusion",
-   "area": "Nimbus Citadel",
+   "area": "Samsara Village",
    "steps": [
     {
      "type": "elite"
@@ -2264,7 +2264,7 @@
   {
    "id": 117,
    "name": "Stream On",
-   "area": "Port Aero / Plains / Velo City",
+   "area": "Samsara Village",
    "steps": [
     {
      "type": "talk"
@@ -2291,7 +2291,7 @@
   {
    "id": 118,
    "name": "Dude Looks Like a Lion",
-   "area": "Port Aero / Plains / Velo City",
+   "area": "Samsara Village",
    "steps": [
     {
      "type": "explore"
@@ -2309,7 +2309,7 @@
   {
    "id": 119,
    "name": "Take Me Down to Velo City",
-   "area": "Port Aero / Plains / Velo City",
+   "area": "Samsara Village",
    "steps": [
     {
      "type": "explore"
@@ -2330,7 +2330,7 @@
   {
    "id": 120,
    "name": "Newts Hate Frogs",
-   "area": "Port Aero / Plains / Velo City",
+   "area": "Samsara Village",
    "steps": [
     {
      "type": "explore"
@@ -2342,7 +2342,7 @@
   {
    "id": 121,
    "name": "Lord Humongish",
-   "area": "Port Aero / Plains / Velo City",
+   "area": "Samsara Village",
    "steps": [
     {
      "type": "mob"
@@ -2358,7 +2358,7 @@
   {
    "id": 122,
    "name": "A for Real Snipe Hunt",
-   "area": "Port Aero / Plains / Velo City",
+   "area": "Samsara Village",
    "steps": [
     {
      "type": "talk"
@@ -2376,7 +2376,7 @@
   {
    "id": 123,
    "name": "When the Whirlyburly's Done",
-   "area": "Port Aero / Plains / Velo City",
+   "area": "Samsara Village",
    "steps": [
     {
      "type": "talk"
@@ -2412,7 +2412,7 @@
   {
    "id": 124,
    "name": "Where the Blue-ffalo Roam\u00e2\u0080\u00a6",
-   "area": "Port Aero / Plains / Velo City",
+   "area": "Nexus",
    "steps": [
     {
      "type": "talk"
@@ -2424,7 +2424,7 @@
   {
    "id": 125,
    "name": "...And the Skies Are Dark Cloudy All Day",
-   "area": "Port Aero / Plains / Velo City",
+   "area": "Nexus",
    "steps": [
     {
      "type": "mob"
@@ -2446,7 +2446,7 @@
   {
    "id": 126,
    "name": "The Truth Hurts",
-   "area": "Southwest Aero Plains",
+   "area": "Nexus",
    "steps": [
     {
      "type": "explore"
@@ -2467,7 +2467,7 @@
   {
    "id": 127,
    "name": "Ain't No Citadel High Enough",
-   "area": "Port Aero / Plains / Velo City",
+   "area": "Nexus",
    "steps": [
     {
      "type": "explore"
@@ -2500,7 +2500,7 @@
   {
    "id": 128,
    "name": "The Search for Sparck",
-   "area": "Nimbus Citadel",
+   "area": "Nexus",
    "steps": [
     {
      "type": "explore"
@@ -2512,7 +2512,7 @@
   {
    "id": 129,
    "name": "Fair-Weather Friends",
-   "area": "Nimbus Citadel",
+   "area": "Samsara Village",
    "steps": [
     {
      "type": "mob"
@@ -2531,7 +2531,7 @@
   {
    "id": 130,
    "name": "Vanitus Veritas",
-   "area": "Nimbus Citadel",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "explore"
@@ -2543,7 +2543,7 @@
   {
    "id": 131,
    "name": "The Only Thing to Fear\u00e2\u0080\u00a6",
-   "area": "Nimbus Citadel",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "mob"
@@ -2562,7 +2562,7 @@
   {
    "id": 132,
    "name": "The Celestial Loophole",
-   "area": "Nimbus Citadel",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "explore"
@@ -2574,7 +2574,7 @@
   {
    "id": 133,
    "name": "A Less than Admirable Admiral",
-   "area": "Nimbus Citadel",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "cheat"
@@ -2586,7 +2586,7 @@
   {
    "id": 134,
    "name": "We got a Mandalla Down!",
-   "area": "Samsara Village",
+   "area": "Zanadu",
    "steps": [
     {
      "type": "talk"
@@ -2598,7 +2598,7 @@
   {
    "id": 135,
    "name": "The Shattered Wheel",
-   "area": "Samsara Village",
+   "area": "Nimbus Hanger",
    "steps": [
     {
      "type": "interact"
@@ -2613,7 +2613,7 @@
   {
    "id": 136,
    "name": "Swarming Skies",
-   "area": "Samsara Village",
+   "area": "Nimbus Hanger",
    "steps": [
     {
      "type": "mob"
@@ -2628,7 +2628,7 @@
   {
    "id": 137,
    "name": "Maizes and Monsters",
-   "area": "Samsara Village",
+   "area": "Nimbus Hanger",
    "steps": [
     {
      "type": "elite"
@@ -2643,7 +2643,7 @@
   {
    "id": 138,
    "name": "The Shadow of Death",
-   "area": "Samsara Village",
+   "area": "Nimbus Citadel",
    "steps": [
     {
      "type": "explore"
@@ -2664,7 +2664,7 @@
   {
    "id": 139,
    "name": "Save Our Scrolls",
-   "area": "Samsara Village",
+   "area": "Nimbus Citadel",
    "steps": [
     {
      "type": "d_and_c"
@@ -2685,7 +2685,7 @@
   {
    "id": 140,
    "name": "A Cry for Help",
-   "area": "Samsara Village",
+   "area": "Nimbus Citadel",
    "steps": [
     {
      "type": "talk"
@@ -2706,7 +2706,7 @@
   {
    "id": 141,
    "name": "Search and Rescue",
-   "area": "Chaos Jungle",
+   "area": "Nimbus Citadel",
    "steps": [
     {
      "type": "collect"
@@ -2736,7 +2736,7 @@
   {
    "id": 142,
    "name": "Jungle Chaos!",
-   "area": "Chaos Jungle",
+   "area": "Nimbus Citadel",
    "steps": [
     {
      "type": "explore"
@@ -2754,7 +2754,7 @@
   {
    "id": 143,
    "name": "Fallout",
-   "area": "Chaos Jungle",
+   "area": "Nimbus Citadel",
    "steps": [
     {
      "type": "mob"
@@ -2782,7 +2782,7 @@
   {
    "id": 144,
    "name": "Signal to Noise",
-   "area": "Chaos Jungle",
+   "area": "Port Aero",
    "steps": [
     {
      "type": "explore"
@@ -2797,7 +2797,7 @@
   {
    "id": 145,
    "name": "Rescue Mission",
-   "area": "Chaos Jungle",
+   "area": "Southwest Aero Plains",
    "steps": [
     {
      "type": "mob"
@@ -2813,7 +2813,7 @@
   {
    "id": 146,
    "name": "Rebuilding the Bat",
-   "area": "Chaos Jungle",
+   "area": "Southwest Aero Plains",
    "steps": [
     {
      "type": "explore"
@@ -2837,7 +2837,7 @@
   {
    "id": 147,
    "name": "Gathering Shadows",
-   "area": "Chaos Jungle",
+   "area": "Velo City",
    "steps": [
     {
      "type": "d_and_c"
@@ -2855,7 +2855,7 @@
   {
    "id": 148,
    "name": "Extra Life",
-   "area": "Chaos Jungle",
+   "area": "Velo City",
    "steps": [
     {
      "type": "explore"
@@ -2891,7 +2891,7 @@
   {
    "id": 149,
    "name": "Timber Timbre",
-   "area": "Husk",
+   "area": "Velo City",
    "steps": [
     {
      "type": "explore"
@@ -2903,7 +2903,7 @@
   {
    "id": 150,
    "name": "Astral Project Your Voice!",
-   "area": "Husk",
+   "area": "Northeast Aero Plains",
    "steps": [
     {
      "type": "mob"
@@ -2922,7 +2922,7 @@
   {
    "id": 151,
    "name": "Battling the Elementals",
-   "area": "Husk",
+   "area": "Northeast Aero Plains",
    "steps": [
     {
      "type": "interact"
@@ -2937,7 +2937,7 @@
   {
    "id": 152,
    "name": "In the Elemental Groove",
-   "area": "Husk",
+   "area": "Northeast Aero Plains",
    "steps": [
     {
      "type": "elite"
@@ -2956,7 +2956,7 @@
   {
    "id": 153,
    "name": "Spirit of the Grove",
-   "area": "Husk",
+   "area": "Northeast Aero Plains",
    "steps": [
     {
      "type": "explore"
@@ -2974,7 +2974,7 @@
   {
    "id": 154,
    "name": "Smells Like Tree Spirit",
-   "area": "Husk",
+   "area": "Northeast Aero Plains",
    "steps": [
     {
      "type": "explore"
@@ -2990,7 +2990,7 @@
   {
    "id": 155,
    "name": "Braving the Storm",
-   "area": "Husk",
+   "area": "Southwest Aero Plains",
    "steps": [
     {
      "type": "talk"
@@ -3006,7 +3006,7 @@
   {
    "id": 156,
    "name": "Storm the Titan",
-   "area": "Husk",
+   "area": "Northeast Aero Plains",
    "steps": [
     {
      "type": "explore"
@@ -3022,7 +3022,7 @@
   {
    "id": 157,
    "name": "The End of Days",
-   "area": "Husk",
+   "area": "Nimbus Citadel",
    "steps": [
     {
      "type": "talk"
@@ -3047,7 +3047,7 @@
   {
    "id": 158,
    "name": "Undo the Undoing",
-   "area": "Husk",
+   "area": "Nimbus Citadel",
    "steps": [
     {
      "type": "explore"
@@ -3063,7 +3063,7 @@
   {
    "id": 159,
    "name": "Nothing to Fear",
-   "area": "Husk",
+   "area": "Nimbus Citadel",
    "steps": [
     {
      "type": "talk"

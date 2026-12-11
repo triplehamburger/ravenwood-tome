@@ -121,7 +121,7 @@
   {
    "id": 4,
    "name": "Mover of the Earth",
-   "area": "Cyclops Lane",
+   "area": "Garden of Hesperides",
    "steps": [
     {
      "type": "talk"
@@ -133,7 +133,7 @@
   {
    "id": 5,
    "name": "Clash of the Immortals",
-   "area": "Garden of Hesperides",
+   "area": "Ravenwood",
    "steps": [
     {
      "type": "talk"
@@ -145,7 +145,7 @@
   {
    "id": 6,
    "name": "Back to the Garden",
-   "area": "Garden of Hesperides",
+   "area": "Cyclops Lane",
    "steps": [
     {
      "type": "talk"
@@ -264,7 +264,7 @@
   {
    "id": 9,
    "name": "Wrath of the Immortals",
-   "area": "Cyclops Lane",
+   "area": "Garden of Hesperides",
    "steps": [
     {
      "type": "talk"
@@ -288,7 +288,7 @@
   {
    "id": 11,
    "name": "Midnight in the Garden",
-   "area": "Garden of Hesperides",
+   "area": "Ravenwood",
    "steps": [
     {
      "type": "talk"
@@ -310,7 +310,7 @@
   {
    "id": 12,
    "name": "Into the Depths",
-   "area": "Garden of Hesperides",
+   "area": "Cyclops Lane",
    "steps": [
     {
      "type": "explore"

@@ -6,7 +6,7 @@
   {
    "id": 1,
    "name": "Subterranean Sanitation",
-   "area": "Golem Court / The Drains",
+   "area": "Golem Court",
    "steps": [
     {
      "type": "talk"
@@ -33,7 +33,7 @@
   {
    "id": 2,
    "name": "These Monsters are Trash",
-   "area": "Golem Court / The Drains",
+   "area": "The Drains",
    "steps": [
     {
      "type": "explore"
@@ -78,7 +78,7 @@
   {
    "id": 4,
    "name": "Incan't Take No More",
-   "area": "Golem Court / The Drains",
+   "area": "The Drains",
    "steps": [
     {
      "type": "interact"
@@ -98,7 +98,7 @@
   {
    "id": 5,
    "name": "No Place Like Catacomb",
-   "area": "The Catacombs",
+   "area": "The Drains",
    "steps": [
     {
      "type": "explore"
@@ -151,7 +151,7 @@
   {
    "id": 7,
    "name": "Bear With Me",
-   "area": "The Catacombs",
+   "area": "The Drains",
    "steps": [
     {
      "type": "explore"
@@ -165,7 +165,7 @@
   {
    "id": 8,
    "name": "Blather, Prince, Repeat",
-   "area": "The Catacombs",
+   "area": "The Drains",
    "steps": [
     {
      "type": "mob"
@@ -240,7 +240,7 @@
   {
    "id": 11,
    "name": "Ashback",
-   "area": "Dragonspyre Academy",
+   "area": "The Catacombs",
    "steps": [
     {
      "type": "talk"
@@ -251,7 +251,7 @@
   {
    "id": 12,
    "name": "Deeper Mysteries",
-   "area": "The Catacombs \u2013 Lower Level",
+   "area": "The Catacombs",
    "steps": [
     {
      "type": "explore"
@@ -268,7 +268,7 @@
   {
    "id": 13,
    "name": "Druid Legacies",
-   "area": "The Catacombs \u2013 Lower Level",
+   "area": "The Catacombs",
    "steps": [
     {
      "type": "talk"
@@ -282,7 +282,7 @@
   {
    "id": 14,
    "name": "A Prison Out of Time",
-   "area": "The Catacombs \u2013 Lower Level",
+   "area": "The Catacombs",
    "steps": [
     {
      "type": "explore"
@@ -296,7 +296,7 @@
   {
    "id": 15,
    "name": "Be Kind, Re-Bind",
-   "area": "The Catacombs \u2013 Lower Level",
+   "area": "Dragonspyre Academy",
    "steps": [
     {
      "type": "interact"
@@ -313,7 +313,7 @@
   {
    "id": 16,
    "name": "Tempus Fugitives",
-   "area": "The Catacombs \u2013 Lower Level",
+   "area": "The Catacombs",
    "steps": [
     {
      "type": "explore"

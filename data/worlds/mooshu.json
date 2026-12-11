@@ -6,7 +6,7 @@
   {
    "id": 1,
    "name": "Bad News...",
-   "area": "Jade Palace",
+   "area": "Royal Museum",
    "steps": [
     {
      "type": "talk"
@@ -18,7 +18,7 @@
   {
    "id": 2,
    "name": "MooShu",
-   "area": "Jade Palace",
+   "area": "The Commons",
    "steps": [
     {
      "type": "explore"
@@ -129,7 +129,7 @@
   {
    "id": 9,
    "name": "War Pigs",
-   "area": "Hametsu Village",
+   "area": "Jade Palace",
    "steps": [
     {
      "type": "talk"
@@ -219,7 +219,7 @@
   {
    "id": 15,
    "name": "Spies Like Us",
-   "area": "Tatakai Outpost",
+   "area": "Hametsu Village",
    "steps": [
     {
      "type": "talk"
@@ -372,7 +372,7 @@
   {
    "id": 26,
    "name": "To the Front!",
-   "area": "Crimson Fields",
+   "area": "Hametsu Village",
    "steps": [
     {
      "type": "talk"
@@ -531,7 +531,7 @@
   {
    "id": 36,
    "name": "Sword of Omens",
-   "area": "Shoshun Village / Cave of Solitude",
+   "area": "Hametsu Village",
    "steps": [
     {
      "type": "talk"
@@ -543,7 +543,7 @@
   {
    "id": 37,
    "name": "Clear Waters",
-   "area": "Shoshun Village / Cave of Solitude",
+   "area": "Hametsu Village",
    "steps": [
     {
      "type": "talk"
@@ -555,7 +555,7 @@
   {
    "id": 38,
    "name": "Patience",
-   "area": "Shoshun Village / Cave of Solitude",
+   "area": "Jade Palace",
    "steps": [
     {
      "type": "talk"
@@ -567,7 +567,7 @@
   {
    "id": 39,
    "name": "No Disassemble",
-   "area": "Shoshun Village / Cave of Solitude",
+   "area": "Shoshun Village",
    "steps": [
     {
      "type": "d_and_c"
@@ -582,7 +582,7 @@
   {
    "id": 40,
    "name": "Second Serving",
-   "area": "Shoshun Village / Cave of Solitude",
+   "area": "Cave of Solitude",
    "steps": [
     {
      "type": "boss"
@@ -597,7 +597,7 @@
   {
    "id": 41,
    "name": "Hut Hut Hut!",
-   "area": "Shoshun Village / Cave of Solitude",
+   "area": "Cave of Solitude",
    "steps": [
     {
      "type": "explore"
@@ -633,7 +633,7 @@
   {
    "id": 43,
    "name": "The Final Peace",
-   "area": "Shoshun Village / Cave of Solitude",
+   "area": "Cave of Solitude",
    "steps": [
     {
      "type": "boss"
@@ -663,7 +663,7 @@
   {
    "id": 45,
    "name": "Spiritual Offering",
-   "area": "Shoshun Village / Cave of Solitude",
+   "area": "Cave of Solitude",
    "steps": [
     {
      "type": "interact"
@@ -678,7 +678,7 @@
   {
    "id": 46,
    "name": "Jade Scepter",
-   "area": "Shoshun Village / Cave of Solitude",
+   "area": "Cave of Solitude",
    "steps": [
     {
      "type": "talk"
@@ -690,7 +690,7 @@
   {
    "id": 47,
    "name": "Due Diligence",
-   "area": "Kishibe Village",
+   "area": "Cave of Solitude",
    "steps": [
     {
      "type": "talk"
@@ -702,7 +702,7 @@
   {
    "id": 48,
    "name": "Earth Day",
-   "area": "Kishibe Village",
+   "area": "Shoshun Village",
    "steps": [
     {
      "type": "talk"
@@ -942,7 +942,7 @@
   {
    "id": 64,
    "name": "Release",
-   "area": "Shirataki Temple",
+   "area": "Kishibe Village",
    "steps": [
     {
      "type": "talk"
@@ -954,7 +954,7 @@
   {
    "id": 65,
    "name": "River Temple",
-   "area": "Shirataki Temple",
+   "area": "Shoshun Village",
    "steps": [
     {
      "type": "boss"
@@ -1001,7 +1001,7 @@
   {
    "id": 67,
    "name": "Contemplation",
-   "area": "Ancient Burial Grounds",
+   "area": "Shirataki Temple",
    "steps": [
     {
      "type": "talk"
@@ -1013,7 +1013,7 @@
   {
    "id": 68,
    "name": "Oni of Death",
-   "area": "Ancient Burial Grounds",
+   "area": "Shoshun Village",
    "steps": [
     {
      "type": "talk"
@@ -1025,7 +1025,7 @@
   {
    "id": 69,
    "name": "The Only Way",
-   "area": "Ancient Burial Grounds",
+   "area": "Shoshun Village",
    "steps": [
     {
      "type": "explore"
@@ -1040,7 +1040,7 @@
   {
    "id": 70,
    "name": "A Hand from Beyond",
-   "area": "Ancient Burial Grounds",
+   "area": "Jade Palace",
    "steps": [
     {
      "type": "interact"
@@ -1055,7 +1055,7 @@
   {
    "id": 71,
    "name": "Shadowy Secrets",
-   "area": "Ancient Burial Grounds",
+   "area": "Yoshihito Temple",
    "steps": [
     {
      "type": "explore"
@@ -1154,7 +1154,7 @@
   {
    "id": 77,
    "name": "Desperate Measures",
-   "area": "Village of Sorrow",
+   "area": "Ancient Burial Grounds",
    "steps": [
     {
      "type": "explore"
@@ -1169,7 +1169,7 @@
   {
    "id": 78,
    "name": "Be Very, Very Quiet",
-   "area": "Village of Sorrow",
+   "area": "Ancient Burial Grounds",
    "steps": [
     {
      "type": "mob"
@@ -1184,7 +1184,7 @@
   {
    "id": 79,
    "name": "Or Call a Locksmith",
-   "area": "Village of Sorrow",
+   "area": "Yoshihito Temple",
    "steps": [
     {
      "type": "d_and_c"
@@ -1280,7 +1280,7 @@
   {
    "id": 85,
    "name": "Carried Away",
-   "area": "Yoshihito Temple",
+   "area": "Village of Sorrow",
    "steps": [
     {
      "type": "talk"
@@ -1292,7 +1292,7 @@
   {
    "id": 86,
    "name": "Oni No Death",
-   "area": "Yoshihito Temple",
+   "area": "Village of Sorrow",
    "steps": [
     {
      "type": "interact"
@@ -1304,7 +1304,7 @@
   {
    "id": 87,
    "name": "Left Behind",
-   "area": "Yoshihito Temple",
+   "area": "Village of Sorrow",
    "steps": [
     {
      "type": "talk"
@@ -1339,7 +1339,7 @@
   {
    "id": 89,
    "name": "Tree of Life",
-   "area": "Yoshihito Temple",
+   "area": "Tree of Life",
    "steps": [
     {
      "type": "interact"
@@ -1355,7 +1355,7 @@
   {
    "id": 90,
    "name": "An Imperial Cure",
-   "area": "Emperor's Throne Room",
+   "area": "Tree of Life",
    "steps": [
     {
      "type": "interact"
@@ -1373,7 +1373,7 @@
   {
    "id": 91,
    "name": "The Key At Last",
-   "area": "Emperor's Throne Room",
+   "area": "Tree of Life",
    "steps": [
     {
      "type": "talk"

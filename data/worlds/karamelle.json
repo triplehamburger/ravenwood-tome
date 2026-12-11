@@ -6,7 +6,7 @@
   {
    "id": 1,
    "name": "Better Recognize",
-   "area": "Arcanum / Bastion",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "talk"
@@ -24,7 +24,7 @@
   {
    "id": 2,
    "name": "The Cabal Strikes Back",
-   "area": "Arcanum / Bastion",
+   "area": "Musicology Office",
    "steps": [
     {
      "type": "explore"
@@ -39,7 +39,7 @@
   {
    "id": 3,
    "name": "Prawn To King's Fourth",
-   "area": "Arcanum / Bastion",
+   "area": "Bastion",
    "steps": [
     {
      "type": "explore"
@@ -51,7 +51,7 @@
   {
    "id": 4,
    "name": "How Shellfish",
-   "area": "Arcanum / Bastion",
+   "area": "Bastion",
    "steps": [
     {
      "type": "elite"
@@ -94,7 +94,7 @@
   {
    "id": 6,
    "name": "Willkommen!",
-   "area": "Karamelle City",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "explore"
@@ -164,7 +164,7 @@
   {
    "id": 9,
    "name": "Candy Crushing",
-   "area": "Von Trap Estate / Rock Candy Mountains",
+   "area": "Karamelle City",
    "steps": [
     {
      "type": "mob"
@@ -218,7 +218,7 @@
   {
    "id": 11,
    "name": "Sweets-N-Stuff",
-   "area": "Gumdrop Forest",
+   "area": "Rock Candy Mountains",
    "steps": [
     {
      "type": "explore"
@@ -242,7 +242,7 @@
   {
    "id": 12,
    "name": "A Job from the Gnome Ranger",
-   "area": "Gumdrop Forest",
+   "area": "Karamelle City",
    "steps": [
     {
      "type": "talk"
@@ -254,7 +254,7 @@
   {
    "id": 13,
    "name": "The Gobbler Job",
-   "area": "Gumdrop Forest",
+   "area": "Karamelle City",
    "steps": [
     {
      "type": "elite"
@@ -276,7 +276,7 @@
   {
    "id": 14,
    "name": "Sweetzburg Right Ahead!",
-   "area": "Sweetzburg Gummy Plant",
+   "area": "Gumdrop Forest",
    "steps": [
     {
      "type": "explore"
@@ -300,7 +300,7 @@
   {
    "id": 15,
    "name": "Fizzling, Right?",
-   "area": "Sweetzburg Gummy Plant",
+   "area": "Gumdrop Forest",
    "steps": [
     {
      "type": "interact"
@@ -315,7 +315,7 @@
   {
    "id": 16,
    "name": "Pow-Pow-Power Room",
-   "area": "Sweetzburg Gummy Plant",
+   "area": "Gumdrop Forest",
    "steps": [
     {
      "type": "explore"
@@ -343,7 +343,7 @@
   {
    "id": 17,
    "name": "The Witching Scour",
-   "area": "Sweetzburg Gummy Plant",
+   "area": "Gumdrop Forest",
    "steps": [
     {
      "type": "talk"
@@ -370,7 +370,7 @@
   {
    "id": 18,
    "name": "Quaky-Quaky",
-   "area": "Sweetzburg Gummy Plant",
+   "area": "Sweetzburg",
    "steps": [
     {
      "type": "explore"
@@ -385,7 +385,7 @@
   {
    "id": 19,
    "name": "Sweet Words",
-   "area": "Sweetzburg Gummy Plant",
+   "area": "Sweetzburg",
    "steps": [
     {
      "type": "mob"
@@ -410,7 +410,7 @@
   {
    "id": 20,
    "name": "Holey Factory Floor!",
-   "area": "Sweetzburg Gummy Plant",
+   "area": "Sweetzburg",
    "steps": [
     {
      "type": "explore"
@@ -437,7 +437,7 @@
   {
    "id": 21,
    "name": "The Face Eaters",
-   "area": "Gumdrop Forest",
+   "area": "Sweetzburg",
    "steps": [
     {
      "type": "talk"
@@ -458,7 +458,7 @@
   {
    "id": 22,
    "name": "Time To Nibbleheim",
-   "area": "Gumdrop Forest",
+   "area": "Sweetzburg",
    "steps": [
     {
      "type": "explore"
@@ -470,7 +470,7 @@
   {
    "id": 23,
    "name": "Candy Critter Party Bag",
-   "area": "Gumdrop Forest",
+   "area": "Sweetzburg",
    "steps": [
     {
      "type": "explore"
@@ -498,7 +498,7 @@
   {
    "id": 24,
    "name": "Nibbleheim Stinks!",
-   "area": "Nibbleheim",
+   "area": "Sweetzburg",
    "steps": [
     {
      "type": "mob"
@@ -513,7 +513,7 @@
   {
    "id": 25,
    "name": "Trouble with Nibbles",
-   "area": "Nibbleheim",
+   "area": "Sweetzburg",
    "steps": [
     {
      "type": "explore"
@@ -540,7 +540,7 @@
   {
    "id": 26,
    "name": "A Foundry Most Foul",
-   "area": "Nibbleheim",
+   "area": "Sweetzburg",
    "steps": [
     {
      "type": "explore"
@@ -561,7 +561,7 @@
   {
    "id": 27,
    "name": "Forever Mines",
-   "area": "Nibbleheim Mine",
+   "area": "Gumdrop Forest",
    "steps": [
     {
      "type": "talk"
@@ -582,7 +582,7 @@
   {
    "id": 28,
    "name": "Shaking Hans",
-   "area": "Nibbleheim",
+   "area": "Gumdrop Forest",
    "steps": [
     {
      "type": "mob"
@@ -607,7 +607,7 @@
   {
    "id": 29,
    "name": "There's a Hole In Your Mine",
-   "area": "Nibbleheim Mine",
+   "area": "Gumdrop Forest",
    "steps": [
     {
      "type": "interact"
@@ -625,7 +625,7 @@
   {
    "id": 30,
    "name": "Rigamatroll",
-   "area": "Nibbleheim Mine",
+   "area": "Nibbleheim",
    "steps": [
     {
      "type": "explore"
@@ -653,7 +653,7 @@
   {
    "id": 31,
    "name": "Better Choco-Late Than Never",
-   "area": "Nibbleheim Mine",
+   "area": "Nibbleheim",
    "steps": [
     {
      "type": "talk"
@@ -674,7 +674,7 @@
   {
    "id": 32,
    "name": "Overtasking",
-   "area": "Nibbleheim Mine",
+   "area": "Nibbleheim",
    "steps": [
     {
      "type": "explore"
@@ -695,7 +695,7 @@
   {
    "id": 33,
    "name": "Cursed-Case Scenario",
-   "area": "Nibbleheim Mine",
+   "area": "Nibbleheim",
    "steps": [
     {
      "type": "pet"
@@ -722,7 +722,7 @@
   {
    "id": 34,
    "name": "The Proofing is in the Pudding",
-   "area": "Nibbleheim Mine",
+   "area": "Nibbleheim",
    "steps": [
     {
      "type": "explore"
@@ -734,7 +734,7 @@
   {
    "id": 35,
    "name": "The Truth is in the Treacle",
-   "area": "Nibbleheim Mine",
+   "area": "Nibbleheim",
    "steps": [
     {
      "type": "mob"
@@ -753,7 +753,7 @@
   {
    "id": 36,
    "name": "Oh Me, Oh Mine",
-   "area": "Nibbleheim Mine",
+   "area": "Nibbleheim Mines",
    "steps": [
     {
      "type": "talk"
@@ -774,7 +774,7 @@
   {
    "id": 37,
    "name": "Under The Candy Coating",
-   "area": "Nibbleheim Mine",
+   "area": "Nibbleheim Mines",
    "steps": [
     {
      "type": "talk"
@@ -795,7 +795,7 @@
   {
    "id": 38,
    "name": "Copy Waste-Ya!",
-   "area": "Gutenstadt",
+   "area": "Nibbleheim Mines",
    "steps": [
     {
      "type": "explore"
@@ -807,7 +807,7 @@
   {
    "id": 39,
    "name": "Can Haz Qhats!",
-   "area": "Gutenstadt",
+   "area": "Nibbleheim",
    "steps": [
     {
      "type": "explore"
@@ -835,7 +835,7 @@
   {
    "id": 40,
    "name": "Candy Barred",
-   "area": "Gutenstadt",
+   "area": "Nibbleheim",
    "steps": [
     {
      "type": "explore"
@@ -859,7 +859,7 @@
   {
    "id": 41,
    "name": "High-Fructose Action",
-   "area": "Gutenstadt",
+   "area": "Nibbleheim Mines",
    "steps": [
     {
      "type": "explore"
@@ -880,7 +880,7 @@
   {
    "id": 42,
    "name": "The Guten Escape",
-   "area": "Gutenstadt",
+   "area": "Nibbleheim",
    "steps": [
     {
      "type": "talk"
@@ -904,7 +904,7 @@
   {
    "id": 43,
    "name": "Mage Against The Machine",
-   "area": "Gutenstadt",
+   "area": "Nibbleheim",
    "steps": [
     {
      "type": "talk"
@@ -922,7 +922,7 @@
   {
    "id": 44,
    "name": "Nana Goes Nanners",
-   "area": "Gutenstadt",
+   "area": "Nibbleheim",
    "steps": [
     {
      "type": "mob"
@@ -947,7 +947,7 @@
   {
    "id": 45,
    "name": "Forest Stumps",
-   "area": "Black Licorice Forest",
+   "area": "Nibbleheim",
    "steps": [
     {
      "type": "talk"
@@ -974,7 +974,7 @@
   {
    "id": 46,
    "name": "Witch Way",
-   "area": "Black Licorice Forest",
+   "area": "Nibbleheim",
    "steps": [
     {
      "type": "explore"
@@ -1001,7 +1001,7 @@
   {
    "id": 47,
    "name": "Sugar Plum Rotten",
-   "area": "Black Licorice Forest",
+   "area": "Gutenstadt",
    "steps": [
     {
      "type": "explore"
@@ -1016,7 +1016,7 @@
   {
    "id": 48,
    "name": "Gum Runner",
-   "area": "Black Licorice Forest",
+   "area": "Gutenstadt",
    "steps": [
     {
      "type": "explore"
@@ -1032,7 +1032,7 @@
   {
    "id": 49,
    "name": "The Power of Sour",
-   "area": "Black Licorice Forest",
+   "area": "Gutenstadt",
    "steps": [
     {
      "type": "talk"
@@ -1050,7 +1050,7 @@
   {
    "id": 50,
    "name": "What's The Farm?",
-   "area": "Candy Corn Farm",
+   "area": "Gutenstadt",
    "steps": [
     {
      "type": "interact"
@@ -1071,7 +1071,7 @@
   {
    "id": 51,
    "name": "Brudel Legend",
-   "area": "Candy Corn Farm",
+   "area": "Gutenstadt",
    "steps": [
     {
      "type": "explore"
@@ -1096,7 +1096,7 @@
   {
    "id": 52,
    "name": "Moose Spit",
-   "area": "Candy Corn Farm",
+   "area": "Gutenstadt",
    "steps": [
     {
      "type": "d_and_c"
@@ -1114,7 +1114,7 @@
   {
    "id": 53,
    "name": "Corporate Espiomancy",
-   "area": "Candy Corn Farm",
+   "area": "Gutenstadt",
    "steps": [
     {
      "type": "talk"
@@ -1126,7 +1126,7 @@
   {
    "id": 54,
    "name": "Secret Dross",
-   "area": "Candy Corn Farm",
+   "area": "Gutenstadt",
    "steps": [
     {
      "type": "mob"
@@ -1160,7 +1160,7 @@
   {
    "id": 55,
    "name": "Words of Power",
-   "area": "Candy Corn Farm",
+   "area": "Gutenstadt",
    "steps": [
     {
      "type": "photomancy"
@@ -1175,7 +1175,7 @@
   {
    "id": 56,
    "name": "You Don't Know Gumberjack",
-   "area": "Candy Corn Farm",
+   "area": "Gutenstadt",
    "steps": [
     {
      "type": "mob"
@@ -1200,7 +1200,7 @@
   {
    "id": 57,
    "name": "Something Wonky This Way Comes",
-   "area": "Candy Corn Farm",
+   "area": "Black Licorice Forest",
    "steps": [
     {
      "type": "explore"
@@ -1324,7 +1324,7 @@
   {
    "id": 62,
    "name": "Get To Gobblering",
-   "area": "Gobblerton",
+   "area": "Candy Corn Farm",
    "steps": [
     {
      "type": "mob"
@@ -1339,7 +1339,7 @@
   {
    "id": 63,
    "name": "You Are What You Gobble",
-   "area": "Gobblerton",
+   "area": "Candy Corn Farm",
    "steps": [
     {
      "type": "talk"
@@ -1363,7 +1363,7 @@
   {
    "id": 64,
    "name": "King Sized Conundrum",
-   "area": "Gobblerton",
+   "area": "Candy Corn Farm",
    "steps": [
     {
      "type": "talk"
@@ -1387,7 +1387,7 @@
   {
    "id": 65,
    "name": "Hit The Gym",
-   "area": "Gobblerton",
+   "area": "Candy Corn Farm",
    "steps": [
     {
      "type": "explore"
@@ -1402,7 +1402,7 @@
   {
    "id": 66,
    "name": "One Snotty Gym",
-   "area": "Gobblerton",
+   "area": "Candy Corn Farm",
    "steps": [
     {
      "type": "explore"
@@ -1430,7 +1430,7 @@
   {
    "id": 67,
    "name": "Work Witch",
-   "area": "Gobblerton",
+   "area": "Candy Corn Farm",
    "steps": [
     {
      "type": "d_and_c"
@@ -1445,7 +1445,7 @@
   {
    "id": 68,
    "name": "Mmmmm, Knowledge",
-   "area": "Gobblerton",
+   "area": "Candy Corn Farm",
    "steps": [
     {
      "type": "explore"
@@ -1466,7 +1466,7 @@
   {
    "id": 69,
    "name": "GobbSmacked!",
-   "area": "Gobblerton",
+   "area": "Candy Corn Farm",
    "steps": [
     {
      "type": "explore"
@@ -1478,7 +1478,7 @@
   {
    "id": 70,
    "name": "The King is in the Building",
-   "area": "Gobblerton",
+   "area": "Candy Corn Farm",
    "steps": [
     {
      "type": "explore"
@@ -1494,7 +1494,7 @@
   {
    "id": 71,
    "name": "Nothingburger Extra cheese",
-   "area": "Gobblerton",
+   "area": "Candy Corn Farm",
    "steps": [
     {
      "type": "interact"
@@ -1521,7 +1521,7 @@
   {
    "id": 72,
    "name": "The Good Kind of Crop Dusting",
-   "area": "Gobblerton",
+   "area": "Candy Corn Farm",
    "steps": [
     {
      "type": "interact"
@@ -1536,7 +1536,7 @@
   {
    "id": 73,
    "name": "Please Pass the Jelly",
-   "area": "Gobblerton",
+   "area": "Candy Corn Farm",
    "steps": [
     {
      "type": "mob"
@@ -1555,7 +1555,7 @@
   {
    "id": 74,
    "name": "Just What They Kneaded",
-   "area": "Gobblerton",
+   "area": "Black Licorice Forest",
    "steps": [
     {
      "type": "talk"
@@ -1579,7 +1579,7 @@
   {
    "id": 75,
    "name": "Gobb-U-Ler Mechanics",
-   "area": "Gobblerton",
+   "area": "Black Licorice Forest",
    "steps": [
     {
      "type": "talk"
@@ -1606,7 +1606,7 @@
   {
    "id": 76,
    "name": "World of Spycraft",
-   "area": "Karamelle City",
+   "area": "Black Licorice Forest",
    "steps": [
     {
      "type": "talk"
@@ -1624,7 +1624,7 @@
   {
    "id": 77,
    "name": "What is Your Function?",
-   "area": "Karamelle City",
+   "area": "Black Licorice Forest",
    "steps": [
     {
      "type": "talk"
@@ -1636,7 +1636,7 @@
   {
    "id": 78,
    "name": "Sweetened With Splendorphins",
-   "area": "Karamelle City",
+   "area": "Gobblerton",
    "steps": [
     {
      "type": "explore"
@@ -1664,7 +1664,7 @@
   {
    "id": 79,
    "name": "Familiar Ground",
-   "area": "Karamelle City",
+   "area": "Gobblerton",
    "steps": [
     {
      "type": "explore"
@@ -1676,7 +1676,7 @@
   {
    "id": 80,
    "name": "Ninja-Bread House",
-   "area": "Karamelle City",
+   "area": "Gobblerton",
    "steps": [
     {
      "type": "mob"
@@ -1701,7 +1701,7 @@
   {
    "id": 81,
    "name": "Worm Notice",
-   "area": "Karamelle City",
+   "area": "Gobblerton",
    "steps": [
     {
      "type": "explore"
@@ -1713,7 +1713,7 @@
   {
    "id": 82,
    "name": "Lair of The Spirit Eater",
-   "area": "Karamelle City",
+   "area": "Gobblerton",
    "steps": [
     {
      "type": "interact"
@@ -1744,7 +1744,7 @@
   {
    "id": 83,
    "name": "Supervillain Team-Up",
-   "area": "Karamelle City",
+   "area": "Gobblerton",
    "steps": [
     {
      "type": "explore"
@@ -1762,7 +1762,7 @@
   {
    "id": 84,
    "name": "Into The Unknown",
-   "area": "Karamelle City",
+   "area": "Gobblerton",
    "steps": [
     {
      "type": "explore"
@@ -1774,7 +1774,7 @@
   {
    "id": 85,
    "name": "We Have Met The Enemy",
-   "area": "Karamelle City",
+   "area": "Gobblerton",
    "steps": [
     {
      "type": "mob"
@@ -1799,7 +1799,7 @@
   {
    "id": 86,
    "name": "The Ultimate Mystery",
-   "area": "Karamelle City",
+   "area": "Gobblerton",
    "steps": [
     {
      "type": "explore"
@@ -1811,7 +1811,7 @@
   {
    "id": 87,
    "name": "...And They is Us!",
-   "area": "Karamelle City",
+   "area": "Gobblerton",
    "steps": [
     {
      "type": "explore"
@@ -1827,7 +1827,7 @@
   {
    "id": 88,
    "name": "Everything And Nothing",
-   "area": "Karamelle City",
+   "area": "Gobblerton",
    "steps": [
     {
      "type": "talk"

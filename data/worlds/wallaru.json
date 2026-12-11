@@ -6,7 +6,7 @@
   {
    "id": 1,
    "name": "Das Day Afternoon",
-   "area": "The Arcanum / Conatus",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "talk"
@@ -27,7 +27,7 @@
   {
    "id": 2,
    "name": "The Quest For Dirt!",
-   "area": "The Arcanum / Conatus",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "explore"
@@ -45,7 +45,7 @@
   {
    "id": 3,
    "name": "Walla-Me-And-You",
-   "area": "The Arcanum / Conatus",
+   "area": "Panopticon",
    "steps": [
     {
      "type": "talk"
@@ -205,7 +205,7 @@
   {
    "id": 10,
    "name": "Wrong Place, Wrong Shrine",
-   "area": "Kingsland",
+   "area": "Hope Springs",
    "steps": [
     {
      "type": "explore"
@@ -284,7 +284,7 @@
   {
    "id": 14,
    "name": "Out And Walkabout",
-   "area": "Outback",
+   "area": "Kingsland",
    "steps": [
     {
      "type": "mob"
@@ -299,7 +299,7 @@
   {
    "id": 15,
    "name": "Stop And Goanna",
-   "area": "Outback",
+   "area": "Kingsland",
    "steps": [
     {
      "type": "explore"
@@ -320,7 +320,7 @@
   {
    "id": 16,
    "name": "Ride Or Cry",
-   "area": "Outback",
+   "area": "Kingsland",
    "steps": [
     {
      "type": "explore"
@@ -420,7 +420,7 @@
   {
    "id": 21,
    "name": "Up in the Sky, It's a Bird!",
-   "area": "Hope Springs",
+   "area": "Outback",
    "steps": [
     {
      "type": "explore"
@@ -438,7 +438,7 @@
   {
    "id": 22,
    "name": "Bank Run",
-   "area": "Hope Springs",
+   "area": "Outback",
    "steps": [
     {
      "type": "cheat"
@@ -487,7 +487,7 @@
   {
    "id": 24,
    "name": "Hero Of The Trails",
-   "area": "Outback",
+   "area": "Hope Springs",
    "steps": [
     {
      "type": "explore"
@@ -505,7 +505,7 @@
   {
    "id": 25,
    "name": "Ridgy-Didge",
-   "area": "Outback",
+   "area": "Hope Springs",
    "steps": [
     {
      "type": "mob"
@@ -542,7 +542,7 @@
   {
    "id": 26,
    "name": "The Way Of The Wombat",
-   "area": "Outback",
+   "area": "Hope Springs",
    "steps": [
     {
      "type": "talk"
@@ -578,7 +578,7 @@
   {
    "id": 28,
    "name": "Wobbegong With The Wind",
-   "area": "Wobbegong Territory",
+   "area": "Outback",
    "steps": [
     {
      "type": "explore"
@@ -602,7 +602,7 @@
   {
    "id": 29,
    "name": "Judicial Ranch",
-   "area": "Collie Ranch",
+   "area": "Outback",
    "steps": [
     {
      "type": "explore"
@@ -620,7 +620,7 @@
   {
    "id": 30,
    "name": "Mortal Wombat!",
-   "area": "Collie Ranch",
+   "area": "Outback",
    "steps": [
     {
      "type": "d_and_c"
@@ -635,7 +635,7 @@
   {
    "id": 31,
    "name": "Good Golly, Ned Collie!",
-   "area": "Collie Ranch",
+   "area": "Outback",
    "steps": [
     {
      "type": "explore"
@@ -647,7 +647,7 @@
   {
    "id": 32,
    "name": "Wild West Pasture",
-   "area": "Collie Ranch",
+   "area": "Outback",
    "steps": [
     {
      "type": "mob"
@@ -672,7 +672,7 @@
   {
    "id": 33,
    "name": "Talk Of The Town",
-   "area": "Collie Ranch",
+   "area": "Wobbegong Territory",
    "steps": [
     {
      "type": "talk"
@@ -684,7 +684,7 @@
   {
    "id": 34,
    "name": "Drove Me Crazy",
-   "area": "Wobbegong Territory",
+   "area": "Collie Ranch",
    "steps": [
     {
      "type": "explore"
@@ -702,7 +702,7 @@
   {
    "id": 35,
    "name": "Funyips With Bunyips",
-   "area": "Wobbegong Territory",
+   "area": "Collie Ranch",
    "steps": [
     {
      "type": "explore"
@@ -726,7 +726,7 @@
   {
    "id": 36,
    "name": "Smoothie Operator",
-   "area": "Wobbegong Territory",
+   "area": "Collie Ranch",
    "steps": [
     {
      "type": "explore"
@@ -738,7 +738,7 @@
   {
    "id": 37,
    "name": "What Dreams May Bun",
-   "area": "Wobbegong Territory",
+   "area": "Collie Ranch",
    "steps": [
     {
      "type": "elite"
@@ -757,7 +757,7 @@
   {
    "id": 38,
    "name": "Collie Collared",
-   "area": "Wobbegong Territory",
+   "area": "Collie Ranch",
    "steps": [
     {
      "type": "explore"
@@ -775,7 +775,7 @@
   {
    "id": 39,
    "name": "Despairing Is Caring",
-   "area": "Wobbegong Territory",
+   "area": "Collie Ranch",
    "steps": [
     {
      "type": "interact"
@@ -796,7 +796,7 @@
   {
    "id": 40,
    "name": "Judging Judges",
-   "area": "Collie Ranch",
+   "area": "Wobbegong Territory",
    "steps": [
     {
      "type": "talk"
@@ -823,7 +823,7 @@
   {
    "id": 41,
    "name": "Bombshell Report",
-   "area": "Collie Ranch",
+   "area": "Wobbegong Territory",
    "steps": [
     {
      "type": "talk"
@@ -835,7 +835,7 @@
   {
    "id": 42,
    "name": "Dirty Judges",
-   "area": "Collie Ranch",
+   "area": "Wobbegong Territory",
    "steps": [
     {
      "type": "explore"
@@ -863,7 +863,7 @@
   {
    "id": 43,
    "name": "Next At Wombat",
-   "area": "Collie Ranch",
+   "area": "Wobbegong Territory",
    "steps": [
     {
      "type": "d_and_c"
@@ -878,7 +878,7 @@
   {
    "id": 44,
    "name": "Hems For All He's Worth",
-   "area": "Collie Ranch",
+   "area": "Wobbegong Territory",
    "steps": [
     {
      "type": "explore"
@@ -893,7 +893,7 @@
   {
    "id": 45,
    "name": "War, What Is He Good For?",
-   "area": "Collie Ranch",
+   "area": "Wobbegong Territory",
    "steps": [
     {
      "type": "explore"
@@ -912,7 +912,7 @@
   {
    "id": 46,
    "name": "Red Ned Redemption",
-   "area": "Collie Ranch",
+   "area": "Wobbegong Territory",
    "steps": [
     {
      "type": "interact"
@@ -952,7 +952,7 @@
   {
    "id": 48,
    "name": "The Little Prince",
-   "area": "Wobbegong Territory",
+   "area": "Collie Ranch",
    "steps": [
     {
      "type": "explore"
@@ -976,7 +976,7 @@
   {
    "id": 49,
    "name": "Drop Bear Gorgeous",
-   "area": "Eucalyptus Forest",
+   "area": "Collie Ranch",
    "steps": [
     {
      "type": "explore"
@@ -994,7 +994,7 @@
   {
    "id": 50,
    "name": "Mighty Drover Kanga-Rangers",
-   "area": "Eucalyptus Forest",
+   "area": "Collie Ranch",
    "steps": [
     {
      "type": "explore"
@@ -1033,7 +1033,7 @@
   {
    "id": 51,
    "name": "Dreamwalking, Dreamtalking",
-   "area": "Eucalyptus Forest",
+   "area": "Collie Ranch",
    "steps": [
     {
      "type": "d_and_c"
@@ -1054,7 +1054,7 @@
   {
    "id": 52,
    "name": "Thrills and Bills",
-   "area": "Billabong Resort",
+   "area": "Collie Ranch",
    "steps": [
     {
      "type": "talk"
@@ -1075,7 +1075,7 @@
   {
    "id": 53,
    "name": "Not-So-Jolly Rozzer",
-   "area": "Billabong Resort",
+   "area": "Collie Ranch",
    "steps": [
     {
      "type": "talk"
@@ -1117,7 +1117,7 @@
   {
    "id": 54,
    "name": "Paranoia Activity",
-   "area": "Billabong Resort",
+   "area": "Collie Ranch",
    "steps": [
     {
      "type": "interact"
@@ -1135,7 +1135,7 @@
   {
    "id": 55,
    "name": "The Great Explo-Dition",
-   "area": "Billabong Resort",
+   "area": "Collie Ranch",
    "steps": [
     {
      "type": "interact"
@@ -1150,7 +1150,7 @@
   {
    "id": 56,
    "name": "Creatures From Billabong Lagoons",
-   "area": "Billabong Resort",
+   "area": "Collie Ranch",
    "steps": [
     {
      "type": "explore"
@@ -1178,7 +1178,7 @@
   {
    "id": 57,
    "name": "The Key To Locke",
-   "area": "Billabong Resort",
+   "area": "Collie Ranch",
    "steps": [
     {
      "type": "talk"
@@ -1196,7 +1196,7 @@
   {
    "id": 58,
    "name": "Lake Of Ire",
-   "area": "Eucalyptus Forest",
+   "area": "Wobbegong Territory",
    "steps": [
     {
      "type": "talk"
@@ -1263,7 +1263,7 @@
   {
    "id": 61,
    "name": "Cane-Do Attitude",
-   "area": "Billabong Resort",
+   "area": "Eucalyptus Forest",
    "steps": [
     {
      "type": "explore"
@@ -1284,7 +1284,7 @@
   {
    "id": 62,
    "name": "The Woe Warrior",
-   "area": "Wobbegong Territory",
+   "area": "Billabong Resort",
    "steps": [
     {
      "type": "explore"
@@ -1305,7 +1305,7 @@
   {
    "id": 63,
    "name": "Furryosa Woe",
-   "area": "Wobbegong Territory",
+   "area": "Billabong Resort",
    "steps": [
     {
      "type": "explore"
@@ -1329,7 +1329,7 @@
   {
    "id": 64,
    "name": "The Great Dreamscape",
-   "area": "Eucalyptus Forest",
+   "area": "Billabong Resort",
    "steps": [
     {
      "type": "interact"
@@ -1353,7 +1353,7 @@
   {
    "id": 65,
    "name": "The Dream Master",
-   "area": "The Dreaming",
+   "area": "Billabong Resort",
    "steps": [
     {
      "type": "explore"
@@ -1374,7 +1374,7 @@
   {
    "id": 66,
    "name": "Nightmare On Memory Lane",
-   "area": "The Dreaming",
+   "area": "Billabong Resort",
    "steps": [
     {
      "type": "talk"
@@ -1386,7 +1386,7 @@
   {
    "id": 67,
    "name": "A New Nightmare",
-   "area": "The Dreaming",
+   "area": "Billabong Resort",
    "steps": [
     {
      "type": "explore"
@@ -1408,7 +1408,7 @@
   {
    "id": 68,
    "name": "Veggie's Revenge",
-   "area": "The Dreaming",
+   "area": "Billabong Resort",
    "steps": [
     {
      "type": "explore"
@@ -1429,7 +1429,7 @@
   {
    "id": 69,
    "name": "The Dream Child",
-   "area": "The Dreaming",
+   "area": "Eucalyptus Forest",
    "steps": [
     {
      "type": "explore"
@@ -1444,7 +1444,7 @@
   {
    "id": 70,
    "name": "The Dream Warriors",
-   "area": "The Dreaming",
+   "area": "Eucalyptus Forest",
    "steps": [
     {
      "type": "mob"
@@ -1469,7 +1469,7 @@
   {
    "id": 71,
    "name": "Freddie's Dread",
-   "area": "The Dreaming",
+   "area": "Eucalyptus Forest",
    "steps": [
     {
      "type": "explore"
@@ -1481,7 +1481,7 @@
   {
    "id": 72,
    "name": "The Final Nightmare",
-   "area": "The Dreaming",
+   "area": "Eucalyptus Forest",
    "steps": [
     {
      "type": "explore"
@@ -1497,7 +1497,7 @@
   {
    "id": 73,
    "name": "Dreams of Nothing",
-   "area": "The Dreaming",
+   "area": "Billabong Resort",
    "steps": [
     {
      "type": "interact"
@@ -1509,7 +1509,7 @@
   {
    "id": 74,
    "name": "Yes, To Novus!",
-   "area": "The Dreaming",
+   "area": "Wobbegong Territory",
    "steps": [
     {
      "type": "explore"
@@ -1524,7 +1524,7 @@
   {
    "id": 75,
    "name": "Novus, No More",
-   "area": "Conatus / La Ville Rose",
+   "area": "Wobbegong Territory",
    "steps": [
     {
      "type": "talk"
@@ -1554,7 +1554,7 @@
   {
    "id": 76,
    "name": "Heroes Of Old",
-   "area": "Telos / Wildlands",
+   "area": "Eucalyptus Forest",
    "steps": [
     {
      "type": "explore"
@@ -1575,7 +1575,7 @@
   {
    "id": 77,
    "name": "Bam, Zoom, To The Doom",
-   "area": "Conatus / Doom Moon",
+   "area": "The Dreaming",
    "steps": [
     {
      "type": "talk"
@@ -1587,7 +1587,7 @@
   {
    "id": 78,
    "name": "The Man On The Moon Is The Engineer",
-   "area": "Conatus / Doom Moon",
+   "area": "The Dreaming",
    "steps": [
     {
      "type": "mob"
@@ -1612,7 +1612,7 @@
   {
    "id": 79,
    "name": "Moon Magic!",
-   "area": "Conatus / Doom Moon",
+   "area": "The Dreaming",
    "steps": [
     {
      "type": "explore"
@@ -1624,7 +1624,7 @@
   {
    "id": 80,
    "name": "Wailers On The Moon",
-   "area": "Conatus / Doom Moon",
+   "area": "The Dreaming",
    "steps": [
     {
      "type": "mob"
@@ -1649,7 +1649,7 @@
   {
    "id": 81,
    "name": "Wizard Vs. Spiral",
-   "area": "Conatus / Doom Moon",
+   "area": "The Dreaming",
    "steps": [
     {
      "type": "explore"
@@ -1676,7 +1676,7 @@
   {
    "id": 82,
    "name": "Doom Moon 101",
-   "area": "Conatus / Doom Moon",
+   "area": "The Dreaming",
    "steps": [
     {
      "type": "explore"
@@ -1692,7 +1692,7 @@
   {
    "id": 83,
    "name": "Pax Arcana",
-   "area": "The Arcanum / Conatus",
+   "area": "The Dreaming",
    "steps": [
     {
      "type": "explore"

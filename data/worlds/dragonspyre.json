@@ -6,7 +6,7 @@
   {
    "id": 1,
    "name": "Bad Blood",
-   "area": "Wizard City",
+   "area": "The Commons",
    "steps": [
     {
      "type": "talk"
@@ -30,7 +30,7 @@
   {
    "id": 2,
    "name": "Crystal-Matic",
-   "area": "Wizard City",
+   "area": "The Basilica",
    "steps": [
     {
      "type": "explore"
@@ -45,7 +45,7 @@
   {
    "id": 3,
    "name": "Holger's Crystals",
-   "area": "Wizard City",
+   "area": "The Atheneum",
    "steps": [
     {
      "type": "interact"
@@ -60,7 +60,7 @@
   {
    "id": 4,
    "name": "Stone Tower Pilot",
-   "area": "The Tower Archives",
+   "area": "The Atheneum",
    "steps": [
     {
      "type": "explore"
@@ -216,7 +216,7 @@
   {
    "id": 13,
    "name": "Warkeeper",
-   "area": "Plaza of Conquests",
+   "area": "The Atheneum",
    "steps": [
     {
      "type": "talk"
@@ -427,7 +427,7 @@
   {
    "id": 27,
    "name": "Don't Fall In",
-   "area": "The Grand Chasm",
+   "area": "The Atheneum",
    "steps": [
     {
      "type": "talk"
@@ -551,7 +551,7 @@
   {
    "id": 35,
    "name": "Back to the Beginning",
-   "area": "The Grand Chasm",
+   "area": "The Grand Chasm Past",
    "steps": [
     {
      "type": "talk"
@@ -570,7 +570,7 @@
   {
    "id": 36,
    "name": "The Vault of Fire",
-   "area": "The Grand Chasm",
+   "area": "The Grand Chasm Past",
    "steps": [
     {
      "type": "talk"
@@ -631,7 +631,7 @@
   {
    "id": 40,
    "name": "Portal Decay",
-   "area": "The Drake Hatchery",
+   "area": "Plaza of Conquests",
    "steps": [
     {
      "type": "explore"
@@ -646,7 +646,7 @@
   {
    "id": 41,
    "name": "The Glamorous Life",
-   "area": "The Drake Hatchery",
+   "area": "Plaza of Conquests",
    "steps": [
     {
      "type": "mob"
@@ -674,7 +674,7 @@
   {
    "id": 42,
    "name": "Control Ring",
-   "area": "The Drake Hatchery",
+   "area": "The Basilica",
    "steps": [
     {
      "type": "explore"
@@ -689,7 +689,7 @@
   {
    "id": 43,
    "name": "Welcome to the Academy",
-   "area": "The Drake Hatchery",
+   "area": "The Basilica",
    "steps": [
     {
      "type": "talk"
@@ -701,7 +701,7 @@
   {
    "id": 44,
    "name": "Textbook Example",
-   "area": "The Drake Hatchery",
+   "area": "The Necropolis",
    "steps": [
     {
      "type": "d_and_c"
@@ -824,7 +824,7 @@
   {
    "id": 52,
    "name": "Passing Out",
-   "area": "The Crucible",
+   "area": "The Drake Hatchery",
    "steps": [
     {
      "type": "talk"
@@ -836,7 +836,7 @@
   {
    "id": 53,
    "name": "A Strenuous Course",
-   "area": "The Crucible",
+   "area": "The Drake Hatchery",
    "steps": [
     {
      "type": "talk"
@@ -848,7 +848,7 @@
   {
    "id": 54,
    "name": "Back in Session",
-   "area": "The Crucible",
+   "area": "The Necropolis",
    "steps": [
     {
      "type": "d_and_c"
@@ -1069,7 +1069,7 @@
   {
    "id": 65,
    "name": "Bridge to Over There",
-   "area": "The Labyrinth",
+   "area": "The Crucible",
    "steps": [
     {
      "type": "talk"
@@ -1223,7 +1223,7 @@
   {
    "id": 72,
    "name": "Fire Shield",
-   "area": "Dragonspyre Academy",
+   "area": "The Atheneum",
    "steps": [
     {
      "type": "elite"
@@ -1248,7 +1248,7 @@
   {
    "id": 73,
    "name": "Win or Go Home",
-   "area": "Dragonspyre Academy",
+   "area": "The Basilica",
    "steps": [
     {
      "type": "explore"
@@ -1263,7 +1263,7 @@
   {
    "id": 74,
    "name": "Wizard Tours",
-   "area": "Dragonspyre Academy",
+   "area": "The Basilica",
    "steps": [
     {
      "type": "boss"
@@ -1299,7 +1299,7 @@
   {
    "id": 75,
    "name": "Headless Rider",
-   "area": "Crystal Grove",
+   "area": "Dragonspyre Academy",
    "steps": [
     {
      "type": "explore"
@@ -1314,7 +1314,7 @@
   {
    "id": 76,
    "name": "Quest for Perfection",
-   "area": "Crystal Grove",
+   "area": "Dragonspyre Academy",
    "steps": [
     {
      "type": "interact"
@@ -1329,7 +1329,7 @@
   {
    "id": 77,
    "name": "Root of the Problem",
-   "area": "Crystal Grove",
+   "area": "The Crystal Grove",
    "steps": [
     {
      "type": "interact"
@@ -1345,7 +1345,7 @@
   {
    "id": 78,
    "name": "Cutter's Way",
-   "area": "Crystal Grove",
+   "area": "The Crystal Grove",
    "steps": [
     {
      "type": "mob"
@@ -1363,7 +1363,7 @@
   {
    "id": 79,
    "name": "Room to Breathe",
-   "area": "Crystal Grove",
+   "area": "The Crystal Grove",
    "steps": [
     {
      "type": "mob"
@@ -1378,7 +1378,7 @@
   {
    "id": 80,
    "name": "A Quiet Place to Work",
-   "area": "Crystal Grove",
+   "area": "The Crystal Grove",
    "steps": [
     {
      "type": "talk"
@@ -1390,7 +1390,7 @@
   {
    "id": 81,
    "name": "Sit and Spin",
-   "area": "Crystal Grove",
+   "area": "The Crystal Grove",
    "steps": [
     {
      "type": "d_and_c"
@@ -1420,7 +1420,7 @@
   {
    "id": 83,
    "name": "Table Where?",
-   "area": "Crystal Grove",
+   "area": "The Crystal Grove",
    "steps": [
     {
      "type": "boss"
@@ -1438,7 +1438,7 @@
   {
    "id": 84,
    "name": "Staff Assembly",
-   "area": "Crystal Grove",
+   "area": "The Crystal Grove",
    "steps": [
     {
      "type": "talk"
@@ -1453,7 +1453,7 @@
   {
    "id": 85,
    "name": "Forged in Fire",
-   "area": "Crystal Grove",
+   "area": "The Crystal Grove",
    "steps": [
     {
      "type": "interact"
@@ -1468,7 +1468,7 @@
   {
    "id": 86,
    "name": "Earn Your Wings",
-   "area": "The Drake Hatchery",
+   "area": "Dragonspyre Academy",
    "steps": [
     {
      "type": "talk"
@@ -1480,7 +1480,7 @@
   {
    "id": 87,
    "name": "Mother of Fire",
-   "area": "The Drake Hatchery",
+   "area": "Dragonspyre Academy",
    "steps": [
     {
      "type": "talk"
@@ -1583,7 +1583,7 @@
   {
    "id": 93,
    "name": "Fly Free",
-   "area": "The Forum",
+   "area": "The Drake Hatchery",
    "steps": [
     {
      "type": "explore"
@@ -1598,7 +1598,7 @@
   {
    "id": 94,
    "name": "Hit the Books",
-   "area": "The Forum",
+   "area": "The Drake Hatchery",
    "steps": [
     {
      "type": "interact"
@@ -1799,7 +1799,7 @@
   {
    "id": 107,
    "name": "The Final Countdown",
-   "area": "The Forum",
+   "area": "The Drake Hatchery",
    "steps": [
     {
      "type": "interact"

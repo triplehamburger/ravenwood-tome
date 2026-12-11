@@ -6,7 +6,7 @@
   {
    "id": 1,
    "name": "Letters of Light",
-   "area": "Wizard City",
+   "area": "The Commons",
    "steps": [
     {
      "type": "talk"
@@ -27,7 +27,7 @@
   {
    "id": 2,
    "name": "Calling the Council",
-   "area": "Wizard City",
+   "area": "The Commons",
    "steps": [
     {
      "type": "talk"
@@ -45,7 +45,7 @@
   {
    "id": 3,
    "name": "Emissaries of Light",
-   "area": "Wizard City",
+   "area": "Isle Of Arachnis",
    "steps": [
     {
      "type": "talk"
@@ -57,7 +57,7 @@
   {
    "id": 4,
    "name": "Proof of Life",
-   "area": "Wizard City",
+   "area": "Isle Of Arachnis",
    "steps": [
     {
      "type": "elite"
@@ -72,7 +72,7 @@
   {
    "id": 5,
    "name": "The Last Seed",
-   "area": "Wizard City",
+   "area": "Isle Of Arachnis",
    "steps": [
     {
      "type": "talk"
@@ -84,7 +84,7 @@
   {
    "id": 6,
    "name": "Last Rites",
-   "area": "Wizard City",
+   "area": "Isle Of Arachnis",
    "steps": [
     {
      "type": "mob"
@@ -102,7 +102,7 @@
   {
    "id": 7,
    "name": "The Third Point",
-   "area": "Wizard City",
+   "area": "Isle Of Arachnis",
    "steps": [
     {
      "type": "talk"
@@ -114,7 +114,7 @@
   {
    "id": 8,
    "name": "Diamond Forge",
-   "area": "Wizard City",
+   "area": "Isle Of Arachnis",
    "steps": [
     {
      "type": "interact"
@@ -129,7 +129,7 @@
   {
    "id": 9,
    "name": "Cruel Forces",
-   "area": "Bastion",
+   "area": "Isle Of Arachnis",
    "steps": [
     {
      "type": "interact"
@@ -262,7 +262,7 @@
   {
    "id": 16,
    "name": "Market Street",
-   "area": "Silent Market",
+   "area": "Bastion",
    "steps": [
     {
      "type": "talk"
@@ -362,7 +362,7 @@
   {
    "id": 22,
    "name": "Mouse in the Moon",
-   "area": "Moon Cliffs",
+   "area": "Silent Market",
    "steps": [
     {
      "type": "explore"
@@ -881,7 +881,7 @@
   {
    "id": 52,
    "name": "Carry On",
-   "area": "Silent Market",
+   "area": "Last Wood",
    "steps": [
     {
      "type": "talk"
@@ -911,7 +911,7 @@
   {
    "id": 54,
    "name": "You Shouldn't Have",
-   "area": "Silent Market",
+   "area": "Bastion",
    "steps": [
     {
      "type": "boss"
@@ -926,7 +926,7 @@
   {
    "id": 55,
    "name": "Crack in the Mask",
-   "area": "Tyrian Gorge",
+   "area": "Bastion",
    "steps": [
     {
      "type": "explore"
@@ -1025,7 +1025,7 @@
   {
    "id": 61,
    "name": "Soaring Free",
-   "area": "Last Wood",
+   "area": "Tyrian Gorge",
    "steps": [
     {
      "type": "talk"
@@ -1109,7 +1109,7 @@
   {
    "id": 67,
    "name": "How I Learned to Stop Worrying",
-   "area": "Tyrian Gorge",
+   "area": "Last Wood",
    "steps": [
     {
      "type": "explore"
@@ -1312,7 +1312,7 @@
   {
    "id": 78,
    "name": "Fly Me to the Woods",
-   "area": "Last Wood / Moon Cliffs / Bastion",
+   "area": "Tyrian Gorge",
    "steps": [
     {
      "type": "talk"
@@ -1324,7 +1324,7 @@
   {
    "id": 79,
    "name": "Planning the Attack",
-   "area": "Last Wood / Moon Cliffs / Bastion",
+   "area": "Tyrian Gorge",
    "steps": [
     {
      "type": "mob"
@@ -1345,7 +1345,7 @@
   {
    "id": 80,
    "name": "First Through the Breach",
-   "area": "Last Wood / Moon Cliffs / Bastion",
+   "area": "Last Wood",
    "steps": [
     {
      "type": "elite"
@@ -1366,7 +1366,7 @@
   {
    "id": 81,
    "name": "Face of a Queen",
-   "area": "Last Wood / Moon Cliffs / Bastion",
+   "area": "Last Wood",
    "steps": [
     {
      "type": "talk"
@@ -1378,7 +1378,7 @@
   {
    "id": 82,
    "name": "Lair of the White Worm",
-   "area": "Bastion",
+   "area": "Moon Cliffs",
    "steps": [
     {
      "type": "talk"
@@ -1399,7 +1399,7 @@
   {
    "id": 83,
    "name": "Winter Comes Early",
-   "area": "Tyrian Gorge",
+   "area": "Bastion",
    "steps": [
     {
      "type": "talk"
@@ -1411,7 +1411,7 @@
   {
    "id": 84,
    "name": "Scorpion in Winter",
-   "area": "Tyrian Gorge",
+   "area": "Bastion",
    "steps": [
     {
      "type": "talk"
@@ -1451,7 +1451,7 @@
   {
    "id": 86,
    "name": "Broke Her Crown",
-   "area": "Bastion / Moon Cliffs",
+   "area": "Tyrian Gorge",
    "steps": [
     {
      "type": "talk"
@@ -1463,7 +1463,7 @@
   {
    "id": 87,
    "name": "The Future's in the Air",
-   "area": "Bastion / Moon Cliffs",
+   "area": "Tyrian Gorge",
    "steps": [
     {
      "type": "talk"
@@ -1475,7 +1475,7 @@
   {
    "id": 88,
    "name": "Queensrych",
-   "area": "Moon Cliffs",
+   "area": "Tyrian Gorge",
    "steps": [
     {
      "type": "explore"
@@ -1496,7 +1496,7 @@
   {
    "id": 89,
    "name": "Fix the Moon",
-   "area": "Bastion / Moon Cliffs",
+   "area": "Bastion",
    "steps": [
     {
      "type": "talk"
@@ -1511,7 +1511,7 @@
   {
    "id": 90,
    "name": "Hole Cards",
-   "area": "Tyrian Gorge",
+   "area": "Moon Cliffs",
    "steps": [
     {
      "type": "talk"
@@ -1523,7 +1523,7 @@
   {
    "id": 91,
    "name": "Darkest Darkness",
-   "area": "Tyrian Gorge",
+   "area": "Moon Cliffs",
    "steps": [
     {
      "type": "d_and_c"
@@ -1538,7 +1538,7 @@
   {
    "id": 92,
    "name": "Gravel in the Gizzard",
-   "area": "Tyrian Gorge",
+   "area": "Bastion",
    "steps": [
     {
      "type": "d_and_c"
@@ -1590,7 +1590,7 @@
   {
    "id": 95,
    "name": "Two Pieces",
-   "area": "Last Wood",
+   "area": "Tyrian Gorge",
    "steps": [
     {
      "type": "talk"
@@ -1602,7 +1602,7 @@
   {
    "id": 96,
    "name": "Broken Glass",
-   "area": "Last Wood",
+   "area": "Tyrian Gorge",
    "steps": [
     {
      "type": "talk"
@@ -1614,7 +1614,7 @@
   {
    "id": 97,
    "name": "Shape of My Heart",
-   "area": "Last Wood",
+   "area": "Tyrian Gorge",
    "steps": [
     {
      "type": "d_and_c"
@@ -1632,7 +1632,7 @@
   {
    "id": 98,
    "name": "Mended Tears",
-   "area": "Last Wood",
+   "area": "Tyrian Gorge",
    "steps": [
     {
      "type": "d_and_c"
@@ -1647,7 +1647,7 @@
   {
    "id": 99,
    "name": "Heart of Glass",
-   "area": "Moon Cliffs",
+   "area": "Last Wood",
    "steps": [
     {
      "type": "talk"
@@ -1659,7 +1659,7 @@
   {
    "id": 100,
    "name": "Darkest Night",
-   "area": "Moon Cliffs",
+   "area": "Last Wood",
    "steps": [
     {
      "type": "explore"
@@ -1674,7 +1674,7 @@
   {
    "id": 101,
    "name": "Moon Aria",
-   "area": "Moon Cliffs",
+   "area": "Last Wood",
    "steps": [
     {
      "type": "explore"
@@ -1686,7 +1686,7 @@
   {
    "id": 102,
    "name": "Moonlight Shadows",
-   "area": "Moon Cliffs",
+   "area": "Last Wood",
    "steps": [
     {
      "type": "d_and_c"
@@ -1879,7 +1879,7 @@
   {
    "id": 115,
    "name": "Up All Night",
-   "area": "Moon Cliffs",
+   "area": "Bastion",
    "steps": [
     {
      "type": "d_and_c"
@@ -1897,7 +1897,7 @@
   {
    "id": 116,
    "name": "Feel the Rhythm of the Night",
-   "area": "Moon Cliffs",
+   "area": "Bastion",
    "steps": [
     {
      "type": "explore"
@@ -1924,7 +1924,7 @@
   {
    "id": 117,
    "name": "Bastion Found",
-   "area": "Last Wood",
+   "area": "Bastion",
    "steps": [
     {
      "type": "mob"
@@ -1945,7 +1945,7 @@
   {
    "id": 118,
    "name": "Lost Seat",
-   "area": "Last Wood",
+   "area": "Moon Cliffs",
    "steps": [
     {
      "type": "d_and_c"
@@ -1960,7 +1960,7 @@
   {
    "id": 119,
    "name": "Fit for a King",
-   "area": "Last Wood",
+   "area": "Moon Cliffs",
    "steps": [
     {
      "type": "interact"
@@ -1975,7 +1975,7 @@
   {
    "id": 120,
    "name": "Strange Allies",
-   "area": "Last Wood",
+   "area": "Moon Cliffs",
    "steps": [
     {
      "type": "talk"
@@ -1987,7 +1987,7 @@
   {
    "id": 121,
    "name": "Amber Tomb",
-   "area": "Last Wood",
+   "area": "Moon Cliffs",
    "steps": [
     {
      "type": "d_and_c"
@@ -2002,7 +2002,7 @@
   {
    "id": 122,
    "name": "Unstuck in Time",
-   "area": "Last Wood",
+   "area": "Bastion",
    "steps": [
     {
      "type": "d_and_c"
@@ -2056,7 +2056,7 @@
   {
    "id": 125,
    "name": "Twilight Days",
-   "area": "Tyrian Gorge",
+   "area": "Bastion",
    "steps": [
     {
      "type": "talk"
@@ -2068,7 +2068,7 @@
   {
    "id": 126,
    "name": "Blackout",
-   "area": "Tyrian Gorge",
+   "area": "Moon Cliffs",
    "steps": [
     {
      "type": "explore"
@@ -2096,7 +2096,7 @@
   {
    "id": 127,
    "name": "Fort Rachias",
-   "area": "Tyrian Gorge",
+   "area": "Moon Cliffs",
    "steps": [
     {
      "type": "explore"
@@ -2111,7 +2111,7 @@
   {
    "id": 128,
    "name": "Into Rachias",
-   "area": "Fort Rachias",
+   "area": "Moon Cliffs",
    "steps": [
     {
      "type": "mob"
@@ -2135,7 +2135,7 @@
   {
    "id": 129,
    "name": "Bees in Their Mouths",
-   "area": "Fort Rachias",
+   "area": "Bastion",
    "steps": [
     {
      "type": "mob"
@@ -2162,7 +2162,7 @@
   {
    "id": 130,
    "name": "Devil's Flowers",
-   "area": "Fort Rachias",
+   "area": "Bastion",
    "steps": [
     {
      "type": "elite"
@@ -2186,7 +2186,7 @@
   {
    "id": 131,
    "name": "Fifth Column",
-   "area": "Fort Rachias",
+   "area": "Tyrian Gorge",
    "steps": [
     {
      "type": "talk"
@@ -2198,7 +2198,7 @@
   {
    "id": 132,
    "name": "Black and White",
-   "area": "Fort Rachias",
+   "area": "Tyrian Gorge",
    "steps": [
     {
      "type": "explore"
@@ -2398,7 +2398,7 @@
   {
    "id": 143,
    "name": "Back in the Saddle",
-   "area": "Bastion",
+   "area": "Fort Rachias",
    "steps": [
     {
      "type": "talk"
@@ -2416,7 +2416,7 @@
   {
    "id": 144,
    "name": "Beach Comber",
-   "area": "Bastion",
+   "area": "Fort Rachias",
    "steps": [
     {
      "type": "interact"
@@ -2461,7 +2461,7 @@
   {
    "id": 147,
    "name": "Single File",
-   "area": "Crescent Beach",
+   "area": "Fort Rachias",
    "steps": [
     {
      "type": "d_and_c"
@@ -2476,7 +2476,7 @@
   {
    "id": 148,
    "name": "Old Man of the Desert",
-   "area": "Crescent Beach",
+   "area": "Fort Rachias",
    "steps": [
     {
      "type": "talk"
@@ -2494,7 +2494,7 @@
   {
    "id": 149,
    "name": "Tame the Wind",
-   "area": "Crescent Beach",
+   "area": "Bastion",
    "steps": [
     {
      "type": "interact"
@@ -2518,7 +2518,7 @@
   {
    "id": 150,
    "name": "Hopping Mad",
-   "area": "Crescent Beach",
+   "area": "Bastion",
    "steps": [
     {
      "type": "explore"
@@ -2542,7 +2542,7 @@
   {
    "id": 151,
    "name": "Band of Brothers",
-   "area": "Crescent Beach",
+   "area": "Fort Rachias",
    "steps": [
     {
      "type": "talk"
@@ -2554,7 +2554,7 @@
   {
    "id": 152,
    "name": "Hear Me Roar",
-   "area": "Crescent Beach",
+   "area": "Fort Rachias",
    "steps": [
     {
      "type": "boss"
@@ -2756,7 +2756,7 @@
   {
    "id": 164,
    "name": "Living On",
-   "area": "Crescent Beach",
+   "area": "Tyrian Gorge",
    "steps": [
     {
      "type": "talk"
@@ -2768,7 +2768,7 @@
   {
    "id": 165,
    "name": "Curse in a Dead Bear's Eye",
-   "area": "Crescent Beach",
+   "area": "Tyrian Gorge",
    "steps": [
     {
      "type": "explore"
@@ -2804,7 +2804,7 @@
   {
    "id": 167,
    "name": "From My Neck So Free!",
-   "area": "Crescent Beach",
+   "area": "Fort Rachias",
    "steps": [
     {
      "type": "explore"
@@ -2825,7 +2825,7 @@
   {
    "id": 168,
    "name": "He Shone Bright!",
-   "area": "Crescent Beach",
+   "area": "Fort Rachias",
    "steps": [
     {
      "type": "explore"
@@ -2846,7 +2846,7 @@
   {
    "id": 169,
    "name": "The Mariner Hath His Will!",
-   "area": "Crescent Beach",
+   "area": "Fort Rachias",
    "steps": [
     {
      "type": "interact"
@@ -2861,7 +2861,7 @@
   {
    "id": 170,
    "name": "He Heard the Loud Bassoon",
-   "area": "Crescent Beach",
+   "area": "Fort Rachias",
    "steps": [
     {
      "type": "explore"
@@ -3072,7 +3072,7 @@
   {
    "id": 180,
    "name": "Moar Ghosts",
-   "area": "Ruined Alcazar",
+   "area": "StarFall Sea",
    "steps": [
     {
      "type": "talk"
@@ -3084,7 +3084,7 @@
   {
    "id": 181,
    "name": "Memento",
-   "area": "Ruined Alcazar",
+   "area": "StarFall Sea",
    "steps": [
     {
      "type": "d_and_c"
@@ -3099,7 +3099,7 @@
   {
    "id": 182,
    "name": "Fragments of a Life",
-   "area": "Ruined Alcazar",
+   "area": "StarFall Sea",
    "steps": [
     {
      "type": "explore"
@@ -3120,7 +3120,7 @@
   {
    "id": 183,
    "name": "Skyfall",
-   "area": "Ruined Alcazar",
+   "area": "StarFall Sea",
    "steps": [
     {
      "type": "explore"
@@ -3141,7 +3141,7 @@
   {
    "id": 184,
    "name": "Star Talker",
-   "area": "Ruined Alcazar",
+   "area": "StarFall Sea",
    "steps": [
     {
      "type": "d_and_c"
@@ -3156,7 +3156,7 @@
   {
    "id": 185,
    "name": "Deep Blue Something",
-   "area": "Ruined Alcazar",
+   "area": "StarFall Sea",
    "steps": [
     {
      "type": "interact"
@@ -3181,7 +3181,7 @@
   {
    "id": 186,
    "name": "Hart of a Star",
-   "area": "Ruined Alcazar",
+   "area": "StarFall Sea",
    "steps": [
     {
      "type": "interact"
@@ -3209,7 +3209,7 @@
   {
    "id": 187,
    "name": "Cor Serpentis",
-   "area": "Ruined Alcazar",
+   "area": "Crescent Beach",
    "steps": [
     {
      "type": "interact"
@@ -3295,7 +3295,7 @@
   {
    "id": 191,
    "name": "Radiance Reborn",
-   "area": "Radiance Reborn",
+   "area": "Ruined Alcazar",
    "steps": [
     {
      "type": "talk"
@@ -3319,7 +3319,7 @@
   {
    "id": 192,
    "name": "Chambers of the Mind",
-   "area": "Radiance Reborn",
+   "area": "Ruined Alcazar",
    "steps": [
     {
      "type": "explore"
@@ -3334,7 +3334,7 @@
   {
    "id": 193,
    "name": "A Dream of Avalon",
-   "area": "Radiance Reborn",
+   "area": "Ruined Alcazar",
    "steps": [
     {
      "type": "explore"
@@ -3361,7 +3361,7 @@
   {
    "id": 194,
    "name": "A Dream of Wizard City",
-   "area": "Radiance Reborn",
+   "area": "Ruined Alcazar",
    "steps": [
     {
      "type": "explore"
@@ -3379,7 +3379,7 @@
   {
    "id": 195,
    "name": "A Dream of Khrysalis",
-   "area": "Radiance Reborn",
+   "area": "Ruined Alcazar",
    "steps": [
     {
      "type": "explore"
@@ -3400,7 +3400,7 @@
   {
    "id": 196,
    "name": "Ray of Light",
-   "area": "Radiance Reborn",
+   "area": "Ruined Alcazar",
    "steps": [
     {
      "type": "interact"
@@ -3418,7 +3418,7 @@
   {
    "id": 197,
    "name": "Take Me Down to Mantis City",
-   "area": "Radiance Reborn",
+   "area": "Ruined Alcazar",
    "steps": [
     {
      "type": "interact"
@@ -3433,7 +3433,7 @@
   {
    "id": 198,
    "name": "Lost Light",
-   "area": "Sardonyx",
+   "area": "Ruined Alcazar",
    "steps": [
     {
      "type": "talk"
@@ -3445,7 +3445,7 @@
   {
    "id": 199,
    "name": "Swirling Leaf",
-   "area": "Sardonyx",
+   "area": "Radiance Reborn",
    "steps": [
     {
      "type": "boss"
@@ -3463,7 +3463,7 @@
   {
    "id": 200,
    "name": "Like Minds",
-   "area": "Sardonyx",
+   "area": "Radiance Reborn",
    "steps": [
     {
      "type": "d_and_c"
@@ -3487,7 +3487,7 @@
   {
    "id": 201,
    "name": "Heard it Through the Leaf Vine",
-   "area": "Sardonyx",
+   "area": "Radiance Reborn",
    "steps": [
     {
      "type": "talk"
@@ -3511,7 +3511,7 @@
   {
    "id": 202,
    "name": "Shoulders of Giants",
-   "area": "Sardonyx",
+   "area": "Radiance Reborn",
    "steps": [
     {
      "type": "explore"
@@ -3526,7 +3526,7 @@
   {
    "id": 203,
    "name": "Postcard from the Edge",
-   "area": "Sardonyx",
+   "area": "Radiance Reborn",
    "steps": [
     {
      "type": "explore"
@@ -3544,7 +3544,7 @@
   {
    "id": 204,
    "name": "Can't Go Home Again",
-   "area": "Sardonyx",
+   "area": "Radiance Reborn",
    "steps": [
     {
      "type": "explore"
@@ -3565,7 +3565,7 @@
   {
    "id": 205,
    "name": "Sending a Message",
-   "area": "Sardonyx",
+   "area": "Radiance Reborn",
    "steps": [
     {
      "type": "talk"
@@ -3905,7 +3905,7 @@
   {
    "id": 226,
    "name": "Badlands",
-   "area": "Kondha Desert",
+   "area": "Sardonyx",
    "steps": [
     {
      "type": "talk"
@@ -3917,7 +3917,7 @@
   {
    "id": 227,
    "name": "Free Pattern!",
-   "area": "Kondha Desert",
+   "area": "Sardonyx",
    "steps": [
     {
      "type": "explore"
@@ -3935,7 +3935,7 @@
   {
    "id": 228,
    "name": "A Kondha Tail",
-   "area": "Kondha Desert",
+   "area": "Sardonyx",
    "steps": [
     {
      "type": "mob"
@@ -3953,7 +3953,7 @@
   {
    "id": 229,
    "name": "No Country for Old Mice!",
-   "area": "Kondha Desert",
+   "area": "Sardonyx",
    "steps": [
     {
      "type": "explore"
@@ -3971,7 +3971,7 @@
   {
    "id": 230,
    "name": "Meet the Family",
-   "area": "Kondha Desert",
+   "area": "Sardonyx",
    "steps": [
     {
      "type": "talk"
@@ -3983,7 +3983,7 @@
   {
    "id": 231,
    "name": "Desert Fruit",
-   "area": "Kondha Desert",
+   "area": "Sardonyx",
    "steps": [
     {
      "type": "collect"
@@ -3998,7 +3998,7 @@
   {
    "id": 232,
    "name": "Joshua",
-   "area": "Kondha Desert",
+   "area": "Sardonyx",
    "steps": [
     {
      "type": "d_and_c"
@@ -4013,7 +4013,7 @@
   {
    "id": 233,
    "name": "Jasper",
-   "area": "Kondha Desert",
+   "area": "Sardonyx",
    "steps": [
     {
      "type": "d_and_c"
@@ -4028,7 +4028,7 @@
   {
    "id": 234,
    "name": "One Of Us",
-   "area": "Kondha Desert",
+   "area": "Bastion",
    "steps": [
     {
      "type": "talk"
@@ -4040,7 +4040,7 @@
   {
    "id": 235,
    "name": "Under Their Noses",
-   "area": "Kondha Desert",
+   "area": "Sardonyx",
    "steps": [
     {
      "type": "explore"
@@ -4133,7 +4133,7 @@
   {
    "id": 240,
    "name": "Solar Power",
-   "area": "Solar Arc",
+   "area": "Kondha Desert",
    "steps": [
     {
      "type": "explore"
@@ -4148,7 +4148,7 @@
   {
    "id": 241,
    "name": "Sun Storm",
-   "area": "Solar Arc",
+   "area": "Kondha Desert",
    "steps": [
     {
      "type": "boss"
@@ -4163,7 +4163,7 @@
   {
    "id": 242,
    "name": "Life Giving",
-   "area": "Solar Arc",
+   "area": "Kondha Desert",
    "steps": [
     {
      "type": "explore"
@@ -4178,7 +4178,7 @@
   {
    "id": 243,
    "name": "Sun Fire",
-   "area": "Solar Arc",
+   "area": "Kondha Desert",
    "steps": [
     {
      "type": "boss"
@@ -4193,7 +4193,7 @@
   {
    "id": 244,
    "name": "Underworld Sun",
-   "area": "Solar Arc",
+   "area": "Kondha Desert",
    "steps": [
     {
      "type": "explore"
@@ -4208,7 +4208,7 @@
   {
    "id": 245,
    "name": "Frozen Sun",
-   "area": "Solar Arc",
+   "area": "Kondha Desert",
    "steps": [
     {
      "type": "boss"
@@ -4223,7 +4223,7 @@
   {
    "id": 246,
    "name": "The Eye of the Sun",
-   "area": "Solar Arc",
+   "area": "Kondha Desert",
    "steps": [
     {
      "type": "explore"
@@ -4238,7 +4238,7 @@
   {
    "id": 247,
    "name": "Solar Justice",
-   "area": "Solar Arc",
+   "area": "Kondha Desert",
    "steps": [
     {
      "type": "explore"
@@ -4253,7 +4253,7 @@
   {
    "id": 248,
    "name": "Sun's Shadow",
-   "area": "Solar Arc",
+   "area": "Kondha Desert",
    "steps": [
     {
      "type": "talk"
@@ -4265,7 +4265,7 @@
   {
    "id": 249,
    "name": "Creatures of Shadows and Light",
-   "area": "Solar Arc",
+   "area": "Kondha Desert",
    "steps": [
     {
      "type": "cheat"
@@ -4281,7 +4281,7 @@
   {
    "id": 250,
    "name": "Higher Learning",
-   "area": "Solar Arc",
+   "area": "Kondha Desert",
    "steps": [
     {
      "type": "talk"
@@ -4293,7 +4293,7 @@
   {
    "id": 251,
    "name": "Last Pillar",
-   "area": "Solar Arc",
+   "area": "Kondha Desert",
    "steps": [
     {
      "type": "talk"
@@ -4305,7 +4305,7 @@
   {
    "id": 252,
    "name": "Tri-Stat",
-   "area": "Solar Arc",
+   "area": "Kondha Desert",
    "steps": [
     {
      "type": "talk"
@@ -4317,7 +4317,7 @@
   {
    "id": 253,
    "name": "Into the Lair",
-   "area": "The Hive",
+   "area": "Kondha Desert",
    "steps": [
     {
      "type": "d_and_c"
@@ -4332,7 +4332,7 @@
   {
    "id": 254,
    "name": "The Warp",
-   "area": "The Hive",
+   "area": "Kondha Desert",
    "steps": [
     {
      "type": "elite"
@@ -4351,7 +4351,7 @@
   {
    "id": 255,
    "name": "Way of Gloom",
-   "area": "The Hive",
+   "area": "Kondha Desert",
    "steps": [
     {
      "type": "d_and_c"
@@ -4366,7 +4366,7 @@
   {
    "id": 256,
    "name": "Panopticon",
-   "area": "The Hive",
+   "area": "Kondha Desert",
    "steps": [
     {
      "type": "elite"
@@ -4381,7 +4381,7 @@
   {
    "id": 257,
    "name": "One Bad Rat",
-   "area": "The Hive",
+   "area": "Kondha Desert",
    "steps": [
     {
      "type": "explore"
@@ -4399,7 +4399,7 @@
   {
    "id": 258,
    "name": "Pit of Despair",
-   "area": "The Hive",
+   "area": "Kondha Desert",
    "steps": [
     {
      "type": "explore"
@@ -4421,7 +4421,7 @@
   {
    "id": 259,
    "name": "Some Web",
-   "area": "The Hive",
+   "area": "Kondha Desert",
    "steps": [
     {
      "type": "interact"
@@ -4436,7 +4436,7 @@
   {
    "id": 260,
    "name": "The Black Hole",
-   "area": "The Hive",
+   "area": "Kondha Desert",
    "steps": [
     {
      "type": "elite"
@@ -4458,7 +4458,7 @@
   {
    "id": 261,
    "name": "Some Web",
-   "area": "The Hive",
+   "area": "Kondha Desert",
    "steps": [
     {
      "type": "talk"
@@ -4470,7 +4470,7 @@
   {
    "id": 262,
    "name": "Open Doors",
-   "area": "The Hive",
+   "area": "Kondha Desert",
    "steps": [
     {
      "type": "explore"
@@ -4491,7 +4491,7 @@
   {
    "id": 263,
    "name": "Reclusive",
-   "area": "The Hive",
+   "area": "Kondha Desert",
    "steps": [
     {
      "type": "explore"
@@ -4721,7 +4721,7 @@
   {
    "id": 276,
    "name": "Doom Tree",
-   "area": "Shadow Palace",
+   "area": "The Hive",
    "steps": [
     {
      "type": "talk"
@@ -4745,7 +4745,7 @@
   {
    "id": 277,
    "name": "Shadow Palace",
-   "area": "Shadow Palace",
+   "area": "The Hive",
    "steps": [
     {
      "type": "talk"
@@ -4757,7 +4757,7 @@
   {
    "id": 278,
    "name": "The Galleries",
-   "area": "Shadow Palace",
+   "area": "The Hive",
    "steps": [
     {
      "type": "cheat"
@@ -4785,7 +4785,7 @@
   {
    "id": 279,
    "name": "Final Challenge",
-   "area": "Shadow Palace",
+   "area": "The Hive",
    "steps": [
     {
      "type": "cheat"
@@ -4800,7 +4800,7 @@
   {
    "id": 280,
    "name": "Light and Shadow",
-   "area": "Sardonyx / Bastion / The Commons",
+   "area": "The Hive",
    "steps": [
     {
      "type": "explore"

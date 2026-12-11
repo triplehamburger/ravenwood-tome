@@ -6,7 +6,7 @@
   {
    "id": 1,
    "name": "Bear Market",
-   "area": "Northguard",
+   "area": "Olde Town",
    "steps": [
     {
      "type": "talk"
@@ -18,7 +18,7 @@
   {
    "id": 2,
    "name": "Trade Voyage",
-   "area": "Northguard",
+   "area": "Olde Town",
    "steps": [
     {
      "type": "talk"
@@ -30,7 +30,7 @@
   {
    "id": 3,
    "name": "Grizzleheim",
-   "area": "Northguard",
+   "area": "The Commons",
    "steps": [
     {
      "type": "explore"
@@ -45,7 +45,7 @@
   {
    "id": 4,
    "name": "I'm with the Band",
-   "area": "Savarstaad Pass",
+   "area": "Northguard",
    "steps": [
     {
      "type": "talk"
@@ -300,7 +300,7 @@
   {
    "id": 20,
    "name": "Lending a Paw",
-   "area": "Vigrid Roughland",
+   "area": "Northguard",
    "steps": [
     {
      "type": "talk"
@@ -478,7 +478,7 @@
   {
    "id": 31,
    "name": "The Traitor Within",
-   "area": "Vigrid Roughland",
+   "area": "Frostholm",
    "steps": [
     {
      "type": "talk"
@@ -500,7 +500,7 @@
   {
    "id": 32,
    "name": "Acting Boarish",
-   "area": "Vigrid Roughland",
+   "area": "Frostholm",
    "steps": [
     {
      "type": "talk"
@@ -519,7 +519,7 @@
   {
    "id": 33,
    "name": "The Eye Has It",
-   "area": "Vigrid Roughland",
+   "area": "Frostholm",
    "steps": [
     {
      "type": "talk"
@@ -553,7 +553,7 @@
   {
    "id": 34,
    "name": "Full Grizzle Jacket",
-   "area": "Mirkholm Keep",
+   "area": "Vigrid Roughland",
    "steps": [
     {
      "type": "talk"
@@ -565,7 +565,7 @@
   {
    "id": 35,
    "name": "One in the Snout",
-   "area": "Mirkholm Keep",
+   "area": "Northguard",
    "steps": [
     {
      "type": "mob"
@@ -832,7 +832,7 @@
   {
    "id": 51,
    "name": "The Bigger They Are",
-   "area": "Mirkholm Keep",
+   "area": "Northguard",
    "steps": [
     {
      "type": "boss"
@@ -847,7 +847,7 @@
   {
    "id": 52,
    "name": "Dark Wings",
-   "area": "Ravenscar",
+   "area": "Northguard",
    "steps": [
     {
      "type": "talk"
@@ -859,7 +859,7 @@
   {
    "id": 53,
    "name": "Blackbird in a Cage",
-   "area": "Ravenscar",
+   "area": "Northguard",
    "steps": [
     {
      "type": "explore"
