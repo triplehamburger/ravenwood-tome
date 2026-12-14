@@ -28,12 +28,9 @@
       <aside class="sidebar">
         <div class="brand-row">
           <button id="btnHome" class="home-btn" title="Back to all wizards">⌂</button>
-          <div class="brand">
-            <div class="brand-spiral"></div>
-            <div>
-              <div class="brand-name">Spiral Tracker</div>
-              <div class="brand-sub" id="brandWizard"></div>
-            </div>
+          <div class="wizard-id">
+            <span class="school-badge" id="schoolBadge" title="School"></span>
+            <span class="wizard-id-name" id="brandWizard"></span>
           </div>
         </div>
 
@@ -105,6 +102,17 @@
       <h2 id="profileModalTitle">New Wizard Profile</h2>
       <label class="field-label" for="profileNameInput">Profile name</label>
       <input id="profileNameInput" type="text" placeholder="e.g. Sir Barksalot" maxlength="40" />
+      <label class="field-label" for="profileSchoolSelect" style="margin-top:12px">School</label>
+      <select id="profileSchoolSelect">
+        <option value="">None</option>
+        <option value="Life">Life</option>
+        <option value="Death">Death</option>
+        <option value="Fire">Fire</option>
+        <option value="Ice">Ice</option>
+        <option value="Storm">Storm</option>
+        <option value="Myth">Myth</option>
+        <option value="Balance">Balance</option>
+      </select>
       <div class="modal-actions">
         <button id="btnCancelProfile" class="btn ghost">Cancel</button>
         <button id="btnSaveProfile" class="btn primary">Save</button>

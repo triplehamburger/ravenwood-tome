@@ -124,12 +124,24 @@ function currentWorldName(profile) {
   return null;
 }
 
+function renderSchoolBadge(profile) {
+  const badge = $('schoolBadge');
+  if (profile && profile.school) {
+    badge.dataset.school = profile.school;
+    badge.title = `${profile.school} school`;
+  } else {
+    delete badge.dataset.school;
+    badge.title = 'No school set — edit the profile to add one';
+  }
+}
+
 async function enterTracker(slug) {
   state.profile = await window.api.getProfile(slug);
   if (!state.profile) state.profile = { name: slug, done: {} };
   state.profile.__slug = slug;
   showScreen('tracker');
   $('brandWizard').textContent = state.profile.name;
+  renderSchoolBadge(state.profile);
   $('profileSelect').value = slug;
   renderSidebar();
   // Re-open the last world if any, else welcome.
@@ -186,8 +198,9 @@ async function saveCurrentProfile() {
 
 function openProfileModal(mode) {
   state.profileModalMode = mode;
-  $('profileModalTitle').textContent = mode === 'new' ? 'New Wizard Profile' : 'Rename Wizard Profile';
+  $('profileModalTitle').textContent = mode === 'new' ? 'New Wizard Profile' : 'Edit Wizard Profile';
   $('profileNameInput').value = mode === 'edit' && state.profile ? state.profile.name : '';
+  $('profileSchoolSelect').value = mode === 'edit' && state.profile ? (state.profile.school || '') : '';
   $('profileModal').classList.remove('hidden');
   $('profileNameInput').focus();
 }
@@ -199,11 +212,13 @@ function closeProfileModal() {
 async function confirmProfileModal() {
   const name = $('profileNameInput').value.trim();
   if (!name) { $('profileNameInput').focus(); return; }
+  const school = $('profileSchoolSelect').value || undefined;
   if (state.profileModalMode === 'new') {
     let slug = slugify(name);
     let i = 2;
     while (state.profiles.includes(slug)) slug = `${slugify(name)}-${i++}`;
     state.profile = { name, __slug: slug, done: {} };
+    if (school) state.profile.school = school;
     await saveCurrentProfile();
     await refreshProfiles();
     $('profileSelect').value = slug;
@@ -211,6 +226,7 @@ async function confirmProfileModal() {
   } else if (state.profile) {
     const oldSlug = state.profile.__slug;
     state.profile.name = name;
+    if (school) state.profile.school = school; else delete state.profile.school;
     const newSlug = slugify(name);
     if (newSlug !== oldSlug && !state.profiles.includes(newSlug)) {
       await window.api.deleteProfile(oldSlug);
@@ -222,6 +238,7 @@ async function confirmProfileModal() {
     await refreshProfiles();
     $('profileSelect').value = state.profile.__slug;
     $('brandWizard').textContent = state.profile.name;
+    renderSchoolBadge(state.profile);
   }
   closeProfileModal();
   if (state.screen === 'home') { renderHome(); return; }
@@ -248,15 +265,45 @@ function doneIds(slug) {
   return new Set(state.profile.done[slug] || []);
 }
 
-function toggleQuest(slug, questId) {
+// Main-story worlds in story order (side worlds are excluded — they stay separate).
+function mainStorySlugs() {
+  return state.worlds.filter((w) => w.kind === 'main').map((w) => w.slug);
+}
+
+async function toggleQuest(slug, questId) {
   if (!state.profile) {
     toast('Create a wizard profile first to save progress');
     return;
   }
+  // Catch-up needs every prior world's quest list; load any that aren't cached.
+  await ensureWorldData();
   const set = doneIds(slug);
-  if (set.has(questId)) set.delete(questId); else set.add(questId);
+  if (set.has(questId)) {
+    set.delete(questId);
+  } else {
+    set.add(questId);
+    // Story-order catch-up: completing a main-line quest ticks every earlier
+    // main-line quest across all prior worlds (side worlds stay separate).
+    const story = mainStorySlugs();
+    const worldIdx = story.indexOf(slug);
+    if (worldIdx >= 0) {
+      let added = 0;
+      for (let i = 0; i <= worldIdx; i++) {
+        const wSlug = story[i];
+        const prev = new Set(state.profile.done[wSlug] || []);
+        for (const q of (state.worldData.get(wSlug)?.quests || [])) {
+          if ((i < worldIdx || q.id <= questId) && !prev.has(q.id)) {
+            prev.add(q.id);
+            added++;
+          }
+        }
+        state.profile.done[wSlug] = [...prev].sort((a, b) => a - b);
+      }
+      if (added > 0) toast(`Story catch-up: ${added} earlier quest${added === 1 ? '' : 's'} ticked`);
+    }
+  }
   state.profile.done[slug] = [...set].sort((a, b) => a - b);
-  saveCurrentProfile();
+  await saveCurrentProfile();
   renderSidebar();
   renderWorld(slug);
 }

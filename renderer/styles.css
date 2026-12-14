@@ -76,7 +76,6 @@ html, body {
 
 /* Brand row with home button */
 .brand-row { display: flex; align-items: center; gap: 8px; margin-bottom: 20px; }
-.brand-row .brand { margin-bottom: 0; }
 .home-btn {
   background: var(--bg-card); border: 1px solid var(--border); color: var(--text);
   width: 32px; height: 32px; border-radius: 8px; cursor: pointer; font-size: 16px; flex-shrink: 0;
@@ -93,16 +92,33 @@ html, body {
   overflow-y: auto;
 }
 
-.brand { display: flex; gap: 10px; align-items: center; margin-bottom: 20px; }
-.brand-spiral {
-  width: 34px; height: 34px; border-radius: 50%;
-  background:
-    radial-gradient(circle at 35% 35%, var(--accent) 0 30%, transparent 31%),
-    conic-gradient(from 180deg, var(--accent), #b794f4, var(--accent));
-  box-shadow: 0 0 18px rgba(124, 92, 255, 0.5);
+/* Wizard identity row: home button + school badge + name */
+.wizard-id { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.wizard-id-name {
+  font-weight: 700; font-size: 15px;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
 }
-.brand-name { font-weight: 700; font-size: 16px; }
-.brand-sub { font-size: 11px; color: var(--text-dim); }
+.school-badge {
+  width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px; color: #fff;
+  background: var(--border);
+}
+.school-badge[data-school="Life"] { background: #6abf5e; }
+.school-badge[data-school="Death"] { background: #7d94b8; }
+.school-badge[data-school="Fire"] { background: #e86a4a; }
+.school-badge[data-school="Ice"] { background: #5aa7e8; }
+.school-badge[data-school="Storm"] { background: #9a5ce8; }
+.school-badge[data-school="Myth"] { background: #b8a83e; }
+.school-badge[data-school="Balance"] { background: #c9a227; }
+.school-badge[data-school="Life"]::before { content: "☘"; }
+.school-badge[data-school="Death"]::before { content: "☠"; }
+.school-badge[data-school="Fire"]::before { content: "🔥"; }
+.school-badge[data-school="Ice"]::before { content: "❄"; }
+.school-badge[data-school="Storm"]::before { content: "⚡"; }
+.school-badge[data-school="Myth"]::before { content: "⚚"; }
+.school-badge[data-school="Balance"]::before { content: "☯"; }
+.school-badge:not([data-school])::before { content: "?"; color: var(--text-dim); }
 
 .profile-box {
   background: var(--bg-card); border: 1px solid var(--border);
