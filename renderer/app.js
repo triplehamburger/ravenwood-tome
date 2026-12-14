@@ -408,7 +408,6 @@ function renderWorld(slug) {
   const idx = state.worlds.find((w) => w.slug === slug);
   $('worldArc').textContent = (idx ? idx.arc : '') + (idx && idx.kind === 'side' ? ' · Side world' : '');
   $('worldTitle').textContent = data.worldName;
-  $('worldDesc').textContent = data.description || '';
 
   const s = worldStats(slug);
   $('worldPct').textContent = `${s.pct}%`;
