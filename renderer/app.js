@@ -491,7 +491,6 @@ async function init() {
   renderSidebar();
 
   $('btnHome').addEventListener('click', goHome);
-  $('btnNewWizardHome').addEventListener('click', () => openProfileModal('new'));
   $('profileSelect').addEventListener('change', (e) => {
     if (e.target.value) enterTracker(e.target.value);
   });
