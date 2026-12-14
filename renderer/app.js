@@ -273,14 +273,32 @@ async function toggleQuest(slug, questId) {
   // Catch-up needs every prior world's quest list; load any that aren't cached.
   await ensureWorldData();
   const set = doneIds(slug);
+  const story = mainStorySlugs();
+  const worldIdx = story.indexOf(slug);
   if (set.has(questId)) {
     set.delete(questId);
+    state.profile.done[slug] = [...set].sort((a, b) => a - b);
+    // Story catch-down: unchecking a main-line quest unchecks every later
+    // main-line quest too (the mirror of catch-up).
+    if (worldIdx >= 0) {
+      let removed = 0;
+      for (let i = worldIdx + 1; i < story.length; i++) {
+        const wSlug = story[i];
+        const next = new Set(state.profile.done[wSlug] || []);
+        for (const q of (state.worldData.get(wSlug)?.quests || [])) {
+          if (next.has(q.id)) {
+            next.delete(q.id);
+            removed++;
+          }
+        }
+        state.profile.done[wSlug] = [...next].sort((a, b) => a - b);
+      }
+      if (removed > 0) toast(`Story catch-down: ${removed} later quest${removed === 1 ? '' : 's'} unticked`);
+    }
   } else {
     set.add(questId);
     // Story-order catch-up: completing a main-line quest ticks every earlier
     // main-line quest across all prior worlds (side worlds stay separate).
-    const story = mainStorySlugs();
-    const worldIdx = story.indexOf(slug);
     if (worldIdx >= 0) {
       let added = 0;
       for (let i = 0; i <= worldIdx; i++) {
@@ -295,9 +313,10 @@ async function toggleQuest(slug, questId) {
         state.profile.done[wSlug] = [...prev].sort((a, b) => a - b);
       }
       if (added > 0) toast(`Story catch-up: ${added} earlier quest${added === 1 ? '' : 's'} ticked`);
+    } else {
+      state.profile.done[slug] = [...set].sort((a, b) => a - b);
     }
   }
-  state.profile.done[slug] = [...set].sort((a, b) => a - b);
   await saveCurrentProfile();
   renderSidebar();
   renderWorld(slug);
