@@ -101,13 +101,6 @@ async function renderHome() {
     card.addEventListener('click', () => enterTracker(slug));
     grid.appendChild(card);
   }
-
-  // "New wizard" placeholder card
-  const empty = document.createElement('div');
-  empty.className = 'wizard-card wizard-card-empty';
-  empty.innerHTML = `<div class="plus">＋</div><div>New Wizard</div>`;
-  empty.addEventListener('click', () => openProfileModal('new'));
-  grid.appendChild(empty);
 }
 
 function currentWorldName(profile) {

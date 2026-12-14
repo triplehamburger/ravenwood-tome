@@ -91,13 +91,6 @@ html, body {
 .wizard-card[data-school="Balance"] .wizard-card-fill { background: #c9a227; }
 .wizard-card-stats { display: flex; justify-content: space-between; font-size: 12px; color: var(--text-dim); }
 .wizard-card-stats b { color: var(--text); }
-.wizard-card-empty {
-  border-style: dashed; color: var(--text-dim);
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
-  gap: 8px; min-height: 130px; cursor: pointer; font-size: 13.5px;
-}
-.wizard-card-empty:hover { border-color: var(--accent); color: var(--text); }
-.wizard-card-empty .plus { font-size: 26px; line-height: 1; }
 
 
 /* Brand row with home button */
