@@ -25,14 +25,10 @@ function showScreen(name) {
   $('trackerScreen').classList.toggle('hidden', name !== 'tracker');
 }
 
-const AVATAR_COLORS = ['#7c5cff', '#3fb950', '#d4a72c', '#f85149', '#58a6ff',
-  '#d2a8ff', '#ff9f43', '#2ea88f'];
-
-function avatarColor(slug) {
-  let h = 0;
-  for (const c of slug) h = (h * 31 + c.charCodeAt(0)) >>> 0;
-  return AVATAR_COLORS[h % AVATAR_COLORS.length];
-}
+const SCHOOL_SYMBOL = {
+  Life: '☘', Death: '☠', Fire: '🔥', Ice: '❄', Storm: '⚡',
+  Myth: '⚚', Balance: '☯'
+};
 
 /* ---------------- home screen ---------------- */
 
@@ -56,6 +52,7 @@ async function renderHome() {
     if (!profile) continue;
     const card = document.createElement('div');
     card.className = 'wizard-card';
+    if (profile.school) card.dataset.school = profile.school;
 
     // Compute stats across all worlds for this wizard.
     let done = 0, total = 0, started = 0, finished = 0;
@@ -88,8 +85,13 @@ async function renderHome() {
         <span><b>${finished}</b>/${state.worlds.length} worlds done</span>
         <span>${started} started</span>
       </div>`;
-    card.querySelector('.wizard-avatar').textContent = profile.name[0].toUpperCase();
-    card.querySelector('.wizard-avatar').style.background = avatarColor(slug);
+    const avatar = card.querySelector('.wizard-avatar');
+    if (profile.school) {
+      avatar.textContent = SCHOOL_SYMBOL[profile.school] || '?';
+      avatar.title = `${profile.school} school`;
+    } else {
+      avatar.textContent = profile.name[0].toUpperCase();
+    }
     card.querySelector('.wizard-card-name').textContent = profile.name;
     const sub = [];
     if (levelLine) sub.push(levelLine);
