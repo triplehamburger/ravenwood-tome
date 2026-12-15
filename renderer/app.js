@@ -358,8 +358,7 @@ function renderSidebar() {
     const s = worldStats(w.slug);
     const item = document.createElement('div');
     item.className = 'world-item' + (w.kind === 'side' ? ' side' : '') + (state.activeSlug === w.slug ? ' active' : '');
-    const dotClass = s.done === 0 ? '' : s.done === s.total && s.total > 0 ? ' finished' : ' started';
-    item.innerHTML = `<div class="w-dot${dotClass}"></div><div class="w-name"></div><div class="w-count">${s.done}/${s.total}</div>`;
+    item.innerHTML = `<div class="w-name"></div><div class="w-count">${s.done}/${s.total}</div>`;
     item.querySelector('.w-name').textContent = w.name;
     item.addEventListener('click', () => selectWorld(w.slug));
     list.appendChild(item);
