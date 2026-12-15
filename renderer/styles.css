@@ -166,6 +166,7 @@ html, body {
 .world-item .w-name { flex: 1; font-size: var(--text-sm); }
 .world-item .w-count { font-size: var(--text-xs); color: var(--fg-secondary); font-variant-numeric: tabular-nums; }
 .world-item .w-count.complete { color: var(--green); }
+.world-item .w-count.progress { color: var(--gold); }
 
 /* ---------- Main ---------- */
 .main { flex: 1; overflow-y: auto; padding: 44px 32px 48px; }
