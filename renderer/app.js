@@ -49,19 +49,13 @@ async function renderHome() {
     card.className = 'wizard-card';
     if (profile.school) card.dataset.school = profile.school;
 
-    // Compute stats across all worlds for this wizard.
-    let done = 0, total = 0, started = 0, finished = 0;
-    for (const w of state.worlds) {
-      const data = state.worldData.get(w.slug);
-      const qTotal = data.quests.length;
-      const qDone = (profile.done[w.slug] || []).length;
-      done += qDone; total += qTotal;
-      if (qDone > 0) started++;
-      if (qDone === qTotal && qTotal > 0) finished++;
-    }
-    const pct = total ? Math.round((done / total) * 100) : 0;
+    // Progress bar reflects the CURRENT world only, not the whole story.
+    const currentSlug = profile.currentWorld || null;
+    const currentData = currentSlug ? state.worldData.get(currentSlug) : null;
+    const curDone = currentData ? (profile.done[currentSlug] || []).length : 0;
+    const curTotal = currentData ? currentData.quests.length : 0;
+    const curPct = curTotal ? Math.round((curDone / curTotal) * 100) : 0;
     const currentWorld = currentWorldName(profile);
-    const levelLine = profile.level ? `Level ${profile.level}` : '';
 
     card.innerHTML = `
       <div class="wizard-card-top">
@@ -71,16 +65,8 @@ async function renderHome() {
           <div class="wizard-card-sub"></div>
         </div>
       </div>
-      <div class="wizard-card-bar"><div class="wizard-card-fill"></div></div>
-      <div class="wizard-card-stats">
-        <span><b>${pct}%</b> complete</span>
-        <span>${done}/${total} quests</span>
-      </div>
-      <div class="wizard-card-stats">
-        <span><b>${finished}</b>/${state.worlds.length} worlds done</span>
-        <span>${started} started</span>
-      </div>`;
-    const avatar = card.querySelector('.wizard-avatar');
+      <div class="wizard-card-bar"><div class="wizard-card-fill"></div></div>`;
+    const avatar = card.querySelector('.wizard-card-top .wizard-avatar');
     if (profile.school) {
       const img = document.createElement('img');
       img.src = `assets/schools/${profile.school}.png`;
@@ -92,11 +78,12 @@ async function renderHome() {
       avatar.textContent = profile.name[0].toUpperCase();
     }
     card.querySelector('.wizard-card-name').textContent = profile.name;
+    // Sub line: level + current world name only.
     const sub = [];
-    if (levelLine) sub.push(levelLine);
-    sub.push(currentWorld ? `Currently: ${currentWorld}` : 'Not started');
+    if (profile.level) sub.push(`Level ${profile.level}`);
+    if (currentWorld) sub.push(currentWorld);
     card.querySelector('.wizard-card-sub').textContent = sub.join(' · ');
-    card.querySelector('.wizard-card-fill').style.width = `${pct}%`;
+    card.querySelector('.wizard-card-fill').style.width = `${curPct}%`;
     card.addEventListener('click', () => enterTracker(slug));
     grid.appendChild(card);
   }
