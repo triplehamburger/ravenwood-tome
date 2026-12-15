@@ -25,11 +25,6 @@ function showScreen(name) {
   $('trackerScreen').classList.toggle('hidden', name !== 'tracker');
 }
 
-const SCHOOL_SYMBOL = {
-  Life: '☘', Death: '☠', Fire: '🔥', Ice: '❄', Storm: '⚡',
-  Myth: '⚚', Balance: '☯'
-};
-
 /* ---------------- home screen ---------------- */
 
 async function ensureWorldData() {
@@ -87,7 +82,11 @@ async function renderHome() {
       </div>`;
     const avatar = card.querySelector('.wizard-avatar');
     if (profile.school) {
-      avatar.textContent = SCHOOL_SYMBOL[profile.school] || '?';
+      const img = document.createElement('img');
+      img.src = `assets/schools/${profile.school}.png`;
+      img.alt = `${profile.school} school`;
+      img.className = 'school-icon';
+      avatar.appendChild(img);
       avatar.title = `${profile.school} school`;
     } else {
       avatar.textContent = profile.name[0].toUpperCase();
@@ -121,11 +120,18 @@ function currentWorldName(profile) {
 
 function renderSchoolBadge(profile) {
   const badge = $('schoolBadge');
+  badge.innerHTML = '';
   if (profile && profile.school) {
     badge.dataset.school = profile.school;
+    const img = document.createElement('img');
+    img.src = `assets/schools/${profile.school}.png`;
+    img.alt = `${profile.school} school`;
+    img.className = 'school-icon small';
+    badge.appendChild(img);
     badge.title = `${profile.school} school`;
   } else {
     delete badge.dataset.school;
+    badge.textContent = '?';
     badge.title = 'No school set — edit the profile to add one';
   }
 }
