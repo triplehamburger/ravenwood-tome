@@ -29,7 +29,7 @@
 html, body {
   margin: 0; padding: 0; height: 100%;
   background: var(--bg);
-  color: var(--text);
+  color: var(--fg);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
@@ -203,7 +203,7 @@ html, body {
   font-size: var(--text-xs); padding: 0; transition: border-color 0.15s ease;
 }
 .quest-check:hover { border-color: var(--fg); }
-.quest.done .quest-check { background: var(--fg-secondary); border-color: var(--fg-secondary); color: var(--bg); }
+.quest.done .quest-check { background: var(--fg-secondary); border-color: var(--fg-secondary); color: var(--surface); }
 
 .quest-body { flex: 1; min-width: 0; }
 .quest-name { font-weight: 500; font-size: var(--text-base); }
