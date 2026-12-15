@@ -18,9 +18,9 @@
   --text-lg: 16px;
   --text-xl: 20px;
   --text-2xl: 26px;
-  --radius-sm: 6px;
-  --radius-md: 8px;
-  --radius-lg: 10px;
+  --radius-sm: 2px;
+  --radius-md: 3px;
+  --radius-lg: 4px;
   font-size: 15px;
 }
 
@@ -66,8 +66,8 @@ html, body {
 .wizard-avatar .school-icon { width: 36px; height: 36px; }
 .wizard-card-name { font-weight: 500; font-size: var(--text-base); overflow: hidden; text-overflow: ellipsis; }
 .wizard-card-sub { font-size: var(--text-xs); color: var(--fg-secondary); margin-top: 2px; }
-.wizard-card-bar { height: 4px; background: var(--border); border-radius: 2px; overflow: hidden; }
-.wizard-card-fill { height: 100%; background: var(--accent); border-radius: 2px; transition: width 0.25s ease; }
+.wizard-card-bar { height: 4px; background: var(--border); overflow: hidden; }
+.wizard-card-fill { height: 100%; background: var(--accent); transition: width 0.25s ease; }
 
 
 /* Brand row with home button */
@@ -265,5 +265,5 @@ html, body {
 .hidden { display: none !important; }
 
 ::-webkit-scrollbar { width: 10px; }
-::-webkit-scrollbar-thumb { background: var(--border); border-radius: 5px; }
+::-webkit-scrollbar-thumb { background: var(--border); }
 ::-webkit-scrollbar-track { background: transparent; }
