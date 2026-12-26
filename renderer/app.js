@@ -1,4 +1,4 @@
-/* Spiral Tracker renderer — quest tracking UI.
+/* Ravenwood Tome renderer — quest tracking UI.
  * Data model:
  *   worlds.json        -> [{slug,name,arc,kind,quests}]
  *   data/worlds/<slug> -> {worldSlug,worldName,source,quests:[{id,name,area,steps,instance,gold,xp}]}
@@ -569,7 +569,7 @@ async function init() {
   $('profileModal').addEventListener('click', (e) => { if (e.target === $('profileModal')) closeProfileModal(); });
 
   const ver = await window.api.appVersion();
-  document.title = `Spiral Tracker v${ver}`;
+  document.title = `Ravenwood Tome v${ver}`;
 
   // Boot to the home screen.
   await renderHome();

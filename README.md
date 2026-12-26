@@ -1,4 +1,4 @@
-# Spiral Tracker — Desktop
+# Ravenwood Tome
 
 An unofficial **Wizard101 quest tracker** desktop app for macOS, inspired by
 [spiraltracker.com](https://spiraltracker.com). Track every main quest line,

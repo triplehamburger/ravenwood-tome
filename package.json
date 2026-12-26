@@ -1,5 +1,5 @@
 {
-  "name": "spiral-tracker",
+  "name": "ravenwood-tome",
   "version": "0.1.0",
   "description": "Unofficial Wizard101 quest tracker desktop app — track every main quest line, world by world.",
   "main": "main.js",
@@ -14,8 +14,8 @@
     "electron-builder": "^26.18.0"
   },
   "build": {
-    "appId": "com.autoburger.spiraltracker",
-    "productName": "Spiral Tracker",
+    "appId": "com.autoburger.ravenwoodtome",
+    "productName": "Ravenwood Tome",
     "mac": {
       "category": "public.app-category.role-playing-games",
       "target": [

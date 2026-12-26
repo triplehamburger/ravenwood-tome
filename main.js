@@ -18,6 +18,12 @@ function loadWorldData(slug) {
   return JSON.parse(fs.readFileSync(file, 'utf8'));
 }
 
+// The app used to be called Spiral Tracker; bring its profiles along on first launch.
+function importOldProfiles() {
+  const old = path.join(app.getPath('appData'), 'spiral-tracker', 'profiles');
+  if (!fs.existsSync(DATA_DIR()) && fs.existsSync(old)) fs.cpSync(old, DATA_DIR(), { recursive: true });
+}
+
 function listProfiles() {
   const dir = DATA_DIR();
   if (!fs.existsSync(dir)) return [];
@@ -96,6 +102,7 @@ function createWindow() {
 }
 
 app.whenReady().then(() => {
+  importOldProfiles();
   loadWorlds();
   createWindow();
 
