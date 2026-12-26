@@ -15,6 +15,8 @@ world by world, and pick up where you left off.
   (Aquila, Grizzleheim, Wintertusk, Wysteria, Catacombs)
 - **2,389 quests** with area groupings, step badges (Boss, Elite, MOB, D&C,
   Collect, Puzzle, …), XP/gold rewards, and instance flags
+- Search quests by name, area or world (⌘F) and jump straight to one
+- Collapse arcs in the sidebar; world name and progress stay pinned while scrolling
 - Tick quests off as you play — progress saves instantly per wizard profile
 - Overall progress ring: % complete, quests done, worlds started/finished
 - Multiple wizard profiles (create / rename / delete), stored locally

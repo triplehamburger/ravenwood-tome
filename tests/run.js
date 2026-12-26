@@ -32,6 +32,20 @@ for (const w of worlds) {
   totalQuests += data.quests.length;
 }
 
+// Search: name matches first, terms span name/area/world, case/accents/curly quotes ignored.
+const { searchQuests } = require('../renderer/search.js');
+const sWorlds = [{ slug: 'a', name: 'MooShu' }, { slug: 'b', name: 'Avalon' }];
+const sData = new Map([
+  ['a', { quests: [{ id: 1, name: 'Mind Games', area: 'Jade Palace' }] }],
+  ['b', { quests: [{ id: 1, name: 'Jade’s Café', area: null }] }]
+]);
+const hits = (q) => searchQuests(sWorlds, sData, q).map((r) => r.world.slug).join('');
+assert.strictEqual(hits('jade'), 'ba');
+assert.strictEqual(hits(' MOOSHU  mind '), 'a');
+assert.strictEqual(hits("jade's cafe"), 'b');
+assert.strictEqual(hits('   '), '');
+assert.strictEqual(hits('zzz'), '');
+
 // Profile round-trip through the same logic main.js uses (write JSON, read back).
 const tmp = path.join(ROOT, '.tmp-test-profile.json');
 const profile = { name: 'Test Wizard', done: { wizardcity: [1, 2, 3] } };

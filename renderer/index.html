@@ -39,6 +39,12 @@
           </div>
         </div>
 
+        <input id="questSearch" class="quest-search" type="search" placeholder="Search quests, areas, worlds (⌘F)" aria-label="Search quests" />
+        <div id="searchResults" class="hidden">
+          <div class="nav-heading" id="searchCount" role="status"></div>
+          <div id="searchList"></div>
+        </div>
+
         <nav class="worlds-nav" id="worldsNav">
           <div class="nav-heading">Your Progress</div>
           <div class="progress-card">
@@ -73,9 +79,9 @@
             <div class="world-header-right">
               <div class="world-pct" id="worldPct">0%</div>
               <div class="world-count" id="worldCount">0 / 0</div>
-              <div class="badge-tally" id="badgeTally"></div>
             </div>
           </header>
+          <div class="badge-tally" id="badgeTally"></div>
           <div class="quest-list" id="questList"></div>
         </div>
       </main>
@@ -108,6 +114,7 @@
 
   <div id="toast" class="toast hidden"></div>
 
+  <script src="search.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

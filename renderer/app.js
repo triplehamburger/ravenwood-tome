@@ -335,6 +335,9 @@ function overallStats() {
 
 /* ---------------- sidebar ---------------- */
 
+// Arcs the user has collapsed in the sidebar; remembered across launches.
+const collapsedArcs = new Set(JSON.parse(localStorage.getItem('collapsedArcs') || '[]'));
+
 function renderSidebar() {
   const o = overallStats();
   $('progressPct').textContent = `${o.pct}%`;
@@ -347,13 +350,21 @@ function renderSidebar() {
   const list = $('worldList');
   list.innerHTML = '';
   let lastArc = null;
+  let group = null;
   for (const w of state.worlds) {
     if (w.arc !== lastArc) {
       lastArc = w.arc;
-      const lbl = document.createElement('div');
+      group = document.createElement('details');
+      group.open = !collapsedArcs.has(w.arc);
+      const lbl = document.createElement('summary');
       lbl.className = 'world-group-label';
       lbl.textContent = w.arc;
-      list.appendChild(lbl);
+      group.appendChild(lbl);
+      group.addEventListener('toggle', (e) => {
+        if (e.target.open) collapsedArcs.delete(w.arc); else collapsedArcs.add(w.arc);
+        localStorage.setItem('collapsedArcs', JSON.stringify([...collapsedArcs]));
+      });
+      list.appendChild(group);
     }
     const s = worldStats(w.slug);
     const complete = s.total > 0 && s.done === s.total;
@@ -364,8 +375,44 @@ function renderSidebar() {
     item.innerHTML = `<div class="w-name"></div><div class="w-count${countCls}">${s.done}/${s.total}</div>`;
     item.querySelector('.w-name').textContent = w.name;
     item.addEventListener('click', () => selectWorld(w.slug));
+    group.appendChild(item);
+  }
+  renderSearch();
+}
+
+/* ---------------- search ---------------- */
+
+const MAX_RESULTS = 100;
+
+// While there is a query, results take the place of the progress/world list.
+function renderSearch() {
+  const query = $('questSearch').value.trim();
+  $('searchResults').classList.toggle('hidden', !query);
+  $('worldsNav').classList.toggle('hidden', !!query);
+  const list = $('searchList');
+  list.innerHTML = '';
+  if (!query) return;
+
+  const results = searchQuests(state.worlds, state.worldData, query);
+  $('searchCount').textContent = results.length > MAX_RESULTS
+    ? `First ${MAX_RESULTS} of ${results.length} quests`
+    : `${results.length || 'No'} quest${results.length === 1 ? '' : 's'} found`;
+  for (const { world, quest } of results.slice(0, MAX_RESULTS)) {
+    const item = document.createElement('button');
+    item.className = 'search-result' + (doneIds(world.slug).has(quest.id) ? ' done' : '');
+    item.innerHTML = '<div class="quest-name"></div><div class="quest-meta"></div>';
+    item.querySelector('.quest-name').textContent = quest.name;
+    item.querySelector('.quest-meta').textContent = [world.name, quest.area].filter(Boolean).join(' · ');
+    item.addEventListener('click', () => openQuest(world.slug, quest.id));
     list.appendChild(item);
   }
+}
+
+async function openQuest(slug, questId) {
+  await selectWorld(slug);
+  const row = $('questList').querySelector(`[data-id="${questId}"]`);
+  row.focus({ preventScroll: true }); // :focus style highlights the row
+  row.scrollIntoView({ block: 'center' });
 }
 
 /* ---------------- world view ---------------- */
@@ -416,7 +463,7 @@ function renderWorld(slug) {
   if (!data) return;
   const idx = state.worlds.find((w) => w.slug === slug);
   $('worldArc').textContent = (idx ? idx.arc : '') + (idx && idx.kind === 'side' ? ' · Side world' : '');
-  $('worldTitle').textContent = data.worldName;
+  $('worldTitle').textContent = idx ? idx.name : data.worldName;
 
   const s = worldStats(slug);
   $('worldPct').textContent = `${s.pct}%`;
@@ -456,6 +503,8 @@ function renderWorld(slug) {
 
     const row = document.createElement('div');
     row.className = 'quest' + (done.has(q.id) ? ' done' : '');
+    row.dataset.id = q.id;
+    row.tabIndex = -1; // focusable from search results
     const badges = badgeClasses(q);
     row.innerHTML = `
       <button class="quest-check" aria-label="toggle done">${done.has(q.id) ? '✓' : ''}</button>
@@ -497,6 +546,13 @@ async function init() {
   await refreshProfiles();
   renderSidebar();
 
+  $('questSearch').addEventListener('input', renderSearch);
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key === 'f' && state.screen === 'tracker' && $('profileModal').classList.contains('hidden')) {
+      e.preventDefault();
+      $('questSearch').select();
+    }
+  });
   $('btnHome').addEventListener('click', goHome);
   $('profileSelect').addEventListener('change', (e) => {
     if (e.target.value) enterTracker(e.target.value);
