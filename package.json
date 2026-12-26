@@ -16,7 +16,10 @@
   "build": {
     "appId": "com.autoburger.ravenwoodtome",
     "productName": "Ravenwood Tome",
+    "artifactName": "Ravenwood-Tome-${arch}.${ext}",
     "mac": {
+      "identity": "-",
+      "hardenedRuntime": false,
       "category": "public.app-category.role-playing-games",
       "target": [
         "dmg",

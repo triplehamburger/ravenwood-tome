@@ -24,45 +24,42 @@ world by world, and pick up where you left off.
 
 ## Installation
 
-There is no prebuilt download yet, so you build the app yourself. It takes a few
-minutes and three commands.
+You need a Mac running macOS 13 or later.
 
-**You need:**
+### Download (Apple silicon Macs)
 
-- A Mac running macOS 13 or later
-- [Node.js](https://nodejs.org) 22.12 or later, which includes npm (check with `node --version`)
-- [Git](https://git-scm.com)
+1. Download **[Ravenwood-Tome-arm64.dmg](https://github.com/triplehamburger/ravenwood-tome/releases/latest/download/Ravenwood-Tome-arm64.dmg)**
+   ([all releases](https://github.com/triplehamburger/ravenwood-tome/releases)).
+2. Open it and drag **Ravenwood Tome** into **Applications**.
+3. Open the app. macOS will block it the first time; see
+   [If macOS blocks the app](#if-macos-blocks-the-app).
 
-**1. Download the code and build the app**
+This download is for Macs with an M-series chip. On an Intel Mac, build from source.
+
+### Build from source
+
+You need [Node.js](https://nodejs.org) 22.12 or later, which includes npm, and
+[Git](https://git-scm.com).
 
 ```bash
 git clone https://github.com/triplehamburger/ravenwood-tome.git
 cd ravenwood-tome
 npm install
 npm run dist
-```
-
-**2. Install it**
-
-Open the `.dmg` file in the `dist` folder and drag **Ravenwood Tome** into
-**Applications**:
-
-```bash
 open dist/*.dmg
 ```
 
-**3. Launch it** from Applications and create your first wizard profile.
+Then drag **Ravenwood Tome** into **Applications**.
 
 ### If macOS blocks the app
 
-The app is not signed with an Apple Developer ID or notarized, so macOS may refuse
-to open it, especially if the `.dmg` came from another computer. Try to open it once,
-then go to **System Settings → Privacy & Security** and click **Open Anyway**.
+The app is not signed with an Apple Developer ID or notarized, so macOS
+blocks downloaded copies. Try to open it once, then go to **System Settings → Privacy & Security** and click **Open Anyway**.
 
 ### Update
 
-Quit the app, then run this in the project folder and install the new `.dmg` over the
-old app. Your profiles are kept.
+Quit the app, then download the latest `.dmg` and install it over the old app. Your
+profiles are kept. If you built from source, get the new version with:
 
 ```bash
 git pull
