@@ -72,8 +72,7 @@ ipcMain.handle('profiles:delete', (_e, slug) => {
 
 ipcMain.handle('app:version', () => app.getVersion());
 
-app.whenReady().then(() => {
-  loadWorlds();
+function createWindow() {
   const win = new BrowserWindow({
     width: 1200,
     height: 800,
@@ -94,9 +93,14 @@ app.whenReady().then(() => {
     if (url.startsWith('https://')) shell.openExternal(url);
     return { action: 'deny' };
   });
+}
+
+app.whenReady().then(() => {
+  loadWorlds();
+  createWindow();
 
   app.on('activate', () => {
-    if (BrowserWindow.getAllWindows().length === 0) app.whenReady;
+    if (BrowserWindow.getAllWindows().length === 0) createWindow();
   });
 });
 
