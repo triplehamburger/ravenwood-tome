@@ -46,12 +46,17 @@ right-click → Open on first launch. The app is not notarized.
 - Quest data ships as static JSON: `data/worlds.json` (index) and
   `data/worlds/<slug>.json` (per-world quest trees)
 - Wizard profiles are plain JSON files under the app's `userData` directory
-- `tools/normalize.py` converts raw scraped extractions (`data/worlds/_raw/`)
-  into the shipped data shape (dedupes repeated quest ids, strips nav noise)
 
 ## Data notes
 
 - The source site repeats a few quest numbers with different entries
-  (e.g. Khrysalis); the normalizer keeps the first occurrence per id.
+  (e.g. Khrysalis); only the first occurrence per id is kept.
 - Area zones can reappear later in a quest line (multi-area quests); the UI
   emits each area heading once and totals it up front.
+
+## License
+
+The source code is MIT licensed (see `LICENSE`). That license does not cover the
+third-party content in this repo: the Wizard101 school icons in
+`renderer/assets/schools/` belong to KingsIsle Entertainment, and the quest data in
+`data/` was compiled by spiraltracker.com.

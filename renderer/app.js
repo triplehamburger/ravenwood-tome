@@ -1,7 +1,7 @@
 /* Spiral Tracker renderer — quest tracking UI.
  * Data model:
- *   worlds.json        -> [{slug,name,arc,kind,quests,description?}]
- *   data/worlds/<slug> -> {worldSlug,worldName,description,quests:[{id,name,area,steps,instance,gold,xp}]}
+ *   worlds.json        -> [{slug,name,arc,kind,quests}]
+ *   data/worlds/<slug> -> {worldSlug,worldName,source,quests:[{id,name,area,steps,instance,gold,xp}]}
  *   profile file       -> {name, done:{"<slug>":[questId,...]}}
  */
 

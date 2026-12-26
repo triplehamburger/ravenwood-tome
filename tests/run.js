@@ -15,6 +15,8 @@ for (const w of worlds) {
   const file = path.join(ROOT, 'data', 'worlds', `${w.slug}.json`);
   assert.ok(fs.existsSync(file), `data file missing for ${w.slug}`);
   const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+  // Third-party prose must stay out of the repo; the app only needs step types.
+  assert.ok(!('description' in data), `${w.slug}: has a description`);
   assert.strictEqual(data.worldSlug, w.slug, `${w.slug}: worldSlug mismatch`);
   assert.ok(Array.isArray(data.quests) && data.quests.length > 0, `${w.slug}: no quests`);
   assert.strictEqual(data.quests.length, w.quests, `${w.slug}: quest count mismatch vs index`);
@@ -27,6 +29,7 @@ for (const w of worlds) {
     for (const s of q.steps) {
       assert.ok(typeof s.type === 'string' && s.type.length > 0,
         `${w.slug} quest ${q.id}: step missing type`);
+      assert.deepStrictEqual(Object.keys(s), ['type'], `${w.slug} quest ${q.id}: extra step fields`);
     }
   }
   totalQuests += data.quests.length;
